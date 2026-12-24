@@ -16,7 +16,7 @@ function pb_default_company_settings(): array {
         'short_name'      => 'Multimex Việt Nam',
         'role_badge'      => 'Nhà phân phối chính thức của POSBANK tại Việt Nam',
         'tax_code'        => '0107267493',
-        'hq_hanoi'        => 'Lô 18 Khu Đô Thị Định Công, Quận Hoàng Mai, Tp. Hà Nội',
+        'hq_hanoi'        => 'Số 24 ngách 1/34 Phan Đình Giót, Phường Phương Liệt, TP.Hà Nội',
         'branch_danang'   => 'Số 276/5 đường Hải Phòng, Quận Thanh Khê, Tp. Đà Nẵng',
         'branch_hcm'      => 'Số 159/43/12 Bạch Đằng, Phường 2, Quận Tân Bình, Tp. Hồ Chí Minh',
         'tel_hn'          => '0243.9949.888',
