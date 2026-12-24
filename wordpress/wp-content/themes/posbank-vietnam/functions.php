@@ -7,7 +7,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('PB_THEME_VERSION', '2.4.1');
+define('PB_THEME_VERSION', '2.4.2');
 define('PB_THEME_DIR', get_template_directory());
 define('PB_THEME_URI', get_template_directory_uri());
 
