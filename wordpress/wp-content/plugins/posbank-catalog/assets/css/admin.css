@@ -1,0 +1,199 @@
+/* =========================================================================
+   POSBANK Catalog — WordPress Admin Styles
+   ========================================================================= */
+
+.pb-admin-tabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 2px solid #006bcc;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.pb-admin-tab {
+  padding: 9px 16px;
+  background: #f0f4f8;
+  border: 1px solid #d0d7de;
+  border-bottom: none;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 6px 6px 0 0;
+  color: #1e293b;
+}
+
+.pb-admin-tab.active {
+  background: #006bcc;
+  color: #ffffff;
+  border-color: #006bcc;
+}
+
+.pb-tab-panel {
+  display: none;
+}
+
+.pb-tab-panel.active {
+  display: block;
+}
+
+.pb-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.pb-field {
+  margin-bottom: 12px;
+}
+
+.pb-field--narrow {
+  max-width: 420px;
+}
+
+.pb-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #1e293b;
+}
+
+.pb-field .pb-checkbox-label {
+  font-weight: 400;
+  margin-top: 8px;
+}
+
+.pb-field input[type="text"],
+.pb-field textarea {
+  width: 100%;
+}
+
+.pb-code-textarea {
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.pb-media-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.pb-media-preview {
+  max-height: 56px;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  padding: 2px;
+  background: #f8fafc;
+  margin-top: 6px;
+}
+
+.pb-repeater-item {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.pb-remove-btn {
+  color: #dc2626;
+  cursor: pointer;
+  font-weight: 600;
+  float: right;
+  border: none;
+  background: none;
+}
+
+.pb-spec-group {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.pb-spec-row {
+  display: grid;
+  grid-template-columns: 220px 1fr 36px;
+  gap: 8px;
+  margin-bottom: 6px;
+  align-items: center;
+}
+
+.pb-help-note {
+  margin-top: 0;
+  color: #475569;
+}
+
+.pb-section-heading {
+  margin-top: 0;
+}
+
+.pb-divider {
+  margin: 22px 0;
+}
+
+.pb-settings-input {
+  width: 100%;
+  max-width: 640px;
+}
+
+/* Inquiry CRM table */
+.pb-inquiry-table {
+  margin-bottom: 16px;
+}
+
+.pb-inquiry-table th {
+  width: 200px;
+  font-weight: 600;
+}
+
+.pb-inquiry-message {
+  white-space: pre-wrap;
+}
+
+.pb-full-textarea {
+  width: 100%;
+}
+
+/* Admin list table columns */
+.pb-admin-thumb {
+  width: 64px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+}
+
+.pb-featured-badge {
+  color: #006bcc;
+  font-weight: 700;
+}
+
+.pb-status-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.pb-status-badge--new {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.pb-status-badge--processing {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.pb-status-badge--quoted {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.pb-status-badge--done {
+  background: #dcfce7;
+  color: #15803d;
+}

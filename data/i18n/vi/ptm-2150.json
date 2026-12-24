@@ -1,0 +1,95 @@
+{
+ "slug": "ptm-2150",
+ "name": "PTM 2150",
+ "cate": "Panel PC",
+ "intro_desc": "PTM 2150 là dòng thiết bị Panel PC, viết tắt của Posbank Touch Monitor.\nMẫu Kiosk kiêm màn hình cảm ứng này lược bỏ các mô-đun thanh toán và phụ kiện không cần thiết nhằm tối ưu hiệu quả chi phí trong khi vẫn giữ trọn thiết kế tối giản tinh tế. Được trang bị tấm nền LED công nghiệp 21.5″ FHD, sản phẩm mang lại khả năng hiển thị sáng rõ với mức tiêu thụ điện năng thấp, phù hợp sử dụng trong nhiều môi trường như máy tính điều khiển và giám sát vận hành nhà máy thông minh, triển lãm và màn hình Digital Signage phát video.",
+ "icons_title": "MÀN HÌNH SÁNG RÕ, TIÊU THỤ ĐIỆN NĂNG THẤP",
+ "icons": [
+  "21.5″ FHD LCD",
+  "Bộ xử lý\nAndroid",
+  "Thiết kế mỏng gọn",
+  "Màn hình cảm ứng sáng rõ\n(PCAP Touch)",
+  "Treo tường chuẩn\nVESA",
+  "Gigabit Ethernet\nWi-Fi + Bluetooth",
+  "Digital Signage",
+  "Kiosk"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình 21.5” Full HD sáng rõ, sắc nét\nPhản hồi cảm ứng chính xác và mượt mà",
+   "desc": "Thiết bị mang đến màn hình sáng rõ với đèn nền LED giúp quan sát dễ dàng trong mọi môi trường. Ngoài ra còn có tùy chọn kích thước 27 inch để lựa chọn phù hợp với không gian sử dụng. Công nghệ cảm ứng PCAP đảm bảo phản hồi chạm chính xác và nhạy bén.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng LED 250 cd/m² (tiêu chuẩn)",
+    "Độ phân giải Full HD"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Ứng dụng bộ xử lý Android cho\nkhả năng mở rộng và linh hoạt cao",
+   "desc": "Nền tảng xử lý Android sử dụng kiến trúc ARM cho phép phát triển phần mềm linh hoạt, dễ dàng bổ sung tính năng mới hoặc lược bỏ các tính năng không cần thiết.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thiết kế kết hợp hài hòa giữa sự tối giản và tính tiện dụng",
+   "desc": "PTM là màn hình cảm ứng nền tảng Panel PC lược bỏ các mô-đun rườm rà, hướng tới hiệu quả vận hành và sự tối giản. Với màn hình 21.5 inch FHD cùng độ mỏng ấn tượng chỉ 40.5mm, thiết bị tối ưu hóa không gian lắp đặt và tạo nét hiện đại, tinh tế cho mọi môi trường. Hai tùy chọn màu trắng và đen giúp bạn dễ dàng lựa chọn sắc màu phù hợp nhất với không gian và phong cách thiết kế.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Cổng I/O tiêu chuẩn và khả năng mở rộng linh hoạt",
+   "subtitle": "",
+   "desc": "Thiết bị trang bị các cổng giao tiếp tiêu chuẩn bao gồm USB và LAN, đảm bảo khả năng tương thích với nhiều thiết bị ngoại vi. Hơn nữa, sản phẩm hỗ trợ mở rộng cổng kết nối theo môi trường thực tế của khách hàng, giúp nâng cao hiệu quả lắp đặt và vận hành.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Hỗ trợ gắn tường chuẩn VESA",
+   "subtitle": "",
+   "desc": "Hỗ trợ ngàm chuẩn VESA giúp lắp đặt treo tường chắc chắn, gọn gàng, đồng thời có thể thích ứng linh hoạt với nhiều không gian khác nhau khi kết hợp cùng chân đế PTM chuyên dụng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Sản phẩm có thể ứng dụng đa dạng trong nhiều môi trường thương mại và công nghiệp như máy tính điều khiển và giám sát vận hành nhà máy thông minh, màn hình trưng bày triển lãm, phát video và Digital Signage, cũng như dễ dàng lắp đặt treo tường.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Tấm nền công nghiệp 21.5” Full HD",
+   "desc": "Được trang bị tấm nền FHD LED sáng rõ và sắc nét, thiết bị mang lại trải nghiệm hiển thị tối ưu cho nhiều ứng dụng từ giám sát nhà máy thông minh đến màn hình Digital Signage."
+  },
+  {
+   "cate": "",
+   "title": "Kết cấu siêu mỏng 40.5mm",
+   "desc": "Dù là một thiết bị Panel PC tích hợp, sản phẩm vẫn duy trì độ mỏng ấn tượng chỉ 40.5mm, giảm thiểu tối đa giới hạn diện tích khi lắp đặt màn hình treo tường."
+  },
+  {
+   "cate": "",
+   "title": "Cổng I/O tinh gọn và khả năng tùy biến linh hoạt",
+   "desc": "Cung cấp giao diện kết nối tinh gọn, hiệu quả theo tiêu chuẩn và cho phép mở rộng thêm cổng kết nối theo yêu cầu khách hàng, mang lại sự linh hoạt cao cho nhiều môi trường vận hành khác nhau."
+  }
+ ]
+}

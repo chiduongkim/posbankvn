@@ -1,0 +1,58 @@
+{
+ "slug": "a250-pos-printer",
+ "name": "A250",
+ "cate": "POS Printer",
+ "intro_desc": "A250 là máy in hóa đơn POS Printer hiệu năng cao sở hữu tốc độ in nhanh 250mm/s. Thiết bị đáp ứng đa dạng nhu cầu vận hành trong ngành nhà hàng và bán lẻ, đồng thời hỗ trợ hai khổ giấy 2” và 3”. A250 cung cấp bộ SDK cho các hệ điều hành Windows, Android và iOS, nổi bật với độ bền bỉ và hiệu quả cao.",
+ "icons_title": "HIỆN ĐẠI, NHANH CHÓNG, HIỆU QUẢ",
+ "icons": [
+  "Máy in nhiệt POS Printer\nkhổ 2” hoặc 3”\ntích hợp Auto Cutter",
+  "Thiết kế khối vuông nhỏ gọn\ntối ưu diện tích quầy",
+  "Đa cảm biến thông minh\n(Hết giấy, Mở nắp, Điểm đen)",
+  "Tốc độ in nhanh\n250mm/s",
+  "Độ phân giải cao\nlên đến 203dpi",
+  "Thay giấy nhanh kiểu Drop-in",
+  "Còi báo ngoài",
+  "Cổng kết nối\nUSB+Serial+Ethernet"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "HIỆU NĂNG IN ẤN",
+   "subtitle": "Hiệu năng cao",
+   "desc": "Máy in hóa đơn POS Printer A250 có khả năng in tốc độ cao 250mm/s, lý tưởng cho các môi trường kinh doanh có lượng đơn hàng lớn cần in hóa đơn nhanh chóng và liên tục. Thiết bị sở hữu thông số ấn tượng với độ phân giải cao 203dpi cùng khổ in 50mm, 58mm và lên đến 80mm.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối đa dạng và tiện lợi",
+   "subtitle": "",
+   "desc": "Máy in POS Printer A250 kết nối linh hoạt với nhiều môi trường hệ thống doanh nghiệp bao gồm Windows, Linux và iOS. Cổng giao tiếp có thể mở rộng qua kết nối cáp Serial, đồng thời hỗ trợ kết nối không dây hiện đại với Bluetooth 5.2 và Wi-Fi 2.4GHz.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Máy in A250 sở hữu thiết kế tinh tế và hiện đại, cho phép bạn chủ động lựa chọn cách lắp đặt phù hợp với không gian cửa hàng.\nBạn có thể giữ cho khu vực thu ngân luôn gọn gàng bằng cách đặt máy trên mặt quầy hoặc gắn treo tường (tùy chọn).",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Độ bền vượt trội",
+   "desc": "Máy in POS Printer A250 đáp ứng tốt các môi trường đòi hỏi in ấn khối lượng lớn trong thời gian dài nhờ độ bền cơ học MCBF 60 triệu dòng, tuổi thọ đầu in TPH 150 km và dao cắt tự động Auto Cutter 2 triệu lần cắt."
+  },
+  {
+   "cate": "",
+   "title": "Thân thiện với người dùng",
+   "desc": "Máy in POS Printer A250 hỗ trợ hai khổ giấy in nhiệt 2 inch và 3 inch. Thiết bị có thể đặt trên mặt quầy hoặc gắn tường linh hoạt theo bố cục không gian kinh doanh của bạn."
+  }
+ ]
+}

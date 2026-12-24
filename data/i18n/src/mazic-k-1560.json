@@ -1,0 +1,116 @@
+{
+ "slug": "mazic-k-1560",
+ "name": "MAZIC K-1560",
+ "cate": "Kiosk",
+ "intro_desc": "MAZIC K-1560 is a countertop kiosk equipped with dual side monitors. Equipped with Android OS and Intel's 12th generation CPUs, it delivers excellent performance, and the 15.6-inch monitor allows store customers to self-service or assist with payment at the store counter. This new concept compact kiosk will provide customers with a fresh shopping experience.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "NEW CONCEPT, DUAL SIDED SELF SERVICE",
+ "icons": [
+  "Dual side monitor",
+  "Compact countertop",
+  "Screen tilting",
+  "Screen orientation",
+  "15.6” / 15.6”\ntouch screen",
+  "MDS",
+  "Android / Intel’s latest Processors",
+  "Options\n(printers, cameras, scanners, etc.)"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MAZIC K-1560",
+   "subtitle": "",
+   "desc": "MAZIC K-1560 is a countertop kiosk equipped with dual side monitors. Equipped with Android OS and Intel's 12th generation CPUs, it delivers excellent performance, and the 15.6-inch monitor allows store customers to self-service or assist with payment at the store counter. This new concept compact kiosk will provide customers with a fresh shopping experience.\nThis supports Intel 13th generation CPU.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "PCAP Multi-Touch(10 Points)\nTrue-Flat(Bezel-Free)",
+   "desc": "By applying PCAP touch, which supports accurate touch recognition, we provide customers with an accurate and easy feeling of use. In stores, promotional images or videos can be shown on the 15.6-inch display to the store's customers' waiting screen.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300 cd/m² (typ.) Brightness LED Backlight",
+    "Full HD Resolution",
+    "1000 (typ.) Contrast Ratio"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful\nPerformance",
+   "desc": "Equipped with Android OS and Intel®'s latest high-performance 12th generation processors, it delivers improved speed and powerful performance. You can select a processor to suit your business environment. By using a CPU with 2 to 3 times more stable performance than before, you can quickly process work in crowded stores.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i3-1335U",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1315U",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "MONITOR DIRECTION AND\nANGLE ADJUSTMENT",
+   "desc": "The kiosk's customer monitor and store monitor can be changed vertically or horizontally, and the store monitor can also be detached and used. The monitor tilts regardless of direction, adding freedom to customers' gaze and touch.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Connectivity",
+   "title": "System expandability\n& easy maintenance",
+   "subtitle": "",
+   "desc": "MAZIC K-1560 allows users to have high system scalability and availability. The input/output ports on the back of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Peripherals & Options",
+   "title": "Placement of options to improve UI",
+   "subtitle": "",
+   "desc": "Payment functions, including MSR, and printers are arran ged in order on the front of the kiosk to increase user interface efficiency.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It is installed by placing it on a small table, making it convenient to move and install.It is manufactured in a compact size so it does not harm the interior of the store space.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Various payment methods",
+   "desc": "The MAZIC K-1560 has a built-in MSR, NFC, and barcode reader, and is equipped with an EFT terminal bracket, allowing payment functions to be performed in a variety of ways."
+  },
+  {
+   "cate": "",
+   "title": "Dual monitors offer a new shopping experience",
+   "desc": "For store customers who self-service using kiosks, dual monitors are used to assist with the payment process. Additionally, you can feel a sense of connection through communication with customers during the shopping and payment process.\n* Dual monitors are optional."
+  },
+  {
+   "cate": "",
+   "title": "Lower system space",
+   "desc": "For stable use of the kiosk, all systems are designed at the bottom to increase expandability and convenience of maintenance."
+  }
+ ]
+}

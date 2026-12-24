@@ -1,0 +1,116 @@
+{
+ "slug": "mazic-k-2150",
+ "name": "MAZIC K-2150",
+ "cate": "Kiosk",
+ "intro_desc": "MAZIC K-2150 not only achieves excellent performance by applying Android OS and Intel's 12th generation CPUs, but also has a compact and aesthetic design that can be installed on a table and naturally used as an interior item. It is a kiosk that can be installed with a 21.5-inch display without compromising the aesthetics of the store and has excellent functionality.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "FLEXIBLE AND HARMONIOUS IN ANY PLACE OR LOCATION",
+ "icons": [
+  "21.5-inch Full HD\ntouch screen",
+  "Compact countertop",
+  "Android / Intel’s latest Processors",
+  "Options\n(printers, cameras, scanners, etc.)",
+  "MDS",
+  "Thermal management\nstructure design",
+  "Accessible and\npractical design",
+  "Convenient maintenance"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MAZIC K-2150",
+   "subtitle": "",
+   "desc": "MAZIC K-2150 not only achieves excellent performance by applying Android OS and Intel's 12th generation CPUs, but also has a compact and aesthetic design that can be installed on a table and naturally used as an interior item. It is a kiosk that can be installed with a 21.5-inch display without compromising the aesthetics of the store and has excellent functionality.\nThis supports Intel 13th generation CPU.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "PCAP Multi-Touch(10 Points)\nTrue-Flat(Bezel-Free)",
+   "desc": "By applying PCAP touch, which supports accurate touch recognition, we provide customers with an accurate and easy feeling of use. In stores, promotional images or videos can be shown on the 21.5-inch display to the store's customers' waiting screen.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "250 cd/m² (typ.) Brightness LED Backlight",
+    "Full HD Resolution",
+    "3000 (typ.) Contrast Ratio"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful\nPerformance",
+   "desc": "Equipped with Android OS and Intel®'s latest high-performance 12th generation processors, it delivers improved speed and powerful performance. You can select a processor to suit your business environment. By using a CPU with 2 to 3 times more stable performance than before, you can quickly process work in crowded stores.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i3-1335U",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1315U",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "IN A SPACE- EFFICIENT\nMANNER",
+   "desc": "The primary characteristic of a compact design kiosk MAZIC K-2150 is its small size and minimal footprint. Designed to fit in tight spaces, making them suitable for crowded environments or locations with limited floor space.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Connectivity",
+   "title": "System expandability\n& easy maintenance",
+   "subtitle": "",
+   "desc": "MAZIC K-2150 allows users to have high system scalability and availability. The input/output ports on the back of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Peripherals & Options",
+   "title": "Placement of options to improve UI",
+   "subtitle": "",
+   "desc": "Payment functions, including MSR, and printers are arranged in order on the front of the kiosk to increase user interface efficiency.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It is installed by placing it on a small table, making it convenient to move and install.\nIt is manufactured in a compact size so it does not harm the interior of the store space.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Various payment methods",
+   "desc": "The MAZIC K-2150 has a built-in MSR, NFC, and barcode reader, and is equipped with an EFT terminal bracket, allowing payment functions to be performed in a variety of ways."
+  },
+  {
+   "cate": "",
+   "title": "A design that highlights the store interior",
+   "desc": "The thin display bezel and thin sides allow it to be displayed as an element of store interior when placed on a tabletop."
+  },
+  {
+   "cate": "",
+   "title": "Lower system space",
+   "desc": "For stable use of the kiosk, all systems are designed at the bottom to increase expandability and convenience of maintenance."
+  }
+ ]
+}

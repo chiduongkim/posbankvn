@@ -1,0 +1,99 @@
+{
+ "slug": "apexa-x-1500",
+ "name": "APEXA X-1500",
+ "cate": "Modular POS",
+ "intro_desc": "The APEXA X-1500 is equipped with a compact monitor screen and can perform various powerful functions required in the retail and restaurant industries with the Intel N97 that uses Intel's 12th generation Alder Lake. The mini DP port allows for easy installation of dual monitors, and maintenance is easy as separate CMOS power settings are not required. The I/O port has been improved and peripheral devices can be easily connected. It is a POS device that can perform the best performance by being equipped with the latest CPU.",
+ "icons_title": "HIGH QUALITY, COST-EFFECTIVE",
+ "icons": [
+  "15” Wide Touchscreen\nPOS Terminal",
+  "Intel® Celeron®\nprocessors",
+  "PCAP touch application\nBright and clear screen",
+  "Spill and dust Resistant",
+  "MINI DP Port",
+  "Ample I/O ports\nConnect various peripheral devices",
+  "Flexible installation support\n(Stand/Wall/Countertop)",
+  "Rapid installation/maintenance\nI/O port top placement"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "Superior Touch Display",
+   "desc": "APEXA X-1500 has a bright and clear screen with LED backlight. It adopts PCAP touch method, so the touch response is fast and accurate. Users can quickly operate the screen.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "cd/㎡ brightness, Backlight",
+    "Resolution",
+    "True-Flat Bezel-Free"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Extremely Powerful",
+   "desc": "Equipped with the Intel® Celeron® N95/N97 processor, it is the latest CPU and can handle tasks quickly with improved speed and performance. It is designed for effective cooling and dust prevention to ensure stable and continuous use.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "STYLE AND LOOK.\nEVOLVED.",
+   "desc": "One of the top selling POS system from Posbank, APEXA®-1500 represents the latest evolution of our POS terminal design. Its modern and contemporary styling, outstanding among other POS solutions, blends seamlessly into today’s store environment, while enhancing store decor and brand image. The sleek and compact body with small footprint offers more space at the checkout area for customer engagement and promotions.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Connect It to All",
+   "subtitle": "",
+   "desc": "Multiple I/O interfaces are offered on APEXA-X1500 including 6 USB ports, 6 Serial ports, and more. Optional expansion is available. Connect it to all the peripheral devices that meet your business needs.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "More Opportunities to\nEngage Customers",
+   "subtitle": "",
+   "desc": "You can conveniently configure the POS system by providing various options necessary for improving customer convenience and efficient store operation, such as IC/MS card readers, second displays, and printers.",
+   "stat_keys": [
+    "Second display",
+    "Customer display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It supports various installation methods so that it can be installed flexibly to suit various store environments. It can be freely installed on the counter or on the wall.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Spill and dust Resistant",
+   "desc": "The APEXA-X1500 offers superior protection by adopting a special venting technology that prevents spills and dust from reaching the display and the key components inside. APEXA-X1500 is suitable for restaurants or retail stores with tough operating environments."
+  },
+  {
+   "cate": "INSTALLATION",
+   "title": "Flexible Installation\nOn or Above Counter",
+   "desc": "Industry-standard VESA enables flexible mounting options. Place it on a counter or hang it on the wall as your business needs meet. An optional VESA-compatible wall mount kit is available. (Additional mounting option is available upon request.)"
+  },
+  {
+   "cate": "SERVICEABILITY",
+   "title": "Save Time and Cost",
+   "desc": "The APEXA X-1500 is designed to provide quick access to I/O interfaces and storage. The I/O ports have been improved with two DB9 ports, allowing easy peripheral connection. The I/O ports are located on the top rear of the APEXA X-1500, making field service much easier and faster."
+  }
+ ]
+}

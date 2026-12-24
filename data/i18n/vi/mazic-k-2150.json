@@ -1,0 +1,116 @@
+{
+ "slug": "mazic-k-2150",
+ "name": "MAZIC K-2150",
+ "cate": "Kiosk",
+ "intro_desc": "MAZIC K-2150 không chỉ đạt hiệu năng vượt trội nhờ trang bị hệ điều hành Android và CPU Intel thế hệ 12, mà còn sở hữu thiết kế nhỏ gọn, giàu tính thẩm mỹ để lắp đặt trên bàn quầy như một điểm nhấn nội thất tự nhiên. Đây là mẫu Kiosk màn hình 21.5 inch hội tụ tính năng ưu việt mà vẫn giữ trọn vẻ hài hòa cho không gian cửa hàng.\nSản phẩm hỗ trợ nâng cấp CPU Intel thế hệ 13.",
+ "icons_title": "LINH HOẠT VÀ HÀI HÒA TRONG MỌI KHÔNG GIAN LẮP ĐẶT",
+ "icons": [
+  "Màn hình cảm ứng\n21.5 inch Full HD",
+  "Thiết kế đặt bàn nhỏ gọn",
+  "Bộ xử lý mới nhất\nAndroid / Intel",
+  "Tùy chọn đa dạng\n(máy in, Camera, máy quét...)",
+  "MDS",
+  "Cấu trúc tản nhiệt\ntối ưu",
+  "Thiết kế tiện dụng\nvà thực tiễn",
+  "Bảo trì thuận tiện"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MAZIC K-2150",
+   "subtitle": "",
+   "desc": "MAZIC K-2150 không chỉ đạt hiệu năng vượt trội nhờ trang bị hệ điều hành Android và CPU Intel thế hệ 12, mà còn sở hữu thiết kế nhỏ gọn, giàu tính thẩm mỹ để lắp đặt trên bàn quầy như một điểm nhấn nội thất tự nhiên. Đây là mẫu Kiosk màn hình 21.5 inch hội tụ tính năng ưu việt mà vẫn giữ trọn vẻ hài hòa cho không gian cửa hàng.\nSản phẩm hỗ trợ nâng cấp CPU Intel thế hệ 13.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Cảm ứng đa điểm PCAP (10 điểm)\nPhẳng hoàn toàn (Không viền)",
+   "desc": "Ứng dụng công nghệ cảm ứng PCAP nhận diện chạm chính xác, thiết bị mang đến trải nghiệm thao tác mượt mà và dễ dàng cho khách hàng. Tại cửa hàng, màn hình 21.5 inch còn có thể trình chiếu hình ảnh hoặc video quảng cáo trên màn hình chờ để thu hút khách hàng.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 250 cd/m² (tiêu chuẩn), Đèn nền LED",
+    "Độ phân giải Full HD",
+    "Độ tương phản 3000 (tiêu chuẩn)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng\nmạnh mẽ",
+   "desc": "Được trang bị hệ điều hành Android và bộ xử lý hiệu năng cao Intel® thế hệ 12 mới nhất, thiết bị mang lại tốc độ xử lý nhanh và vận hành mạnh mẽ. Bạn có thể tùy chọn cấu hình bộ xử lý phù hợp với môi trường kinh doanh. Với CPU có độ ổn định cao gấp 2 đến 3 lần thế hệ trước, hệ thống xử lý tác vụ nhanh chóng ngay cả trong giờ cao điểm đông khách.\n(Có tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i3-1335U",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1315U",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "TỐI ƯU HÓA\nDIỆN TÍCH LẮP ĐẶT",
+   "desc": "Đặc trưng nổi bật của mẫu Kiosk nhỏ gọn MAZIC K-2150 là kích thước tinh gọn và diện tích chân đế tối thiểu. Được thiết kế chuyên biệt cho những không gian hạn chế, sản phẩm đặc biệt phù hợp với các cửa hàng đông đúc hoặc mặt bằng có diện tích khiêm tốn.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Kết nối",
+   "title": "Khả năng mở rộng hệ thống\n& bảo trì dễ dàng",
+   "subtitle": "",
+   "desc": "MAZIC K-2150 mang đến khả năng mở rộng linh hoạt và tính sẵn sàng cao cho hệ thống. Các cổng kết nối I/O bố trí ở mặt sau sản phẩm giúp quá trình lắp đặt và bảo trì diễn ra nhanh chóng, tiết kiệm tối đa thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Thiết bị ngoại vi & Tùy chọn",
+   "title": "Bố trí tùy chọn tối ưu trải nghiệm sử dụng",
+   "subtitle": "",
+   "desc": "Các chức năng thanh toán bao gồm đầu đọc thẻ từ MSR và máy in hóa đơn được sắp xếp khoa học ở mặt trước Kiosk nhằm nâng cao hiệu quả thao tác của người dùng.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Thiết bị có thể đặt trực tiếp trên bàn hoặc quầy nhỏ, rất thuận tiện khi di chuyển và lắp đặt.\nKích thước nhỏ gọn giúp sản phẩm hòa hợp tinh tế mà không ảnh hưởng đến bố cục nội thất của cửa hàng.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Đa dạng phương thức thanh toán",
+   "desc": "MAZIC K-2150 tích hợp sẵn đầu đọc MSR, NFC và đầu đọc mã vạch, đồng thời trang bị giá đỡ thiết bị thanh toán EFT, cho phép thực hiện linh hoạt nhiều phương thức thanh toán khác nhau."
+  },
+  {
+   "cate": "",
+   "title": "Thiết kế tôn vinh nội thất cửa hàng",
+   "desc": "Viền màn hình mỏng cùng thân máy thanh thoát giúp thiết bị trở thành một điểm nhấn nội thất sang trọng khi đặt trên mặt quầy."
+  },
+  {
+   "cate": "",
+   "title": "Hệ thống phần cứng bố trí phía dưới",
+   "desc": "Để đảm bảo Kiosk vận hành vững chắc và ổn định, toàn bộ hệ thống xử lý được bố trí ở phần đế dưới, giúp tăng khả năng mở rộng và thuận tiện hơn khi bảo trì."
+  }
+ ]
+}

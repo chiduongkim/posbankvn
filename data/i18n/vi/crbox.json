@@ -1,0 +1,74 @@
+{
+ "slug": "crbox",
+ "name": "CR BOX",
+ "cate": "Box PC",
+ "intro_desc": "CR BOX là dòng Box PC siêu mỏng với hiệu năng mạnh mẽ nhờ trang bị bộ xử lý Intel® Celeron® và Core™ thế hệ mới nhất.\nThiết bị có thể ứng dụng linh hoạt trong nhiều lĩnh vực như hệ thống điều khiển chính cho kiosk, máy ATM, màn hình quảng cáo kỹ thuật số (Digital Signage), v.v.",
+ "icons_title": "SIÊU MỎNG & HIỆU NĂNG MẠNH MẼ",
+ "icons": [
+  "Thiết bị đầu cuối hoặc máy chủ POS\ncho cửa hàng bán lẻ",
+  "Thiết kế nhỏ gọn\nTiết kiệm diện tích quầy thu ngân",
+  "Vỏ kim loại nguyên khối\nĐộ bền vượt trội & tản nhiệt tối ưu",
+  "Bộ xử lý Intel® Celeron® và Core™",
+  "Đa dạng cổng I/O và ngoại vi\ncho mở rộng hệ thống",
+  "Mở rộng giao diện linh hoạt\nHỗ trợ phiên bản Serial/USB"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ vượt trội",
+   "desc": "CR BOX được trang bị bộ xử lý Intel® Celeron® và Core™ chuẩn mới nhất. Sở hữu CPU có tốc độ và hiệu suất ấn tượng, sản phẩm đáp ứng tốt nhiều lĩnh vực như kiosk tự phục vụ, giải pháp POS dạng mini PC cho ngành bán lẻ và máy tính công nghiệp nhúng trong nhà máy thông minh.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5",
+    "Intel® Core™ i3",
+    "Intel® Celeron J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "THIẾT KẾ NHỎ GỌN",
+   "desc": "CR BOX là mẫu Box PC nhỏ gọn với độ mỏng ấn tượng chỉ 25mm, giúp lắp đặt dễ dàng ngay cả trong những không gian chật hẹp. Kết hợp cùng giá đỡ treo tường hoặc ngàm chuẩn VESA, bạn có thể tùy chọn cấu hình giao diện mở rộng phiên bản USB hoặc Serial phù hợp nhu cầu.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KHẢ NĂNG MỞ RỘNG",
+   "title": "Khả năng mở rộng vượt trội",
+   "subtitle": "",
+   "desc": "CR BOX nâng cao khả năng mở rộng hệ thống thông qua khe cắm mini-PCIe bên trong, hỗ trợ tùy chọn kết nối mạng không dây LAN / Bluetooth / LTE (Wi-Fi a/b/g/n/ac, BT 4.0). Ngoài ra, tùy chọn cổng Serial mở rộng bên ngoài cung cấp tới 5 cáp cổng Serial cho phiên bản USB và 2 cáp cổng Serial cho phiên bản Serial.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "CR BOX là sản phẩm tiêu biểu của dòng Box PC, đặc biệt phát huy tối đa hiệu quả trong những môi trường lắp đặt bị giới hạn diện tích nhờ lợi thế thiết kế siêu mỏng.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "GIAO DIỆN KẾT NỐI",
+   "title": "Tùy chọn phiên bản USB / Serial",
+   "desc": "Với CR BOX, người dùng có thể lựa chọn phiên bản USB hoặc phiên bản Serial tùy theo yêu cầu giao tiếp của hệ thống. Mặt trước của cả hai phiên bản đều trang bị 1 cổng USB-C, 2 cổng USB 2.0 và 2 cổng LAN RJ-45. Ở mặt sau, phiên bản USB có 2 cổng USB 3.0 trong khi phiên bản Serial trang bị 4 cổng COM, mang lại cấu hình cổng đa dạng để tối ưu hóa cho môi trường lắp đặt và mở rộng kết nối."
+  },
+  {
+   "cate": "MÀN HÌNH UHD",
+   "title": "Hỗ trợ độ phân giải chuẩn UHD",
+   "desc": "CR BOX hỗ trợ xuất hình kép qua cổng Dual HDMI với độ phân giải lên tới 4096 x 2304 chuẩn UHD. Thiết bị đặc biệt hiệu quả cho các hệ thống phát nội dung số DID (Digital Information Display), hệ thống màn hình nhà bếp KDS (Kitchen Display System), kiosk tự phục vụ, kiosk bãi đỗ xe và máy bán hàng tự động yêu cầu chất lượng hiển thị độ phân giải cao."
+  },
+  {
+   "cate": "ĐỘ BỀN",
+   "title": "Độ bền vượt trội",
+   "desc": "CR BOX sử dụng vỏ hợp kim đúc nguyên khối (die-casting) đáp ứng tiêu chuẩn độ bền khắt khe của máy tính công nghiệp. Cấu trúc tản nhiệt hiệu quả giúp thiết bị đạt hiệu năng tối đa, vận hành êm ái không tiếng ồn và không bị suy giảm hiệu suất theo thời gian."
+  }
+ ]
+}

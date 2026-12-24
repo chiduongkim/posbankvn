@@ -1,0 +1,58 @@
+{
+ "slug": "a250-pos-printer",
+ "name": "A250",
+ "cate": "POS Printer",
+ "intro_desc": "A250 is a POS printer with a fast printer speed specification of 250mm/s. It is a high-performance POS receipt printer that meets various requirements in the restaurant and retail industry, and can use two types of paper: 2” and 3”. A250 provides SDKs for all operating systems of Windows, Android, and iOS, and boasts reliability and efficiency.",
+ "icons_title": "MODERN, FAST, EFFICIENT",
+ "icons": [
+  "2” or 3” Direct\nThermal POS Printer\nwith Auto Cutter",
+  "Compact Cube Design for\nLimited Counter Space",
+  "Various Sensors\n(Paper End, Cover Open, Black Mark)",
+  "Fast Printing\nSpeed of 250mm/s",
+  "High Resolution of\nup to 203dpi",
+  "Drop-in Paper Loading",
+  "External Buzzer",
+  "USB+Serial+Ethernet\nInterface"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "PERFORMANCE",
+   "subtitle": "High Performance",
+   "desc": "The A250 POS printer is capable of printing at a printing speed of 250mm/s, making it ideal for environments with a high volume of orders and a need to print a large number of receipts quickly. It has excellent specifications, supporting a high resolution of 203dpi and a printing width of 50mm, 58mm, and up to 80mm.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Broad and Useful Connectivity",
+   "subtitle": "",
+   "desc": "The A250 POS printer connects to a variety of business environments, including Windows, Linux, and iOS. Interfaces can be expanded via serial cable connection. It also supports enhanced connectivity with Bluetooth 5.2 and 2.4GHz WiFi.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "The A250 printer has a sophisticated and stylish design, allowing you to decide how to install it according to your business environment.\nYou can make your business neater by simply placing it on the floor or installing it on the wall (optional).",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Advanced Reliability",
+   "desc": "The A250 POS printer can be used in environments that require long-term, high-volume output with MCBF of 60 million lines, TPH of 150 km, and automatic cutting of 2 million times."
+  },
+  {
+   "cate": "",
+   "title": "User-Friendly",
+   "desc": "The A250 POS printer supports two sizes of thermal paper, 2 inches and 3 inches. The A250 POS printer can be placed on a counter or mounted on a wall to suit your business environment."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "linerless-l8",
+ "name": "L8",
+ "cate": "POS Printer",
+ "intro_desc": "L8 là giải pháp in tem nhãn không đế (Linerless Printer) thế hệ mới, mang lại đồng thời tính bền vững và hiệu quả vận hành vượt trội. Bằng việc loại bỏ rác thải giấy đế, thiết bị góp phần hỗ trợ các sáng kiến ESG, trong khi dung lượng cuộn nhãn lớn hơn giúp giảm tần suất thay giấy và nâng cao năng suất làm việc. Bên cạnh đó, chức năng cắt thông minh chỉ in đúng chiều dài nhãn cần thiết, giảm thiểu lãng phí giấy và giúp các nhà hàng, đơn vị bán lẻ vận hành tiết kiệm, bền vững hơn.",
+ "icons_title": "IN TEM LINERLESS, CẮT THÔNG MINH, VẬN HÀNH BỀN VỮNG",
+ "icons": [
+  "Hỗ trợ đa dạng\ntùy chọn giấy in",
+  "Thiết kế khối vuông nhỏ gọn\ntối ưu diện tích quầy",
+  "Đa cảm biến thông minh\n(Hết giấy, Sắp hết giấy, Có giấy và nhận diện điểm đen)",
+  "Độ phân giải cao\nlên đến 203dpi",
+  "Thay giấy nhanh kiểu Drop-in",
+  "Lắp đặt linh hoạt\n(Đặt ngang & Đặt dọc)",
+  "Còi báo ngoài"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "HIỆU NĂNG IN ẤN",
+   "subtitle": "Hiệu năng vượt trội",
+   "desc": "L8 là máy in tem nhãn Linerless kết hợp hài hòa giữa tính bền vững và năng suất. Với tốc độ in lên đến 170mm/s, máy cho phép in nhãn nhanh chóng ngay cả trong khung giờ cao điểm, đồng thời độ phân giải 203 dpi đảm bảo bản in tem nhãn luôn sắc nét và dễ đọc. Thiết kế không giấy đế giúp loại bỏ rác thải lớp lót, giảm tác động đến môi trường và nâng cao hiệu quả vận hành. L8 là giải pháp lý tưởng cho các doanh nghiệp hướng tới quy trình vận hành cửa hàng nhanh chóng và bền vững hơn.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Tích hợp mượt mà,\nKết nối ổn định",
+   "subtitle": "",
+   "desc": "L8 được thiết kế để tích hợp dễ dàng vào nhiều môi trường kinh doanh đa dạng. Hỗ trợ các nền tảng Windows, Linux, Mac, OPOS và JPOS, thiết bị đảm bảo khả năng tương thích rộng rãi trên các hệ thống POS và quản lý tem nhãn. Kết nối Bluetooth 5.2 Dual Mode và Wi-Fi 2.4GHz mang lại đường truyền không dây ổn định, trong khi cổng USB và Ethernet cung cấp tùy chọn lắp đặt linh hoạt cho mọi không gian làm việc.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Nhờ hỗ trợ cả hai phương thức lắp đặt nằm ngang và dựng dọc, L8 dễ dàng thích ứng với nhiều bố cục cửa hàng và môi trường làm việc khác nhau.\nThiết kế tiết kiệm diện tích giúp tối ưu hóa không gian quầy thao tác quý giá mà vẫn duy trì sự thuận tiện và hiệu quả vận hành.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "GIẢM THIỂU RÁC THẢI",
+   "desc": "Thiết kế giấy in không đế Linerless loại bỏ hoàn toàn nhu cầu sử dụng lớp giấy lót bỏ đi, giúp giảm lượng rác thải, hạn chế tác động đến môi trường và thúc đẩy hoạt động kinh doanh bền vững."
+  },
+  {
+   "cate": "",
+   "title": "NÂNG CAO HIỆU SUẤT",
+   "desc": "Với tốc độ in nhanh lên đến 170mm/s và không cần xử lý rác giấy đế, L8 giúp tinh gọn quy trình in dán nhãn, giảm thời gian chờ và nâng cao hiệu suất vận hành tổng thể."
+  }
+ ]
+}

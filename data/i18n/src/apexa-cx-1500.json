@@ -1,0 +1,94 @@
+{
+ "slug": "apexa-cx-1500",
+ "name": "APEXA CX-1500",
+ "cate": "Modular POS",
+ "intro_desc": "APEXA CX 1500 has improved economic efficiency and convenience by applying SATA SSD to APEXA CORE's compact 15-inch display. It applies 12th generation CPU to realize excellent performance of the system in restaurants and retail stores without functional degradation. It uses ultra-thin bezel and 7H tempered glass monitor, and can install more optional devices by using external I/O box.",
+ "icons_title": "IMPROVED AND EXPANDED PERFORMANCE",
+ "icons": [
+  "Ultra thin bezel",
+  "Intel’s latest Processors",
+  "SATA SSD",
+  "Interface extension with External I/O Box",
+  "Slim design,\nmodern interior design",
+  "7H industrial grade monitor for longevity",
+  "Tool-less MSR Installation",
+  "Smart design reducing overall box size"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15” 7H reinforced glass monitor\nIncreased precision\nand reliability of touch",
+   "desc": "APEXA CX has improved touch response through the ITO hollow pattern process with higher resolution and visibility and higher touch precision and reliability.",
+   "stat_keys": [
+    "TFT LCD / PCAP touch",
+    "cd/㎡ brightness, Backlight",
+    "Resolution",
+    "reinforced glass monitor"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful Performance",
+   "desc": "Equipped with the Intel® Celeron® N95/N97 processor, it is the latest CPU and can handle tasks quickly with improved speed and performance. It is designed for effective cooling and dust prevention to ensure stable and continuous use.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Clear the payment process\nRefining the store environment",
+   "desc": "The monitor with ultra-thin bezel expands the size of the payment screen, creating a comfortable and convenient environment for users. The slim design of the product helps create space design.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Easy expansion\nEasy maintenance",
+   "subtitle": "",
+   "desc": "It has the most essential USB and serial I/O ports in the store and has easy expandability through the interface. The input/output ports on the back of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Many options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "The POS system can be configured conveniently by providing various options necessary for improved customer convenience and efficient store operation, such as IC/MS card reader, second display, and printer. In particular, the MSR can be conveniently attached and detached without any tools.",
+   "stat_keys": [
+    "Second display",
+    "Customer display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It supports various installation methods so that it can be installed flexibly to suit various store environments.\nIt can be freely installed on the counter or on the wall.",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Economical storage",
+   "desc": "APEXA CX has improved cost-effectiveness by applying SATA SSD memory, and maintenance is also easy as you can replace the SSD by opening only the rear case."
+  },
+  {
+   "cate": "",
+   "title": "Slim design,\nmodern interior design",
+   "desc": "The display design with a thin bezel and the soft design of the POS stand transform what could otherwise be a rigid payment environment into an approachable atmosphere without resistance."
+  }
+ ]
+}

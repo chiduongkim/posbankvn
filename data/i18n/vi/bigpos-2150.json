@@ -1,0 +1,100 @@
+{
+ "slug": "bigpos-2150",
+ "name": "BIGPOS 2150",
+ "cate": "Kiosk",
+ "intro_desc": "BIGPOS® 2150 là mẫu Self-Service Kiosk thế hệ mới hoàn toàn dành cho cửa hàng bán lẻ và nhà hàng phục vụ nhanh. Sản phẩm mang đến diện mạo sang trọng, lắp đặt dễ dàng và bảo trì nhanh chóng vượt trội. Được thiết kế đáp ứng nhu cầu kinh doanh đa dạng, BIGPOS® 2150 tích hợp nhiều tính năng phong phú cùng hệ thống thiết bị ngoại vi và tùy chọn linh hoạt.\nBIGPOS® 2150 dễ sử dụng đến bất ngờ, đưa công nghệ tự phục vụ vươn tới thế hệ tiếp theo.\nSản phẩm hỗ trợ nâng cấp CPU Intel thế hệ 13.",
+ "icons_title": "THẾ HỆ TIẾP THEO CỦA CÔNG NGHỆ TỰ PHỤC VỤ",
+ "icons": [
+  "Màn hình cảm ứng\n21.5″ Full HD PCAP",
+  "Hỗ trợ hệ điều hành\nWindows và Android",
+  "Tùy chọn đa dạng (Máy quét,\nMSR/SCR, NFC, Máy in, Camera)",
+  "Thiết kế mô-đun\n(Lắp đặt dễ dàng)",
+  "Bảo trì thuận tiện (Tiếp cận\nlinh kiện nhanh chóng)",
+  "Lắp đặt linh hoạt\n(Đứng sàn / Treo tường / Đặt bàn)",
+  "Thiết kế nhỏ gọn,\nmỏng nhẹ, sang trọng",
+  "Khả năng tùy biến cao\n(Hỗ trợ yêu cầu OEM/ODM)"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Cảm ứng đa điểm PCAP (10 điểm)\nPhẳng hoàn toàn (Không viền)",
+   "desc": "Kiosk là điểm chạm quan trọng kết nối giữa cửa hàng và khách hàng. BIGPOS 2150 mang đến vẻ sang trọng cho không gian kinh doanh và sự thân thiện với người dùng. Sản phẩm được phát triển nhằm tối ưu sự thuận tiện khi sử dụng thông qua thiết kế thanh lịch, kiến trúc mô-đun và màn hình cảm ứng đa điểm PCAP. Thiết kế công thái học với góc nghiêng màn hình 7° mang lại tư thế thao tác thoải mái hơn cho người dùng trên BIGPOS 2150.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 300 cd/m² (tiêu chuẩn), Đèn nền LED",
+    "Độ phân giải Full HD",
+    "Độ tương phản 3000 (tiêu chuẩn)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ",
+   "desc": "BIGPOS® trang bị dòng CPU Intel® mới nhất mang lại tốc độ vượt trội và hiệu năng xử lý mạnh mẽ, đáp ứng trọn vẹn các môi trường và nhu cầu kinh doanh đa dạng của khách hàng.\n(Có tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "ĐƠN GIẢN TRONG\nMỌI CHI TIẾT",
+   "desc": "Kiosk là giao diện kết nối trực tiếp giữa cửa hàng và khách hàng, vì vậy kiểu dáng và cảm nhận sử dụng đóng vai trò quyết định đối với trải nghiệm khách hàng. Đường nét bo cong mềm mại tạo nên phong cách sang trọng cho BIGPOS® 2150, nâng tầm không gian cửa hàng và tạo sự gần gũi với người dùng. BIGPOS® 2150 thiết lập chuẩn mực mới cho Kiosk và công nghệ tự phục vụ.\nBIGPOS® 2150 tối giản trong từng thao tác. Thiết kế nhỏ gọn dạng mô-đun giúp vận chuyển và lắp đặt dễ dàng. Khi thay giấy in, chỉ cần mở nắp và đặt cuộn giấy vào tương tự máy in hóa đơn thông thường. Khả năng tiếp cận tức thì các linh kiện bên trong giúp rút ngắn thời gian bảo trì, giúp việc vận hành Kiosk trên BIGPOS® 2150 trở nên nhẹ nhàng hơn bao giờ hết.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Thiết bị ngoại vi & Tùy chọn",
+   "subtitle": "",
+   "desc": "BIGPOS® 2150 cung cấp các tùy chọn tích hợp sẵn gồm Camera, đầu đọc NFC/RFID, đầu đọc mã vạch, đầu đọc thẻ MSR/SCR và máy in hóa đơn. Ngoài ra, phần chân đế có thể tùy biến linh hoạt với nhiều tính năng mở rộng theo nhu cầu kinh doanh như giá đỡ thiết bị thanh toán thẻ, mô-đun xử lý tiền mặt, đầu đọc hộ chiếu hoặc căn cước, máy in vé hoặc tài liệu, bộ lưu điện UPS và nhiều tùy chọn khác.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Với khả năng cấu hình linh hoạt cao, BIGPOS® dễ dàng tích hợp cùng thiết bị thanh toán EMV, đầu nhận tiền mặt, máy quét mã vạch, NFC hoặc loa. Người dùng có thể lựa chọn giữa 4 dòng bộ xử lý Intel® cùng hệ điều hành Windows hoặc Android. Chân đế được thiết kế để đáp ứng các chức năng chuyên biệt theo yêu cầu khách hàng. Có thể lắp đặt đứng sàn, treo tường hoặc đặt trên quầy tùy theo mô hình kinh doanh.",
+   "stat_keys": [],
+   "captions": [
+    "Chân đế đứng sàn",
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Kiến trúc dạng mô-đun",
+   "desc": "Tối đa hóa sự thuận tiện khi lắp đặt và bảo trì nhờ thiết kế tách rời mô-đun phần trên và phần dưới. BIGPOS 2150 cung cấp các tùy chọn tích hợp sẵn giúp người dùng dễ dàng lắp đặt ngay tại điểm bán: chỉ cần kết nối phần thân trên, thân dưới và tấm đế bằng vài ốc vít! Thiết bị chỉ nặng bằng 60% và rộng bằng 80% so với các dòng Kiosk khác có cùng cấu hình, đủ nhẹ và gọn để vận chuyển qua dịch vụ chuyển phát nhanh. Thiết kế mô-đun giúp quá trình lắp ráp và triển khai diễn ra cực kỳ nhanh chóng."
+  },
+  {
+   "cate": "",
+   "title": "Digital Signage",
+   "desc": "BIGPOS® có thể sử dụng như màn hình quảng cáo Digital Signage tại điểm kinh doanh. Với hiệu năng mạnh mẽ, thiết bị cho phép trình chiếu hình ảnh và video sắc nét song song với đầy đủ chức năng của một hệ thống Kiosk."
+  },
+  {
+   "cate": "",
+   "title": "Tiết kiệm thời gian và chi phí",
+   "desc": "BIGPOS® 2150 được thiết kế giúp tiếp cận nhanh hệ thống cổng kết nối I/O. Nhờ bảng cổng I/O đặt ở mặt dưới của cụm thân trên BIGPOS® 2150, công tác kỹ thuật và bảo trì tại hiện trường trở nên dễ dàng và nhanh chóng hơn nhiều. Bên cạnh đó, cơ chế nạp giấy thả cuộn (drop-in) tương tự máy in POS thông thường giúp nhân viên thay giấy in ngay lập tức một cách thuận tiện."
+  }
+ ]
+}

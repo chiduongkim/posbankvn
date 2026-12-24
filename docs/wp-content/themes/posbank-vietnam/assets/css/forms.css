@@ -1,0 +1,130 @@
+/* =========================================================================
+   FORMS — Contact Inquiry Table (.tbw01), CAPTCHA & Alerts
+   ========================================================================= */
+
+.tbl-wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.tbw01 th {
+  width: 180px;
+  font-weight: 600;
+  color: #1e293b;
+  vertical-align: middle;
+}
+
+.tbw01 td .form-item {
+  margin-top: 0 !important;
+}
+
+.tbw01 td .inp {
+  border: 1px solid #dcdcdc !important;
+  padding: 0 14px !important;
+  height: 44px;
+  background: #ffffff;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.tbw01 td .textarea {
+  width: 100%;
+  min-height: 150px;
+  border: 1px solid #dcdcdc;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.tbw01 td .inp:focus,
+.tbw01 td .textarea:focus {
+  border-color: var(--pb-blue) !important;
+  outline: none;
+}
+
+.tbw01 .wish_div {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 170px;
+  padding: 5px 0;
+  font-size: 14.5px;
+}
+
+.pb-captcha-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pb-captcha-input-wrap {
+  width: 180px;
+}
+
+.pb-captcha-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 130px;
+  height: 44px;
+  padding: 0 16px;
+  background: var(--pb-navy);
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-radius: 4px;
+  user-select: none;
+}
+
+.pb-captcha-refresh {
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid #d5d5d5;
+  background: #f8f8f8;
+  color: #333333;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pb-captcha-refresh:hover {
+  background: #eaeaea;
+}
+
+.page-btn-wrap button {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.page-btn-wrap button:hover {
+  opacity: 0.9;
+}
+
+.pb-form-alert {
+  max-width: 1040px;
+  margin: 20px auto 0;
+  padding: 14px 18px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 500;
+  display: none;
+  text-align: center;
+}
+
+.pb-form-alert.success {
+  display: block;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  color: #065f46;
+}
+
+.pb-form-alert.error {
+  display: block;
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}

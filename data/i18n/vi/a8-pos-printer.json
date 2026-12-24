@@ -1,0 +1,60 @@
+{
+ "slug": "a8-pos-printer",
+ "name": "A8",
+ "cate": "POS Printer",
+ "intro_desc": "A8 là dòng máy in hóa đơn POS Printer dạng khối vuông nhỏ gọn mới của POSBANK.\nKích thước nhỏ gọn giúp thiết bị phát huy tối đa hiệu quả trong những không gian quầy thu ngân chật hẹp.\nThiết kế linh hoạt cho phép chuyển đổi hướng ra giấy từ mặt trên sang mặt trước.\nĐể nâng cao trải nghiệm khách hàng, A8 tương thích hoàn hảo với các hệ điều hành di động hàng đầu như Android và iOS.",
+ "icons_title": "NHỎ GỌN, ĐÁNG TIN CẬY, BỀN BỈ",
+ "icons": [
+  "Máy in nhiệt POS Printer 3”\nchống kẹt giấy",
+  "Thiết kế khối vuông nhỏ gọn\ntối ưu diện tích quầy",
+  "Ra giấy mặt trên & mặt trước\nvận hành linh hoạt",
+  "Tốc độ in nhanh\nlên đến 250mm/s",
+  "Độ phân giải cao\nlên đến 203dpi",
+  "Serial+USB+Ethernet\n(Tùy chọn: Wi-Fi+Bluetooth)",
+  "Tùy chọn giao tiếp Bluetooth & Wi-Fi\ncho thiết bị di động",
+  "Tối ưu cho mPOS, tương thích\nAndroid và iOS"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "HIỆU NĂNG IN ẤN",
+   "subtitle": "Hiệu năng cao",
+   "desc": "A8 là máy in tốc độ nhanh đạt 250mm/s, giúp bạn phục vụ khách hàng nhanh chóng hơn trong ngành bán lẻ và F&B. Sự lựa chọn lý tưởng cho các quầy thu ngân bận rộn, với độ phân giải 203 dpi đảm bảo chữ in và đồ họa luôn sắc nét, rõ ràng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Khả năng tương thích và kết nối",
+   "subtitle": "",
+   "desc": "A8 tương thích với Android và iOS – hai hệ điều hành di động hàng đầu hiện nay. Máy in cung cấp các giao tiếp USB, Serial và Ethernet, đồng thời hỗ trợ đa dạng tùy chọn kết nối không dây Wi-Fi và Bluetooth, cho phép A8 vận hành linh hoạt trên cả hệ thống mạng có dây và không dây.",
+   "stat_keys": [
+    ""
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Thiết kế khối vuông nhỏ gọn mang đậm phong cách của các không gian bán lẻ hiện đại. Kích thước tối ưu này mang lại hiệu quả tiết kiệm diện tích cùng cấu trúc linh hoạt\nhỗ trợ ra giấy cả ở mặt trên và mặt trước. Dù đặt trên mặt quầy hay dưới gầm quầy, bạn đều có thể bố trí máy ở bất kỳ đâu phù hợp nhất.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "ĐỘ TIN CẬY",
+   "title": "Độ bền vượt trội",
+   "desc": "Với độ bền cơ học MCBF 60 triệu dòng, tuổi thọ đầu in TPH 150 km và dao cắt tự động Auto Cutter đạt 1,5 triệu lần cắt, A8 đảm bảo độ bền vượt trội để hoạt động lâu dài trong các môi trường in ấn khối lượng lớn."
+  },
+  {
+   "cate": "TÍNH LINH HOẠT",
+   "title": "Thân thiện với người dùng",
+   "desc": "Sử dụng cuộn giấy khổ 3” thông dụng cùng nhiều phương thức lắp đặt như đặt trên mặt quầy, dưới gầm quầy hoặc treo tường, người dùng dễ dàng bố trí A8 phù hợp với nhu cầu kinh doanh riêng."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "apexa-cx-1500",
+ "name": "APEXA CX-1500",
+ "cate": "POS dạng Module",
+ "intro_desc": "APEXA CX 1500 nâng cao hiệu quả kinh tế và tính tiện dụng nhờ trang bị ổ cứng SATA SSD trên nền tảng màn hình 15 inch nhỏ gọn của dòng APEXA CORE. Thiết bị sử dụng CPU thế hệ 12 mang lại hiệu năng vận hành xuất sắc cho các nhà hàng và cửa hàng bán lẻ mà không làm suy giảm tính năng. Sản phẩm sở hữu màn hình viền siêu mỏng với mặt kính cường lực 7H, đồng thời cho phép kết nối thêm nhiều thiết bị tùy chọn thông qua hộp mở rộng I/O rời.",
+ "icons_title": "HIỆU NĂNG CẢI TIẾN VÀ MỞ RỘNG",
+ "icons": [
+  "Viền màn hình siêu mỏng",
+  "Bộ xử lý Intel thế hệ mới nhất",
+  "Ổ cứng SATA SSD",
+  "Mở rộng cổng giao tiếp với hộp I/O rời",
+  "Thiết kế thanh mảnh,\nhài hòa không gian hiện đại",
+  "Màn hình chuẩn công nghiệp 7H bền bỉ",
+  "Lắp đặt MSR không cần dụng cụ",
+  "Thiết kế thông minh tối giản kích thước đóng gói"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình kính cường lực 7H 15”\nTăng cường độ chính xác\nvà độ tin cậy khi chạm",
+   "desc": "APEXA CX cải thiện khả năng phản hồi cảm ứng thông qua quy trình tạo mạch ITO rỗng, mang lại độ phân giải và khả năng hiển thị cao hơn cùng độ chính xác và độ ổn định vượt trội khi thao tác chạm.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng (cd/m²), đèn nền",
+    "Độ phân giải",
+    "Màn hình kính cường lực"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ",
+   "desc": "Được trang bị bộ xử lý Intel® Celeron® N95/N97 thế hệ mới, thiết bị xử lý nhanh gọn các tác vụ với tốc độ và hiệu năng vượt trội. Hệ thống được thiết kế tối ưu cho khả năng tản nhiệt và ngăn bụi hiệu quả, đảm bảo vận hành ổn định và liên tục.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thanh toán trực quan, mạch lạc\nNâng tầm không gian cửa hàng",
+   "desc": "Màn hình viền siêu mỏng giúp mở rộng diện tích hiển thị khi thanh toán, tạo môi trường làm việc thoải mái và thuận tiện cho người dùng. Kiểu dáng thanh mảnh của sản phẩm góp phần kiến tạo không gian quầy thu ngân tinh tế.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Dễ dàng mở rộng\nThuận tiện bảo trì",
+   "subtitle": "",
+   "desc": "Thiết bị tích hợp đầy đủ các cổng I/O USB và Serial thiết yếu nhất tại cửa hàng cùng khả năng mở rộng linh hoạt qua giao diện kết nối. Các cổng vào/ra ở mặt sau sản phẩm giúp lắp đặt và bảo trì nhanh chóng, tiết kiệm thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Đa dạng tùy chọn\nCấu hình thiết bị thuận tiện",
+   "subtitle": "",
+   "desc": "Hệ thống POS có thể được cấu hình linh hoạt với nhiều tùy chọn thiết thực nhằm nâng cao sự tiện lợi cho khách hàng và tối ưu hiệu quả vận hành cửa hàng, như đầu đọc thẻ IC Card / MSR, màn hình phụ (Second Display) và máy in. Đặc biệt, đầu đọc thẻ từ MSR có thể tháo lắp dễ dàng mà không cần bất kỳ dụng cụ nào.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Hỗ trợ nhiều phương thức lắp đặt linh hoạt để phù hợp với đa dạng không gian cửa hàng.\nCó thể bố trí tự do trên mặt quầy hoặc treo tường.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Lưu trữ tiết kiệm chi phí",
+   "desc": "APEXA CX tối ưu hiệu quả đầu tư nhờ sử dụng bộ nhớ lưu trữ SATA SSD, đồng thời giúp việc bảo trì trở nên đơn giản khi chỉ cần mở nắp lưng là có thể thay thế SSD."
+  },
+  {
+   "cate": "",
+   "title": "Thiết kế thanh mảnh,\nhài hòa không gian hiện đại",
+   "desc": "Màn hình viền mỏng kết hợp cùng chân đế POS có đường nét mềm mại giúp biến khu vực thanh toán vốn khô cứng trở nên thân thiện, hiện đại và gần gũi hơn."
+  }
+ ]
+}

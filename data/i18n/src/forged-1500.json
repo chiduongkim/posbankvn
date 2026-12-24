@@ -1,0 +1,100 @@
+{
+ "slug": "forged-1500",
+ "name": "FORGED 1500",
+ "cate": "High-end Premium POS",
+ "intro_desc": "FORGED 1500 is a premium 15-inch POS with excellent performance and sensuous design. Optimized for the restaurant industry and retail distribution environment, FORGED is equipped with a high-performance 13th generation Intel CPU and maximizes the efficiency and space utilization of the store through a waterproof and dustproof design, ultra-slim bezel, and various installation compatibility. The slide-in modular I/O box is designed to flexibly expand the necessary ports according to the user's environment, and it boasts excellent connectivity by providing various interfaces such as powered USB as standard.",
+ "icons_title": "REDEFINING RUGGED ELEGANCE",
+ "icons": [
+  "Aluminum die casting",
+  "Ultra slim bezel & curve",
+  "Intel 13th generation\nhigh-performance processor",
+  "Slide-in type expansion\nI/O box",
+  "Enhanced durability with\nwater and dust resistance",
+  "Rear open RAM/SSD\nreplacement structure",
+  "VESA mounting and various\ninstallation options",
+  "Quick installation/\nmaintenance"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "Ultra slim bezel and\nadjustable screen angle",
+   "desc": "FORGED 1500 is a 15-inch square display with a thin bezel and minimal curves that blends perfectly with sophisticated store interiors. The slim top and left and right bezels are the thinnest among POSBANK’s high-end lineup, and the display is made of high-strength tempered glass to maximize durability and clarity. The touch angle can be adjusted to enhance user convenience.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "400cd/㎡ brightness, Backlight",
+    "Resolution",
+    "Reinforced glass monitor"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "More powerful and\nfaster performance",
+   "desc": "FORGED is equipped with Intel 13th generation Core i5/i3 processors to provide powerful performance that can quickly process complex tasks.It operates stably even in crowded store environments, and you can implement a system optimized for the business environment with customer-tailored configurations.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1335U",
+    "Intel® Core™ i3-1315U"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Minimal design that adds\nelegance to simplicity",
+   "desc": "FORGED 1500 has perfected the POS design with a solid 15-inch square display and a stable stand configuration. The ultra-slim bezel on the top and left and right, and the thickness of the refined curve give a sophisticated and trendy impression, and the high-quality fabric pattern applied to the rear stand adds a sensual detail. It also supports VESA mounting, so it can perfectly respond to various installation environments such as wall mounting, arm, and desk mount, satisfying both practicality and space efficiency.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Powerful expandability\nwithout compromising design",
+   "subtitle": "",
+   "desc": "FORGED supports various ports including a powered USB port, and can be expanded when needed through a modular external I/O box. You can connect various peripherals according to the project environment without compromising the design integrity.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Customized options for\nevery store",
+   "subtitle": "",
+   "desc": "Supports various peripherals and options to enhance user convenience, such as IC/MS card readers, second displays of various sizes, and VFDs. In particular, FORGED can be directly connected to the main body without a separate cable when connecting a second display, making wiring simple and installation easy.",
+   "stat_keys": [
+    "2nd Display",
+    "2nd Display (Cableless)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It is flexible enough to fit a variety of environments, including walls, desks, and kiosks, and is optimized as an all-in-one POS for the retail and food service industries. It is designed to maximize performance and functionality while minimizing installation space, taking customer experience and store operations to the next level.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Fanless Aluminum Heat Dissipation Design",
+   "desc": "FORGED has adopted a fanless thermal management system that enables efficient heat control without a separate fan. It evenly distributes heat throughout the aluminum case, enabling stable operation without noise, and minimizes internal dust inflow, thereby enhancing long-term product reliability and durability. This design provides comfort and convenience of maintenance in the POS operating environment."
+  },
+  {
+   "cate": "",
+   "title": "Modular Expansion I/O Box",
+   "desc": "The hidden slide-in I/O box at the bottom allows for easy expansion according to customer needs while maintaining design integrity."
+  },
+  {
+   "cate": "",
+   "title": "Easy-to-maintain structure,\nflexible installation",
+   "desc": "You can directly replace the RAM and SSD by opening the back cover, making it easy to upgrade and maintain. FORGED is basically equipped with a VESA mount, so it can be flexibly installed in various environments such as kiosks, SCOs, and wall mounts."
+  }
+ ]
+}

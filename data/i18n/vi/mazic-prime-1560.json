@@ -1,0 +1,101 @@
+{
+ "slug": "mazic-prime-1560",
+ "name": "MAZIC PRIME 1560",
+ "cate": "POS cao cấp",
+ "intro_desc": "MAZIC PRIME 1560 là dòng máy POS đáp ứng trọn vẹn nhu cầu của phân khúc khách hàng cao cấp với bộ tản nhiệt nâng cấp và thiết kế mỏng gọn hơn so với dòng MAZIC cao cấp trước đây. Trang bị CPU thế hệ 12, viền màn hình 15.6 inch mỏng hơn cùng hệ thống cổng giao tiếp phong phú hỗ trợ kết nối lên đến 10 cổng USB, đây là thiết bị POS tối ưu chi phí hoàn hảo cho ngành dịch vụ. Thiết bị hỗ trợ CPU Intel thế hệ 13.",
+ "icons_title": "NHỎ GỌN NHƯNG MẠNH MẼ VƯỢT TRỘI",
+ "icons": [
+  "Vỏ nhôm đúc nguyên khối\n(Die-casting)",
+  "Viền màn hình siêu mỏng",
+  "Bộ xử lý Intel thế hệ mới nhất",
+  "Mở rộng giao tiếp với\nhộp I/O rời",
+  "Hệ thống không quạt Fanless\n(cả Core và Celeron)",
+  "Dễ dàng nâng cấp RAM và SSD",
+  "Điều chỉnh độ cao &\ngóc nhìn linh hoạt",
+  "Lắp đặt và bảo trì nhanh chóng"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình kính cường lực 7H 15.6”\nTăng cường độ chính xác\nvà độ tin cậy cảm ứng",
+   "desc": "MAZIC PRIME không chỉ thu gọn tối đa kích thước viền trên và hai cạnh trái phải của màn hình mà còn trang bị kính cường lực 7H, mang lại hình ảnh sáng rõ hơn cùng hiệu suất tiết kiệm năng lượng cao hơn. Với độ tin cậy MTBF đạt trên 30.000 giờ và tuổi thọ màn hình bền bỉ, sản phẩm mang lại hiệu quả đầu tư vượt trội cho doanh nghiệp.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng cd/㎡, đèn nền",
+    "Độ phân giải",
+    "Màn hình kính cường lực"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ",
+   "desc": "MAZIC PRIME được trang bị bộ xử lý hiệu năng cao mới nhất của Intel® (Core™ i5/i3), mang lại tốc độ vượt trội và khả năng xử lý mạnh mẽ. Bạn có thể lựa chọn cấu hình bộ xử lý phù hợp với môi trường kinh doanh của mình. Hiệu năng ổn định giúp xử lý công việc nhanh chóng ngay cả tại các cửa hàng đông khách.\n(Hỗ trợ tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Bản lề kép thanh lịch &\nbền bỉ chắc chắn",
+   "desc": "Thiết kế đặc trưng của dòng MAZIC là cấu trúc bản lề kép (Dual Hinge) cho phép MAZIC PRIME gập phẳng hoàn toàn. Cấu trúc bản lề kép đột phá giúp mọi nhân viên thao tác thoải mái thông qua việc dễ dàng điều chỉnh độ cao và góc nhìn màn hình, đồng thời kiểu dáng hiện đại, nổi bật phù hợp hoàn hảo với mọi không gian bán lẻ và nhà hàng - khách sạn. Ngoài ra, kích thước đóng gói tinh gọn của MAZIC PRIME còn giúp tiết kiệm đáng kể chi phí vận chuyển và lưu kho.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Khả năng mở rộng và sẵn sàng cao\nDễ dàng bảo trì",
+   "subtitle": "",
+   "desc": "MAZIC PRIME được thiết kế cho phép người dùng sử dụng lên đến 10 cổng USB, mang lại khả năng mở rộng và tính sẵn sàng cao cho hệ thống. Các cổng I/O bố trí ở mặt sau sản phẩm giúp quá trình lắp đặt và bảo trì diễn ra nhanh chóng, tiết kiệm thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Đa dạng tùy chọn\nCấu hình thiết bị thuận tiện",
+   "subtitle": "",
+   "desc": "Hệ thống POS có thể được cấu hình thuận tiện với nhiều tùy chọn thiết yếu giúp nâng cao trải nghiệm khách hàng và hiệu quả vận hành cửa hàng như đầu đọc thẻ IC Card/MSR, màn hình phụ Second Display và máy in hóa đơn. Đặc biệt, đầu đọc thẻ từ MSR có thể tháo lắp dễ dàng mà không cần dụng cụ.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình rộng 15.6\" nhỏ gọn giúp tiết kiệm diện tích lắp đặt nhưng vẫn hiển thị được nhiều thông tin hơn trên màn hình.\nMAZIC PRIME là lời giải lý tưởng cho các doanh nghiệp F&B, khách sạn hay bán lẻ đang tìm kiếm giải pháp tối ưu không gian quầy POS.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Tối ưu hiệu quả tản nhiệt",
+   "desc": "Nâng cấp lên hệ thống POS có độ hoàn thiện chính xác, bề mặt mượt mà và tỷ lệ độ bền trên trọng lượng vượt trội nhờ quy trình đúc nhôm nguyên khối Die-casting."
+  },
+  {
+   "cate": "",
+   "title": "Dễ dàng thay thế\nRAM và SSD",
+   "desc": "Có thể thay thế trực tiếp RAM và SSD bằng cách mở nắp lưng sản phẩm, giúp việc nâng cấp và bảo trì hệ thống POS trở nên vô cùng thuận tiện."
+  },
+  {
+   "cate": "",
+   "title": "Nâng tầm tinh hoa thiết kế",
+   "desc": "MAZIC PRIME tô điểm thêm nét sang trọng cho ngôn ngữ thiết kế MAZIC với độ dày uốn cong thanh mảnh hơn."
+  }
+ ]
+}

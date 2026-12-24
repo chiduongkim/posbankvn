@@ -1,0 +1,58 @@
+{
+ "slug": "a6e-pos-printer",
+ "name": "A6E",
+ "cate": "POS Printer",
+ "intro_desc": "A6E là mẫu máy in hóa đơn POS Printer mang thiết kế thanh lịch mới của POSBANK, giúp không gian kinh doanh của bạn trở nên gọn gàng và tinh tế hơn. Bạn có thể tùy chọn khổ cuộn giấy giữa 2” và 3”. A6E hỗ trợ in độ phân giải cao 203 dpi cùng tốc độ nhanh 220mm/s, với kích thước nhỏ gọn đặc biệt phát huy hiệu quả tại những quầy thu ngân hạn chế diện tích. Nhiều tính năng bổ trợ như cắt giấy tự động Auto Cutter và 3 kiểu chuông báo giai điệu giúp nâng cao hiệu suất vận hành.",
+ "icons_title": "GỌN GÀNG, TINH GIẢN, THANH LỊCH",
+ "icons": [
+  "Máy in nhiệt POS Printer\nkhổ 2” hoặc 3”\ntích hợp Auto Cutter",
+  "Thiết kế khối vuông nhỏ gọn\ntối ưu diện tích quầy",
+  "Đa cảm biến thông minh\n(Hết giấy, Mở nắp, Điểm đen)",
+  "Tốc độ in nhanh\n220mm/s",
+  "Độ phân giải cao\nlên đến 203dpi",
+  "Thay giấy nhanh kiểu Drop-in",
+  "Chuông báo thông minh\n3 kiểu giai điệu",
+  "Cổng kết nối\nUSB+Serial+Ethernet"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "HIỆU NĂNG IN ẤN",
+   "subtitle": "Hiệu năng cao",
+   "desc": "A6E là dòng máy in tốc độ cao đạt 220mm/s, giúp bạn phục vụ khách hàng nhanh chóng hơn trong lĩnh vực bán lẻ, nhà hàng và khách sạn. Thiết kế vừa vặn lý tưởng cho những quầy thu ngân đông đúc, kết hợp cùng độ phân giải 203 dpi đảm bảo bản in văn bản và đồ họa luôn sắc nét, rõ ràng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối đa dạng và tiện lợi",
+   "subtitle": "",
+   "desc": "A6E trang bị đầy đủ các cổng giao tiếp USB, Serial và Ethernet, đồng thời dễ dàng kết nối trong nhiều môi trường hệ thống doanh nghiệp khác nhau bao gồm Windows, Linux và Mac.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "A6E có thể bố trí linh hoạt trên mặt quầy hoặc treo tường tùy theo môi trường và nhu cầu kinh doanh của bạn.\nA6E mang đến trải nghiệm người dùng tuyệt vời với đầy đủ chức năng của một máy in POS Printer tiêu chuẩn.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "ĐỘ TIN CẬY",
+   "title": "Độ bền vượt trội",
+   "desc": "Với chỉ số độ bền MCBF 80.000 giờ, tuổi thọ đầu in TPH 100 km và dao cắt tự động Auto Cutter đạt 1,5 triệu lần cắt, A6E đủ bền bỉ để vận hành lâu dài và ổn định trong các môi trường in ấn khối lượng lớn."
+  },
+  {
+   "cate": "TÍNH LINH HOẠT",
+   "title": "Thân thiện với người dùng",
+   "desc": "Khổ cuộn giấy có thể tùy chọn giữa 2″ và 3″, cùng phương thức lắp đặt để bàn hoặc treo tường giúp khách hàng dễ dàng vận hành A6E đáp ứng đúng nhu cầu kinh doanh thực tế."
+  }
+ ]
+}

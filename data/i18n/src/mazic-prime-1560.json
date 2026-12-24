@@ -1,0 +1,101 @@
+{
+ "slug": "mazic-prime-1560",
+ "name": "MAZIC PRIME 1560",
+ "cate": "High-end POS",
+ "intro_desc": "MAZIC PRIME 1560 is a POS that actively reflects the needs of high-end customers with an upgraded heat sink and a thinner design than the existing high-end MAZIC. It is a cost-effective POS terminal optimized for the service industry by implementing the 12th generation CPUs, making the bezel of the 15.6-inch display thinner, and designing the interface richer so that up to 10 USBs can be connected. This device supports the 13th generation Intel CPU.",
+ "icons_title": "COMPACT WIDE POWERHOUSE",
+ "icons": [
+  "Aluminum die casting",
+  "Ultra thin bezel",
+  "Intel’s latest Processors",
+  "Interface extension\nwith External I/O Box",
+  "Fanless system\n(both Core and Celeron)",
+  "Easy upgrades of RAM and SSD",
+  "Adjustable Height\n& Viewing Angle",
+  "Fast installation/maintenance"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15.6” 7H reinforced glass monitor\nIncreased precision\nand reliability of touch",
+   "desc": "The MAZIC PRIME not only minimizes the size of the top and left and right bezels of the monitor, but also provides brighter and clearer images and higher energy efficiency by applying 7H reinforced glass to the display. It has reliability of MTBF of 30,000 hours or more, and it is a product with improved cost-effectiveness with a display with an extended product lifespan.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "cd/㎡ brightness, Backlight",
+    "Resolution",
+    "Reinforced glass monitor"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful Performance",
+   "desc": "MAZIC PRIME is equipped with Intel®'s latest high-performance processor (Core™ i5/i3), providing improved speed and powerful performance. You can select a processor to suit your business environment. Stable performance allows for quick work processing in crowded stores.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Elegant & Robust\nDual Hinge",
+   "desc": "MAZIC’s signature design is Dual Hinge which enables MAZIC PRIME to fold it as flat. MAZIC PRIME’s innovative dual hinge structure makes suitable usage for everyone to work with by easily adjusting the height and viewing angle of the system while the modern design and outstanding presence go well with any retail and hospitality settings. In addition, MAZIC PRIME’s minimized packaging size offers reduced logistics and storage costs.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "System Scalability and Availability\nEasy maintenance",
+   "subtitle": "",
+   "desc": "MAZIC PRIME is designed so that users can use up to 10 USB ports, so the system has high expandability and availability. I/O ports on the rear of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Many options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "The POS system can be configured conveniently by providing various options necessary for improved customer convenience and efficient store operation, such as IC/MS card reader, second display, and printer. In particular, the MSR can be conveniently attached and detached without any tools.",
+   "stat_keys": [
+    "2nd Display",
+    "Customer Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15.6\" widescreen offers a smaller installation space with more information on the screen.\nMAZIC PRIME will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Efficient use of heat sink",
+   "desc": "Upgraded to a POS system with precision, smoothness, and good strength-to-weight ratio through aluminum die-casting process."
+  },
+  {
+   "cate": "",
+   "title": "Easy replacement of\nRAM and SSD",
+   "desc": "RAM and SSD can be replaced directly by opening the rear case of the product. POS system upgrade is convenient and maintenance is also possible."
+  },
+  {
+   "cate": "",
+   "title": "Adding design to design.",
+   "desc": "MAZIC PRIME adds luxury to the MAZIC design with a thinner curved thickness."
+  }
+ ]
+}

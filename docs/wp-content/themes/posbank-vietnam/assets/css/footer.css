@@ -1,0 +1,269 @@
+/* =========================================================================
+   FOOTER — Executive Deep Navy Footer (#001E3E)
+   ========================================================================= */
+
+footer.pb-refined-footer {
+  background: var(--pb-navy);
+  color: rgba(255, 255, 255, 0.78);
+  margin-top: 0 !important;
+}
+
+.pb-ft-container {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 64px 48px 44px;
+  box-sizing: border-box;
+}
+
+.pb-ft-sitemap {
+  display: grid;
+  grid-template-columns: 1.8fr repeat(4, 1fr);
+  gap: 36px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pb-ft-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--pb-blue-light);
+  margin-bottom: 18px;
+  letter-spacing: 0.01em;
+}
+
+.pb-ft-prod-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 10px 20px;
+}
+
+.pb-ft-col ul:not(.pb-ft-prod-grid) li {
+  margin-bottom: 11px;
+}
+
+.pb-ft-col ul li a {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.76);
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+
+.pb-ft-col ul li a:hover {
+  color: #ffffff;
+}
+
+.pb-ft-all-link a {
+  color: var(--pb-blue-sky) !important;
+  font-weight: 600 !important;
+}
+
+/* Newsletter Strip */
+.pb-ft-newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  flex-wrap: wrap;
+}
+
+.pb-ft-news-txt strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.pb-ft-news-txt span {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.pb-ft-news-form {
+  display: flex;
+  width: 100%;
+  max-width: 440px;
+  gap: 8px;
+}
+
+.pb-ft-news-form input {
+  flex: 1;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.07);
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.pb-ft-news-form input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.pb-ft-news-form input:focus {
+  border-color: var(--pb-blue-light);
+  background: rgba(255, 255, 255, 0.11);
+}
+
+.pb-ft-news-form button {
+  height: 44px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 6px;
+  background: var(--pb-blue);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.18s ease;
+}
+
+.pb-ft-news-form button:hover {
+  background: var(--pb-blue-bright);
+}
+
+/* Bottom Multimex & Social Row */
+.pb-ft-bottom {
+  padding-top: 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.pb-ft-bottom.is-home-ft {
+  padding-bottom: 44px;
+}
+
+.pb-ft-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.pb-ft-logo {
+  height: 24px;
+  width: auto;
+  display: block;
+}
+
+.pb-ft-legal-links,
+.pb-ft-legal-links span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px !important;
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.pb-ft-legal-links a {
+  font-size: 13px !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-decoration: none;
+}
+
+.pb-ft-legal-links a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.pb-ft-address,
+.pb-ft-address div,
+.pb-ft-address span {
+  font-size: 13.5px !important;
+  line-height: 1.8 !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.pb-ft-address strong {
+  font-size: 13.5px !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.pb-ft-mmx-name {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  margin-bottom: 6px;
+}
+
+.pb-ft-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 18px;
+  text-align: right;
+}
+
+.pb-ft-sns {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pb-ft-sns li a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.pb-ft-sns li a:hover {
+  background: var(--pb-blue);
+  border-color: var(--pb-blue-bright);
+}
+
+.pb-ft-sns li a img {
+  height: 17px;
+  width: auto;
+}
+
+.pb-ft-copy,
+.pb-ft-copy span {
+  font-size: 13px !important;
+  line-height: 1.65 !important;
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+
+@media screen and (max-width: 1100px) {
+  .pb-ft-container {
+    padding: 48px 24px 36px;
+  }
+
+  .pb-ft-sitemap {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+
+  .pb-ft-col-products {
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .pb-ft-sitemap {
+    grid-template-columns: 1fr;
+  }
+
+  .pb-ft-meta {
+    align-items: flex-start;
+    text-align: left;
+  }
+}

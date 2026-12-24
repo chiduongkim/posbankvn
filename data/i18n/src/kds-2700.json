@@ -1,0 +1,97 @@
+{
+ "slug": "kds-2700",
+ "name": "KDS 2700",
+ "cate": "Kitchen Display System",
+ "intro_desc": "KDS enhances durability with a water-proof and dust-proof design and conformal coating. It also expands wireless communication range with Wi-Fi and an external antenna. Anti-glare technology reduces eye fatigue and improves visibility. Additionally, anti-fingerprint technology prevents screen contamination and improves usability. KDS improves the convenience of the bump bar and also supports expandability to kiosks.",
+ "icons_title": "WATERPROOF, DUSTPROOF, HIGHLY DURABLE",
+ "icons": [
+  "27“\nFull HD",
+  "Windows / Android\nProcessor",
+  "Bright and clear touch screen\n(PCAP touch)",
+  "Conformal coating\n& IP54",
+  "Anti-Glare &\nAnti-Fingerprint",
+  "External antenna",
+  "PoE",
+  "Kiosk"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "27” Full HD bright, clear screen\nPrecise and delicate touch response",
+   "desc": "It provides a bright screen with LED backlight so you can see it clearly in any environment.\nA 27-inch size is provided, allowing you to choose according to your usage environment.\nThe PCAP touch method provides precise and delicate touch response.",
+   "stat_keys": [
+    "TFT LCD / PCAP touch",
+    "cd/m2(typ.) Bright LED",
+    "Full HD resolution"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "High performance with the latest processors\nfor both Windows and Android",
+   "desc": "Intel's latest 12th generation processor 'N97/N95' provides *20% improved performance compared to the previous model. Additionally, ‘RK3399’, a dedicated CPU for Android, also provides optimized speed and performance. It is possible to select a processor that suits the customer's environment and allows for quick work processing.\n(*PCMARK 10)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Structure optimized for\nkitchen environment",
+   "desc": "This product's simple and sophisticated design makes efficient use of space, and its compact size allows it to blend naturally into the kitchen environment. Easy installation maximizes user convenience, and its excellent durability supports work efficiently in all kitchen environments, from fine dining to QSR.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Power Over Ethernet(POE)",
+   "subtitle": "",
+   "desc": "KDS combines the POE method to transmit power and data through a single cable without a separate power line, providing ease of installation and maintenance and flexibility in equipment location adjustment.\nIn addition, it provides stable power supply and centralized management, and provides a clean aesthetic when installed as there is no need for additional power devices. (Window : HDMI x 1)",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Bump bar (Option)",
+   "subtitle": "",
+   "desc": "BUMP BAR can be customized in 20 different KEY configurations, providing quick operation and diversity of configurations, which can be used to improve convenience and increase store operation efficiency.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Can be installed and used without space restrictions, such as on a shelf, table, or wall.\nIt can also be used in kiosk form by combining with a stand.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Through conformal coating,\nimproved reliability and extended lifespan.",
+   "desc": "It protects circuits from moisture, dust, chemicals, and other environmental factors, and extends product life by reducing failures due to corrosion or damage.\nBy extending product life and maintaining stable performance, you can improve overall product reliability and reduce costs."
+  },
+  {
+   "cate": "",
+   "title": "IP54 Waterproof and dustproof",
+   "desc": "Prevent dust ingress to minimize the impact on product functionality. It also provides a waterproof function to prevent damage from water.\nMaintains stable and reliable performance in a variety of environments."
+  },
+  {
+   "cate": "",
+   "title": "External antenna",
+   "desc": "Wi-Fi-based KDS improves signal strength and range by mounting an external antenna. This maintains a smooth network even when many devices are connected simultaneously.\nAdditionally, efficient management is possible by minimizing complex wiring."
+  }
+ ]
+}

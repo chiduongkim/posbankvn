@@ -1,0 +1,70 @@
+{
+ "slug": "posmo-3",
+ "name": "POSMO III",
+ "cate": "POS Monitor",
+ "intro_desc": "POSMO™ III là màn hình cảm ứng POS Monitor nhỏ gọn, mang diện mạo hiện đại đồng bộ với dòng APEXA® G cùng thiết kế chân đế tối ưu giúp tiết kiệm diện tích quầy thu ngân. Tấm nền LED LCD chuẩn công nghiệp mang lại hình ảnh sáng rõ, sắc nét, kéo dài tuổi thọ sản phẩm và tiết kiệm điện năng. Với chân đế vững chắc, góc nhìn linh hoạt có thể điều chỉnh và đầu đọc thẻ MSR/IC tích hợp, đây là giải pháp đa năng cho các điểm bán hàng (POS) hoặc tra cứu thông tin, dễ dàng bố trí trên mặt quầy hoặc treo tường.",
+ "icons_title": "Đa năng, Tiết kiệm không gian",
+ "icons": [
+  "Màn hình 15″ TFT LCD\nđèn nền LED",
+  "Cảm ứng PCAP Touch hoặc\ntùy chọn cảm ứng điện trở",
+  "Màn hình phẳng tràn viền\nTrue-Flat hiện đại",
+  "Độ phân giải đến 1024 x 768,\nĐộ sáng 300 cd/㎡",
+  "Thiết kế nhỏ gọn cho\nquầy thu ngân hẹp",
+  "Lắp đặt để bàn\nhoặc treo tường",
+  "Màn hình tương tác,\ngiải pháp Kiosk & POS"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình cảm ứng vượt trội",
+   "desc": "Với màn hình 15” TFT LCD và độ phân giải lên đến 1024 x 768, POSMO™ III mang đến chất lượng hiển thị sống động và sắc nét. Công nghệ cảm ứng PCAP Touch cho tốc độ phản hồi nhanh và chính xác, kết hợp cùng hệ thống đèn nền LED giúp giảm thiểu mức tiêu thụ điện năng.",
+   "stat_keys": [
+    "TFT LCD, Đèn nền LED",
+    "Độ phân giải 15\"",
+    "15\" 300cd/㎡ (tiêu chuẩn)",
+    "Độ tương phản 15\" 500 : 1 (tiêu chuẩn)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thiết kế tinh gọn\nvà sang trọng",
+   "desc": "POSMO™ III là màn hình cảm ứng sở hữu thiết kế tối giản nhưng đầy tính thực tiễn.\nSản phẩm hài hòa với mọi không gian kinh doanh, từ cửa hàng bán lẻ hiện đại đến nhà hàng, quán cà phê.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Giải pháp lắp đặt linh hoạt",
+   "subtitle": "",
+   "desc": "Chân đế có thể tháo rời cùng các tùy chọn gắn kết theo chuẩn VESA giúp việc lắp đặt trở nên vô cùng linh hoạt. Dù gắn trên tường, mặt quầy, kệ trưng bày hay trụ đứng, POSMO™ III đều đáp ứng tối ưu cho nhiều mô hình POS và tương tác khác nhau (điểm bán hàng POS, Kiosk tra cứu thông tin và màn hình quảng cáo kỹ thuật số).",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình cảm ứng 15\" PCAP Touch nhỏ gọn giúp tối ưu không gian lắp đặt nhưng vẫn đảm bảo độ nhạy cảm ứng chính xác. POSMO III là lời giải hoàn hảo cho các doanh nghiệp F&B, khách sạn và bán lẻ đang gặp hạn chế về không gian lắp đặt màn hình POS Monitor.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "BẢO TRÌ DỄ DÀNG",
+   "title": "Tiết kiệm thời gian và chi phí.",
+   "desc": "POSMO™ III được thiết kế giúp tiếp cận nhanh các cổng giao tiếp I/O. Nhờ bảng cổng kết nối bố trí thuận tiện ở phía trên thiết bị, việc kiểm tra và bảo trì tại chỗ trở nên dễ dàng và nhanh chóng hơn nhiều."
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Khả năng kết nối đa dạng",
+   "desc": "POSMO™ III trang bị nhiều cổng giao tiếp bao gồm VGA, HDMI và 5 cổng USB, mang lại khả năng kết nối linh hoạt và ổn định với các hệ thống điểm bán hàng POS hoặc hệ thống tra cứu thông tin."
+  }
+ ]
+}

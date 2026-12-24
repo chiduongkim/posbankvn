@@ -1,0 +1,108 @@
+{
+ "slug": "bck-3200",
+ "name": "BCK 3200",
+ "cate": "Customized Kiosk",
+ "intro_desc": "BCK 3200 is large kiosk equipped with a 32\" Full HD LCD. In addition to the existing BIGPOS quality, it has the feature that specifications and options can be customized according to customer needs. In addition, the open-front type kiosk enables convenient maintenance of the main display and I/O box. The combination of matte black and matte white color adds to the luxury of the store. You can set the device, I/O box and LED bar colors according to your store's characteristics. Please apply the best customized kiosk BCK 3200 to your business environment.",
+ "icons_title": "",
+ "icons": [],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MAIN FEATURES",
+   "subtitle": "",
+   "desc": "THE NEXT-GENERATION\nSELF-SERVICE PLATFORM",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "PCAP TOUCH MULTI POINT",
+   "desc": "BCK 3200 with TFT LCD and LED Backlight attracts customer's attention from a clear panel of 400 nit brightness and 4000 contrast ratio, so you can efficiently advertise and promote. PCAP touch sensor has been applied to boast a unique touch feeling. The PCAP touch sensor boasting a unique touch and the display with a fast response speed of 8 ms make even dynamic scenes clean and natural without afterimage unlike normal panels.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "400 nit (typ.)",
+    "Full HD Resolution",
+    "4000 (typ.) Contrast Ratio"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "MORE POWERFUL\nPROCESSORS",
+   "desc": "BCK 3200 is equipped with the latest Intel® CPU that provides improved speed and powerful performance. This allows you to get your business running faster and more seamlessly.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Celeron® J3455"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "SIMPLE, BUT ELEGANT\nIN EVERYWHERE",
+   "desc": "The edge of the large screen monitor is curved, which creates a clean and simple space. BCK 3200 is an essential item as a structure that cares about wiring arrangement and maintenance after installation. It can be widely used anywhere, including airports, distributors, quick service restaurants (QSRs), corporate conference rooms and offices.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "KEY FEATURES",
+   "subtitle": "Open-Front Type",
+   "desc": "It is a space-saving kiosk for maintenance in the form of an open-front kiosk. You can replace the main system by pulling the display forward without having to loosen or tighten the screw from the back of the device. The front replacement method of the main system reduces the cumbersome bottom separation process and improves time efficiency.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Slim & Elegant",
+   "subtitle": "",
+   "desc": "The side size of the BCK 3200, which has a stylish system box, is approximately 15.2cm (6\") and it does not occupy much of the wall. POSBANK creates a technology that cares about not only the front and rear of the product but also the side design.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Digital Signage",
+   "subtitle": "",
+   "desc": "BCK 3200 can be used as a digital signage. It is the best kiosk that can fully play the role of digital signage that shows the role of large screens and advertisements with strong performance. In addition, it is BCK 3200 that can be used for versatile purposes such as airports, hotels, government offices, and cultural facility centers.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "",
+   "subtitle": "Connectivity",
+   "desc": "BCK 3200 includes 5 USB ports, 1 serial port, etc.It provides rich input/output interfaces, allowing you to connect with any peripheral you need in your store.",
+   "stat_keys": [
+    "Port (x 5)",
+    "Port (x 1)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Peripherals & Options",
+   "subtitle": "",
+   "desc": "BCK 3200 offers a variety of options. It supports cameras, NFC/RFID readers, barcode readers, MSR/SCR and receipt printers at the bottom. And the substructure can be applied to cash processing modules, passport or ID card readers, ticket or document printers, UPS, etc., depending on various circumstances.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": []
+}

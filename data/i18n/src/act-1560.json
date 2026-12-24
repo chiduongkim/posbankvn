@@ -1,0 +1,101 @@
+{
+ "slug": "act-1560",
+ "name": "ACT 1560",
+ "cate": "Slim POS",
+ "intro_desc": "ACT is an Android-based POS equipped with the latest Android 12 version, and can manage devices safely and efficiently with GMS authentication and mobile device management solutions. ACT also implements efficient performance by mounting the latest Intel processor, a Windows operating system. ACT boasts a slim and edgy design with a 15.6 wide screen.",
+ "icons_title": "COMPACT WIDE POWERHOUSE™",
+ "icons": [
+  "Android / Intel’s latest Processors",
+  "Slim design, modern interior design",
+  "Compact size to save space at the checkout counter",
+  "15.6-inch PCAP touch display with precise touch",
+  "Bezel-Free Display Utilizable Interface",
+  "Plenty of I/O ports support Easy system expansion",
+  "Fast installation/maintenance",
+  "Distribution, restaurant, specialty store, franchise industry optimization"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15.6\" touch screen\nBright and clear screen,\ndelicate touch",
+   "desc": "ACT provides a clearer and brighter screen by applying LED backlight. The PCAP touch method is applied so that the touch response is fast and accurate, allowing the user to operate the screen quickly and accurately.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300 cd/m² (typ.) Brightness LED Backlight",
+    "Resolution",
+    "True-Flat Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Equipped with high-performance processor",
+   "desc": "The ACT is based on Android OS, ARM's A72, A53 processors or Windows OS are equipped with Intel's latest processors for improved speed and powerful performance.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Brighten up the store\nenvironment space efficiently",
+   "desc": "The thin bezel, soft curved finish and slim thickness can create a more sophisticated space. Due to the small footprint of the product, you can efficiently utilize the payment environment facing customers.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Easy expansion\nEasy maintenance",
+   "subtitle": "",
+   "desc": "Various input/output ports including 5 USB ports and 3 serial ports are provided on the upper back of the main body. It can be connected to the equipment installed in the store in various ways. Input and output ports are provided at the top of the backFast installation and maintenance saves time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Various options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "IC/MS card readers, second displays, printers, and other optional peripherals are available to enhance customer convenience and enable efficient store operations. In addition, the 10.1&quot second display supports SoftPOS functionality, allowing seamless card and contactless payments without the need for a separate payment terminal.",
+   "stat_keys": [
+    "2nd Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15.6\" PCAP Touch screen offers smaller installation space with accurate touch sensitivity.\nACT will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Efficiency compatible with various solutions",
+   "desc": "Because it is compatible with various types of Android-based solutions, it is highly usable and suitable for improving the service environment in various fields."
+  },
+  {
+   "cate": "INSTALLATION",
+   "title": "Counter, wall Install\nwherever you want",
+   "desc": "Flexible installation is possible according to the store environment. VESA standard wall mount kits are available as an option, giving you the freedom to mount your equipment on a counter or wall.(Mounting options can be added)"
+  },
+  {
+   "cate": "SERVICEABILITY",
+   "title": "Reduce administration time and cost",
+   "desc": "ACT is designed to provide fast access to I/O interfaces and storage. I/O ports are located on the top rear of the ACT, making field service much easier and faster."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "slug": "mck-3200",
+ "name": "MCK 3200",
+ "cate": "Kiosk tùy chỉnh",
+ "intro_desc": "MCK 3200 là dòng Kiosk tùy chỉnh thuộc nền tảng MAZIC với màn hình lớn 32” Full HD. Kế thừa hiệu năng mạnh mẽ và khả năng mở rộng của nền tảng MAZIC tin cậy, mẫu Kiosk OEM/ODM này cho phép khách hàng tự do cấu hình thông số kỹ thuật và tùy chọn thiết bị ngoại vi theo đúng môi trường kinh doanh và mục tiêu vận hành. Màn hình 32 inch cỡ lớn vừa phục vụ gọi món, thanh toán vừa hoạt động như màn hình Digital Signage, giúp tối đa hóa hiệu quả truyền tải thông tin và nhận diện thương hiệu tại cửa hàng.",
+ "icons_title": "TÍNH NĂNG NỔI BẬT",
+ "icons": [
+  "32\"\nFull HD",
+  "Windows\nAndroid",
+  "Tùy chọn\nTích hợp sẵn",
+  "Thiết kế\nDạng mô-đun",
+  "Bảo trì\nThuận tiện",
+  "Lắp đặt\nLinh hoạt",
+  "Thiết kế\nMỏng gọn",
+  "Tùy chọn\nTheo yêu cầu"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "TÍNH NĂNG NỔI BẬT",
+   "subtitle": "",
+   "desc": "ĐẲNG CẤP VƯỢT TRỘI TRONG PHÂN KHÚC KIOSK MÀN HÌNH LỚN",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "CẢM ỨNG ĐA ĐIỂM PCAP",
+   "desc": "Màn hình TFT LCD 32” với đèn nền LED được xử lý chống chói giúp hiển thị rõ nét ngay cả dưới ánh sáng mạnh trong cửa hàng bán lẻ, cùng độ tương phản sống động thu hút hiệu quả ánh nhìn của khách hàng. Với tuổi thọ bền bỉ lên tới khoảng 30.000 giờ, tấm nền hiển thị ổn định giao diện gọi món, quảng cáo và nội dung khuyến mãi. Hơn nữa, cảm biến đa điểm PCAP chính xác cùng tốc độ phản hồi nhanh đảm bảo thao tác chạm mượt mà, tự nhiên và không để lại lưu ảnh khi chuyển cảnh.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "250 nit (tiêu chuẩn)",
+    "Độ phân giải Full HD",
+    "Tuổi thọ màn hình (giờ)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "BỘ XỬ LÝ\nMẠNH MẼ HƠN",
+   "desc": "MCK 3200 sở hữu cấu hình hệ thống hiệu năng cao dựa trên CPU Intel® thế hệ mới nhất và hỗ trợ hệ điều hành Android, giúp thích ứng linh hoạt với nhiều mô hình kinh doanh. Nhờ hiệu suất xử lý ổn định và phản hồi nhanh chóng, thiết bị đảm bảo hoạt động cửa hàng diễn ra trơn tru và hiệu quả, từ gọi món, thanh toán đến quản lý nội dung và tích hợp hệ thống.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i3-1335U",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1315U",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thiết kế phù hợp cho mọi không gian",
+   "desc": "MCK 3200 tối ưu hóa hiệu quả sử dụng diện tích nhờ thiết kế tinh giản loại bỏ các chi tiết rườm rà cùng tỷ lệ cân đối hài hòa. Các đường viền bo mềm mại của màn hình lớn giúp giảm cảm giác nặng nề về thị giác, cho phép bố trí gọn gàng và vững chãi trong nhiều không gian cửa hàng khác nhau.\n\nCấu trúc khung máy được tính toán kỹ lưỡng cho việc đi dây và bảo trì, giúp quản lý không gian hiệu quả ngay cả sau khi lắp đặt. Thiết bị phù hợp linh hoạt với nhiều môi trường như sân bay, cửa hàng bán lẻ, nhà hàng phục vụ nhanh (QSR), văn phòng và không gian công cộng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "",
+   "subtitle": "Kết nối",
+   "desc": "MCK 3200 mang đến khả năng mở rộng linh hoạt và tính sẵn sàng cao cho hệ thống. Các cổng kết nối I/O ở mặt sau sản phẩm cho phép lắp đặt và bảo trì nhanh chóng, tiết kiệm thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Thiết bị ngoại vi & Tùy chọn",
+   "subtitle": "",
+   "desc": "Các chức năng thanh toán bao gồm đầu đọc thẻ từ MSR và máy in hóa đơn được sắp xếp khoa học ở mặt trước Kiosk nhằm nâng cao hiệu quả thao tác của người dùng.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Đa dạng phương thức thanh toán",
+   "desc": "Hiệu quả trải nghiệm giao diện người dùng được nâng cao nhờ bố trí hợp lý các chức năng thanh toán bao gồm đầu đọc MSR và máy in hóa đơn ngay tại mặt trước Kiosk."
+  },
+  {
+   "cate": "",
+   "title": "Thiết kế tinh giản lý tưởng khi đặt trên mặt bàn quầy",
+   "desc": "MCK 3200 sở hữu thiết kế tối giản, gọn gàng, dễ dàng hòa hợp với mọi không gian bàn quầy. Đặc biệt, màn hình lớn 32 inch mang lại bố cục hiển thị tổng quan rõ ràng, giúp trình bày giao diện gọi món và nội dung hướng dẫn một cách trực quan, cuốn hút hơn. Kích thước màn hình ấn tượng ngay cả khi đặt bàn giúp thu hút hiệu quả sự chú ý của khách hàng, mang lại trải nghiệm Kiosk tối ưu cho nhu cầu sử dụng thực tế."
+  },
+  {
+   "cate": "",
+   "title": "Hệ thống phần cứng bố trí phía dưới",
+   "desc": "Để đảm bảo Kiosk vận hành vững chắc và ổn định, toàn bộ hệ thống xử lý được bố trí ở phần đế dưới, giúp tăng khả năng mở rộng và thuận tiện hơn khi bảo trì."
+  }
+ ]
+}

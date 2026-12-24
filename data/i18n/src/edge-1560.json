@@ -1,0 +1,100 @@
+{
+ "slug": "edge-1560",
+ "name": "EDGE 1560",
+ "cate": "Slim POS",
+ "intro_desc": "EDGE was born with an ultra-slim design and a fanless structure. It supports both Android and Windows operating systems with the latest CPUs, supporting GMS authentication and MDM solutions. It boasts a slimmer and more edgy design and is a POS device loved by various industries such as restaurants and retail.",
+ "icons_title": "COMPACT WIDE POWERHOUSE™",
+ "icons": [
+  "Android / Intel’s latest Processors",
+  "Slim design, modern interior design",
+  "Compact size to save space\nat the checkout counter",
+  "15.6-inch PCAP touch display with precise touch",
+  "Bezel-Free Display Utilizable Interface",
+  "Plenty of I/O ports support Easy system expansion",
+  "Fast installation/maintenance",
+  "Distribution, restaurant, specialty store,\nfranchise industry optimization"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15.6” touch screen\nBright and clear screen,\ndelicate touch",
+   "desc": "EDGE provides a clearer and brighter screen by applying LED backlight. The PCAP touch method is applied so that the touch response is fast and accurate, allowing the user to operate the screen quickly and accurately.",
+   "stat_keys": [
+    "TFT LCD / PCAP touch",
+    "cd/㎡ brightness, Backlight",
+    "Resolution",
+    "True-Flat Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Equipped with high-performance processor",
+   "desc": "The EDGE is based on Android OS, ARM's A72, A53 processors or Windows OS are equipped with Intel's latest processors for improved speed and powerful performance.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Brighten up the store\nenvironment space efficiently",
+   "desc": "The thin bezel, soft curved finish and slim thickness can create a more sophisticated space. Due to the small footprint of the product, you can efficiently utilize the payment environment facing customers.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Easy expansion\nEasy maintenance",
+   "subtitle": "",
+   "desc": "It basically provides various input/output ports including USB and serial ports, and the interface can be expanded using an external I/O Box via the USB C port. The input/output ports are placed on the rear for quick installation and maintenance, saving time and cost.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Various options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "IC/MS card readers, second displays, printers, and other optional peripherals are available to enhance customer convenience and enable efficient store operations. In addition, the 10.1&quot second display supports SoftPOS functionality, allowing seamless card and contactless payments without the need for a separate payment terminal.",
+   "stat_keys": [
+    "Second display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15.6\" PCAP Touch screen offers smaller installation space with accurate touch sensitivity.\nEDGE will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Efficient use of heat sink",
+   "desc": "Upgraded to a POS system with precision, smoothness, and good strength-to-weight ratio through aluminum die-casting process."
+  },
+  {
+   "cate": "",
+   "title": "Counter, wall Install\nwherever you want",
+   "desc": "Flexible installation is possible according to the store environment. VESA standard wall mount kits are available as an option, giving you the freedom to mount your equipment on a counter or wall.(Mounting options can be added)"
+  },
+  {
+   "cate": "",
+   "title": "Reduce administration time and cost",
+   "desc": "EDGE is designed to provide fast access to I/O interfaces and storage. I/O ports are located on the top rear of the EDGE, making field service much easier and faster."
+  }
+ ]
+}

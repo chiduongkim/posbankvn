@@ -1,0 +1,96 @@
+{
+ "slug": "pai-tab",
+ "name": "PAI TAB",
+ "cate": "Tablet",
+ "intro_desc": "The PAI TAB is a 10.1-inch POS tablet designed to enhance store operational efficiency and customer experience. Its slim, compact design features an octa-core processor for reliable, fast performance. It supports Wi-Fi and Bluetooth, and its 6,000mAh battery and POGO charging ensure long-term, stable operation. The server can be used as a portable tableside ordering device or combined with the cradle to function as a stationary ordering station, providing flexibility in a variety of operating environments. Featuring both portability and expandability, the PAI TAB innovatively supports ordering and payment in a variety of stores, including restaurants and retailers.",
+ "icons_title": "MOBILITY WITH FLEXIBILITY",
+ "icons": [
+  "10.1 inches\nFull Touch LCD",
+  "Octa-core processor",
+  "Bright and clear touch screen\n(PCAP touch)",
+  "Built-in Battery",
+  "Camera – Front (standard) / Rear (optional)",
+  "Bluetooth + WLAN support",
+  "Charging cradle (optional)",
+  "Convenient maintenance"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "10.1” IPS LCD &\nPrecision Touch Configuration",
+   "desc": "Equipped with a 10.1-inch IPS LCD, it offers a wide, clear screen. The PCAP touch technology ensures precise and delicate touch response.\nThe bright and clear LED backlight ensures excellent visibility even in dimly lit or reflective environments.",
+   "stat_keys": [
+    "IPS Full touch LCD",
+    "300cd/m²(typ.) Bright LED",
+    "Resolution"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Octa-core processor &\nlatest OS support",
+   "desc": "Equipped with a MediaTek MTK 8781 octa-core processor, it delivers smooth and stable performance, even when multitasking and running apps. It supports Android 15 and GMS certification, ensuring high compatibility with a wide range of apps and services",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A76",
+    "Arm Cortex-A55"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "PORTABILITY &\nSTATIONARY",
+   "desc": "The slim, compact tablet body offers a lightweight design ideal for portable use.\nWhen combined with a dedicated cradle, it can be used as a stationary ordering station for tables and counters, and docking provides a stable power supply via POGO charging.\nAn optional external battery is available, allowing for improved battery life and maintenance depending on the usage environment.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "SCALABILITY",
+   "title": "Scalability and ease of maintenance",
+   "subtitle": "",
+   "desc": "Designed for easy external battery addition and replacement, it minimizes downtime during maintenance. Additional features, such as a rear camera, can be added to meet customer needs, enabling a variety of applications.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Supports dedicated charging cradle",
+   "subtitle": "",
+   "desc": "Includes an external battery option and can be charged with a POGO in a dedicated cradle.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It can be used as a portable ordering terminal for tableside ordering or at store counters or table-mounted ordering stations.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Dual-use mode\n(portable + stationary)",
+   "desc": "The tablet can be carried alone and used for tabletop ordering, and when combined with the cradle, it can be converted into a stationary ordering station, providing flexible support for store operations."
+  },
+  {
+   "cate": "",
+   "title": "Long battery life and easy charging",
+   "desc": "The built-in 6,000mAh battery allows for long-term use, and supports charging via the cradle or POGO pins, simplifying everyday charging procedures."
+  },
+  {
+   "cate": "",
+   "title": "High-speed wireless connectivity",
+   "desc": "Equipped with Wi-Fi 2.4GHz and 5GHz bands and a Bluetooth 2.1 combo module, it provides fast and stable wireless communication and ensures network responsiveness essential for POS environments."
+  }
+ ]
+}

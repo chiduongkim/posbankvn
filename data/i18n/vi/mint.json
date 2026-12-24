@@ -1,0 +1,98 @@
+{
+ "slug": "mint",
+ "name": "MINT",
+ "cate": "All-in-one POS",
+ "intro_desc": "MINT là thiết bị All-in-one POS nhỏ gọn và mạnh mẽ, cho phép thực hiện thanh toán và in hóa đơn chỉ trên một thiết bị duy nhất.\nSản phẩm sở hữu màn hình 10.1 inch có thể đổi hướng linh hoạt để sử dụng như bảng ký điện tử chỉ với thao tác lật nghiêng màn hình đơn giản. Bên cạnh đó, giao diện kết nối đa dạng gồm nhiều cổng USB và Serial giúp đáp ứng linh hoạt nhiều chức năng vận hành.",
+ "icons_title": "THIẾT BỊ ALL-IN-ONE POS NHỎ GỌN",
+ "icons": [
+  "Bộ xử lý mới nhất\nAndroid / Intel",
+  "Màn hình lật nghiêng\nthay thế bảng ký điện tử",
+  "Màn hình cảm ứng PCAP\nđộ chính xác cao",
+  "Cổng I/O phong phú\nDễ dàng mở rộng hệ thống",
+  "Máy in 3 inch chống kẹt giấy\ncắt tự động",
+  "Màn hình 10.1”",
+  "Thiết kế tháo lắp không cần dụng cụ\nbảo trì thuận tiện",
+  "Thiết bị thanh toán tối ưu\ncho bán lẻ và nhà hàng"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình cảm ứng 10.1”\nSáng rõ, sắc nét và\ncảm ứng mượt mà",
+   "desc": "Màn hình 10.1\" không chỉ mang lại khả năng hiển thị sáng rõ với đèn nền LED tiết kiệm điện năng cao, mà còn đảm bảo phản hồi chạm nhanh chóng và chính xác nhờ công nghệ cảm ứng đa điểm PCAP.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "cd/m², Đèn nền LED",
+    "Độ phân giải",
+    "Màn hình phẳng hoàn toàn"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Trang bị bộ xử lý hiệu năng cao",
+   "desc": "Vận hành trên hệ điều hành Android 9 với chip ARM A72, A53 hoặc hệ điều hành Windows trang bị bộ xử lý Intel thế hệ mới nhất, mang lại tốc độ vượt trội và hiệu năng mạnh mẽ.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53",
+    "Intel® Celeron® J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Tối ưu không gian\nhiệu quả nhờ\nthiết kế nhỏ gọn",
+   "desc": "Nhờ thiết kế tinh tế và hiện đại, MINT chiếm diện tích tối thiểu nhưng vẫn tích hợp đầy đủ chức năng in hóa đơn và xử lý thanh toán. MINT là thiết bị All-in-one POS tiên tiến thế hệ mới giúp tối ưu hóa không gian quầy thu ngân.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối đa dạng thiết bị ngoại vi",
+   "subtitle": "",
+   "desc": "Với hệ thống cổng I/O phong phú, bạn có thể dễ dàng kết nối và cấu hình các thiết bị ngoại vi cần thiết cho hoạt động vận hành cửa hàng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Tính năng tích hợp toàn diện",
+   "subtitle": "",
+   "desc": "MINT là thiết bị All-in-one POS nhỏ gọn cho phép thanh toán và in hóa đơn đồng thời. Nhờ các cổng USB và Serial dễ tiếp cận để kết nối thiết bị xung quanh, sản phẩm mở ra khả năng mở rộng linh hoạt cho nhiều mô hình kinh doanh.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Dù có kích thước nhỏ gọn, màn hình 10.1” vẫn hiển thị thông tin trực quan, rõ ràng và phát huy tối đa lợi thế về kích thước.\nMINT là giải pháp All-in-one POS được tối ưu hoàn hảo cho các cửa hàng gặp hạn chế về diện tích lắp đặt thiết bị POS và cần tận dụng tối đa không gian quầy.",
+   "stat_keys": [],
+   "captions": [
+    "Quầy thu ngân",
+    "Không gian lắp đặt hẹp"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Chức năng bảng ký điện tử chỉ với một nút lật nghiêng tự động",
+   "desc": "Chỉ với một thao tác nhấn nút lật nghiêng tự động, màn hình có thể xoay chuyển hướng để khách hàng sử dụng làm bảng ký điện tử trực tiếp."
+  },
+  {
+   "cate": "",
+   "title": "Tích hợp máy in tốc độ cao",
+   "desc": "Sở hữu tốc độ in tối đa lên đến 250mm/s cùng chức năng cắt hóa đơn tự động, máy in tích hợp giúp giao dịch với khách hàng diễn ra nhanh chóng và hiệu quả. Hơn nữa, việc loại bỏ dây cáp máy in rời giúp khu vực quầy thu ngân luôn gọn gàng và ngăn nắp."
+  },
+  {
+   "cate": "",
+   "title": "Mở rộng linh hoạt,\nBảo trì dễ dàng",
+   "desc": "Đa dạng cổng kết nối I/O bao gồm USB và Serial giúp kết nối linh hoạt với các thiết bị sẵn có tại cửa hàng. Hệ thống cổng I/O được bố trí ở mặt dưới thiết bị giúp dễ dàng tiếp cận, lắp đặt nhanh chóng và bảo trì thuận tiện."
+  }
+ ]
+}

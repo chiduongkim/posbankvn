@@ -1,0 +1,95 @@
+{
+ "slug": "ptc-2150",
+ "name": "PTC 2150",
+ "cate": "Panel PC",
+ "intro_desc": "PTC is an open frame panel PC.\nBy applying a 21.5-inch Full HD industrial LED panel, it provides a bright and clear screen with low power consumption and is suitable for various applications.\nIt can be used as a smart factory operation control and monitoring PC, or used in various environments such as exhibitions or video digital signage.",
+ "icons_title": "OPEN FRAME TOUCH COMPUTER",
+ "icons": [
+  "21.5” wide display Provides a cool and wide screen",
+  "Application of PCAT touch for precise touch. Bright and clear screen with LED backlight",
+  "Intel Core, Celeron CPU mounted",
+  "Provides ample I/O ports to connect various peripherals",
+  "Excellent space utilization with slim thickness",
+  "Easy cable routing and management"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "Bright and clear screen,\ndelicate touch",
+   "desc": "The screen is bright and clear with the LED backlight. By adopting the PCAP touch method, the touch response is fast and delicate. Available in 21.5-inch size, you can choose according to your environment. The angle of the touch screen can be adjusted to suit the user.",
+   "stat_keys": [
+    "21.5\"TFT LCD / PCAP Touch",
+    "250 cd/m² (typ.) brightness LED Backlight",
+    "Resolution"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Fast and powerful performance",
+   "desc": "Equipped with Intel® Core™, Celeron® and processors, you can handle your work at high speed. Driven by Windows OS, compatibility with other systems and safety of information processing are high. User-friendly interface provides high usability.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "High space utilization\nwith slim thickness",
+   "desc": "With a slim thickness of 45.9mm, space utilization is high. There are VESA wall mount holes, and dedicated wall mount brackets are supported on the top, bottom, left and right sides.Allows for easy cable routing and management.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Peripheral device\nconnection interface",
+   "subtitle": "",
+   "desc": "Multiple options can be mounted via USB 2.0 and Micro USB.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Great scalability",
+   "subtitle": "",
+   "desc": "The PTC 2150 can connect multiple peripherals. You can use existing devices or add new peripherals to fit your store situation.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Whether as a counter or wall mount, it will be the best choice for restaurants, specialty stores and franchises that struggle with POS system installation space.",
+   "stat_keys": [],
+   "captions": [
+    "Counter",
+    "Small installation space"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "LED PANEL",
+   "title": "Full HD Industrial LED panel application",
+   "desc": "It provides a bright and clear screen with low power consumption and is suitable for a variety of applications. It offers a 21.5-inch LCD in 16:9 widescreen format."
+  },
+  {
+   "cate": "MULTI PCAP TOUCH",
+   "title": "Provides precise touch",
+   "desc": "A true flat display with PCAP touch that supports multi-touch provides a precise sense of touch."
+  },
+  {
+   "cate": "APPLICATION",
+   "title": "Various applications",
+   "desc": "Smart factory work control/monitoring PC, exhibition/video digital signage, various kiosk structure, It can be applied to a variety of applications, such as retail store product price checkers and restaurant table ordering systems."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "slug": "a8-pos-printer",
+ "name": "A8",
+ "cate": "POS Printer",
+ "intro_desc": "The A8 is the new compact cube POS printer of POSBANK.\nIts compact size can be empowered in cramped spatial circumstances.\nThe flexible design can switch paper print from the top exit to the front exit.\nFor enhanced customer experiences, the A8 is compatible with leading mobile\noperating systems or Android and iOS.",
+ "icons_title": "COMPACT, RELIABLE, DURABLE",
+ "icons": [
+  "3” Jam-Free Direct Thermal\nPOS Printer",
+  "Compact Cube Design for\nLimited Counter Space",
+  "Paper Top Exit and Front Exit\nfor Flexible Operation",
+  "Fast Printing Speed of\nup to 250mm/s",
+  "High Resolution of\nup to 203dpi",
+  "Serial+USB+Ethernet\n(Option:Wifi+Bluetooth)",
+  "Optional Bluetooth & WiFi Interfaces\nfor Mobile Devices",
+  "mPOS friendly Compatible\nwith Android and iOS"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "PERFORMANCE",
+   "subtitle": "High Performance",
+   "desc": "The A8 is a fast-speed printer with a printing speed of 250mm/s, allowing you to serve your customers more quickly in the retail and hospitality industry. The ideal fit for crowded counter spaces. With its 203 dpi resolution, you are assured of crisp and clear text and graphic results.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Compatibility and Connectivity",
+   "subtitle": "",
+   "desc": "The A8 is compatible with Android and iOS of today’s leading mobile operating systems. The printer offers USB, Serial and Ethernet communication. Its multiple connectivity options are available in Wifi and Bluetooth, enabling A8 to operate on a wireless and wired network.",
+   "stat_keys": [
+    ""
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact cube design represents the modern retail environments. This sizing enables you to have space efficiency with a flexible\nstructure of paper top exit and front exit. Either Countertop or Undercounter, place it wherever your business needs it.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "RELIABILITY",
+   "title": "Advanced Reliability",
+   "desc": "With a MCBF of 60 million lines, TPH of 150 kilometers, and auto-cutting of 1.5 million cuts, the A8 is reliable enough to last longer and operate in large volume printing environments."
+  },
+  {
+   "cate": "FLEXIBILITY",
+   "title": "User-Friendly",
+   "desc": "The size of paper rolls is 3” and various deployments are available such as a countertop, under-counter, or wall-mount. Users can arrange the A8 to meet their own business needs."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "slug": "mazic-cx-1560",
+ "name": "MAZIC CX-1560",
+ "cate": "High-end POS",
+ "intro_desc": "The MAZIC CX 1560 is a POS system optimized for customers in the restaurant and retail industries using the LCM module compared to the MAZIC. It is the most popular POS terminal with excellent performance using the 12th generation Intel CPU, a combination of a wide 15.6-inch economical display, and an interface with more than 10 I/O ports.",
+ "icons_title": "HIGH QUALITY, COST-EFFECTIVE",
+ "icons": [
+  "Ultra thin bezel",
+  "LCM",
+  "Intel's latest processors",
+  "Interface extension\nwith External I/O Box",
+  "Fanless system\n(both Core and Celeron)",
+  "Iconic dual hinge monitor\nheight/angle adjustment",
+  "Rapid installation/maintenance",
+  "Easy to replace RAM and SSD"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15.6\" 7H reinforced glass monitor\nIncreased precision\nand reliability of touch",
+   "desc": "The MAZIC CX-1560 not only minimizes the size of the top and left and right bezels of the monitor, but also provides brighter and clearer images and higher energy efficiency by applying 7H reinforced glass to the display. It has reliability of MTBF of 30,000 hours or more, and it is a product with improved cost-effectiveness with a display with an extended product lifespan.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300cd/㎡ brightness, Backlight",
+    "Resolution",
+    "Reinforced glass monitor"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Extremely Powerful",
+   "desc": "Equipped with the Intel® Celeron® N95/N97 processor, it is the latest CPU and can handle tasks quickly with improved speed and performance. It is designed for effective cooling and dust prevention to ensure stable and continuous use.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Elegant & Robust\nDual Hinge",
+   "desc": "MAZIC’s signature design is Dual Hinge which enables MAZIC CX-1560 to fold it as flat. MAZIC CX-1560’s innovative dual hinge structure makes suitable usage for everyone to work with by easily adjusting the height and viewing angle of the system while the modern design and outstanding presence go well with any retail and hospitality settings. In addition, MAZIC CX-1560’s minimized packaging size offers reduced logistics and storage costs.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "System Scalability and Availability\nEasy maintenance",
+   "subtitle": "",
+   "desc": "MAZIC CX-1560 is designed so that users can use up to 10 USB ports, so the system has high expandability and availability. I/O ports on the rear of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Many options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "The POS system can be configured conveniently by providing various options necessary for improved customer convenience and efficient store operation, such as IC/MS card reader, second display, and printer. In particular, the MSR can be conveniently attached and detached without any tools.",
+   "stat_keys": [
+    "Second display",
+    "Customer display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15.6\" screen offers a smaller installation space with more information on the screen.\nMAZIC CX-1560 will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Cost-effective and reasonable display",
+   "desc": "This display uses LCM modules to reduce TCO (Total Cost of Ownership). In addition to its outstanding performance, it is the most cost-effective and economical POS terminal."
+  },
+  {
+   "cate": "",
+   "title": "Easy replacement of\nRAM and SSD",
+   "desc": "RAM and SSD can be replaced directly by opening the rear case of the product. POS system upgrade is convenient and maintenance is also possible."
+  },
+  {
+   "cate": "",
+   "title": "Fanless design with\npower efficiency",
+   "desc": "For effective heat dissipation, MAZIC CX-1560 ‘s unique heat management system is designed. The noiseless structure that does not use a cooling fan enhances the stability of the system without compromising performance."
+  }
+ ]
+}

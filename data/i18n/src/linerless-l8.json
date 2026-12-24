@@ -1,0 +1,57 @@
+{
+ "slug": "linerless-l8",
+ "name": "L8",
+ "cate": "POS Printer",
+ "intro_desc": "L8 is a next-generation linerless labeling solution that delivers both sustainability and operational efficiency. By eliminating liner waste, it helps support ESG initiatives, while its extended label capacity reduces replacement frequency and improves workplace productivity. In addition, the smart cutting function prints only the required label length, minimizing paper waste and helping restaurants and retailers operate more economically and sustainably.",
+ "icons_title": "LINERLESS, SMART CUTTING, SUSTAINABLE OPERATION",
+ "icons": [
+  "Various paper\noptions available",
+  "Compact Cube Design for\nLimited Counter Space",
+  "Various Functions\n(No paper, depleted paper, loaded paper, and black mark detection)",
+  "High Resolution of\nup to 203dpi",
+  "Drop-in Paper Loading",
+  "Flexible Installation\n(Horizontal & Vertical)",
+  "External Buzzer"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "High Performance",
+   "desc": "L8 is a linerless label printer that delivers both sustainability and productivity. With print speeds of up to 170mm/s, it enables fast label printing even during peak business hours, while its 203 dpi resolution ensures clear and highly readable labels. The linerless design eliminates backing paper waste, reducing environmental impact and improving operational efficiency. L8 is the ideal solution for businesses seeking faster, more sustainable store operations.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Seamless Integration,\nReliable Connections",
+   "subtitle": "",
+   "desc": "L8 is designed for effortless integration into diverse business environments. Supporting Windows, Linux, Mac, OPOS, and JPOS platforms, it ensures broad compatibility across POS and labeling systems. Bluetooth 5.2 Dual Mode and 2.4GHz Wi-Fi provide stable wireless communication, while USB and Ethernet connectivity offer flexible installation options for any workspace.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "With support for both horizontal and vertical installation, L8 adapts effortlessly to different store layouts and work environments.\nIts space-saving design helps maximize valuable workspace while maintaining convenient access and efficient operation.",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "LESS WASTE",
+   "desc": "The linerless design eliminates the need for backing paper, helping reduce waste and minimize environmental impact while supporting more sustainable business operations."
+  },
+  {
+   "cate": "",
+   "title": "BETTER EFFICIENCY",
+   "desc": "With fast print speeds of up to 170mm/s and no liner disposal required, L8 streamlines labeling workflows, reduces downtime, and improves overall operational efficiency."
+  }
+ ]
+}

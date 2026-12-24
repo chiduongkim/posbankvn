@@ -1,0 +1,99 @@
+{
+ "slug": "apexa-x-1500",
+ "name": "APEXA X-1500",
+ "cate": "POS dạng Module",
+ "intro_desc": "APEXA X-1500 sở hữu màn hình nhỏ gọn cùng khả năng xử lý mạnh mẽ đa dạng nghiệp vụ trong ngành bán lẻ và nhà hàng nhờ bộ xử lý Intel N97 kiến trúc Alder Lake thế hệ 12 của Intel. Cổng Mini DP cho phép thiết lập màn hình kép (Dual Display) dễ dàng, đồng thời công tác bảo trì cũng thuận tiện hơn nhờ không cần thiết lập nguồn CMOS riêng biệt. Hệ thống cổng I/O được nâng cấp giúp kết nối thiết bị ngoại vi nhanh chóng. Đây là thiết bị POS mang lại hiệu suất vận hành tối ưu nhờ trang bị CPU thế hệ mới nhất.",
+ "icons_title": "CHẤT LƯỢNG CAO, TỐI ƯU CHI PHÍ",
+ "icons": [
+  "Thiết bị POS màn hình cảm ứng\nrộng 15”",
+  "Bộ xử lý\nIntel® Celeron®",
+  "Ứng dụng cảm ứng PCAP Touch\nMàn hình sáng rõ, sắc nét",
+  "Chống tràn nước và chống bụi",
+  "Cổng Mini DP",
+  "Hệ thống cổng I/O phong phú\nKết nối đa dạng thiết bị ngoại vi",
+  "Hỗ trợ lắp đặt linh hoạt\n(Chân đế/Treo tường/Đặt bàn)",
+  "Lắp đặt/bảo trì nhanh chóng\nBố trí cổng I/O phía trên"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình cảm ứng vượt trội",
+   "desc": "APEXA X-1500 sở hữu màn hình sáng rõ và sắc nét nhờ đèn nền LED. Công nghệ cảm ứng PCAP Touch mang lại tốc độ phản hồi nhanh nhạy và chính xác, giúp người dùng thao tác trên màn hình mượt mà, hiệu quả.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng (cd/m²), đèn nền",
+    "Độ phân giải",
+    "Màn hình phẳng không viền"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Sức mạnh xử lý ấn tượng",
+   "desc": "Được trang bị bộ xử lý Intel® Celeron® N95/N97 thế hệ mới, thiết bị xử lý nhanh gọn các tác vụ với tốc độ và hiệu năng vượt trội. Hệ thống được thiết kế tối ưu cho khả năng tản nhiệt và ngăn bụi hiệu quả, đảm bảo vận hành ổn định và liên tục.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "PHONG CÁCH VÀ DIỆN MẠO.\nĐƯỢC NÂNG TẦM.",
+   "desc": "Kế thừa ngôn ngữ thiết kế từ dòng POS bán chạy hàng đầu của POSBANK là APEXA®-1500, sản phẩm đại diện cho bước tiến mới nhất trong thiết kế thiết bị đầu cuối POS. Kiểu dáng hiện đại và sang trọng nổi bật giữa các giải pháp POS khác, hòa quyện hoàn hảo vào không gian cửa hàng đồng thời nâng tầm thẩm mỹ nội thất và hình ảnh thương hiệu. Thân máy thanh thoát, nhỏ gọn với chân đế tiết kiệm diện tích giúp mở rộng không gian quầy thu ngân cho các hoạt động tương tác khách hàng và trưng bày khuyến mãi.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối toàn diện mọi thiết bị",
+   "subtitle": "",
+   "desc": "APEXA X-1500 trang bị hệ thống giao tiếp I/O phong phú bao gồm 6 cổng USB, 6 cổng Serial và nhiều cổng kết nối khác, đồng thời hỗ trợ tùy chọn mở rộng thêm. Sẵn sàng liên kết với mọi thiết bị ngoại vi phục vụ nhu cầu kinh doanh của bạn.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Gia tăng cơ hội\ntương tác với khách hàng",
+   "subtitle": "",
+   "desc": "Bạn có thể cấu hình hệ thống POS thuận tiện với đa dạng tùy chọn thiết thực nhằm nâng cao sự tiện lợi cho khách hàng và tối ưu vận hành cửa hàng, như đầu đọc thẻ IC Card / MSR, màn hình phụ (Second Display) và máy in.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Hỗ trợ đa dạng phương thức lắp đặt linh hoạt để phù hợp với nhiều mô hình không gian cửa hàng khác nhau. Có thể bố trí tự do trên mặt quầy hoặc treo tường.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Chống tràn nước và chống bụi",
+   "desc": "APEXA X-1500 mang lại khả năng bảo vệ vượt trội nhờ ứng dụng công nghệ thoát khí đặc biệt, ngăn chất lỏng tràn và bụi bẩn xâm nhập vào màn hình cũng như các linh kiện quan trọng bên trong. Thiết bị đặc biệt phù hợp cho các nhà hàng hoặc cửa hàng bán lẻ có môi trường vận hành khắc nghiệt."
+  },
+  {
+   "cate": "LẮP ĐẶT",
+   "title": "Lắp đặt linh hoạt\ntrên quầy hoặc treo tường",
+   "desc": "Chuẩn ngàm VESA công nghiệp giúp mở rộng tối đa phương án bố trí. Bạn có thể đặt máy trên quầy hoặc treo lên tường tùy theo nhu cầu kinh doanh, với bộ giá treo tường chuẩn VESA tùy chọn (có hỗ trợ thêm các tùy chọn giá đỡ khác theo yêu cầu)."
+  },
+  {
+   "cate": "BẢO TRÌ & DỊCH VỤ",
+   "title": "Tiết kiệm thời gian và chi phí",
+   "desc": "APEXA X-1500 được thiết kế để truy cập nhanh vào hệ thống cổng I/O và ổ lưu trữ. Cổng I/O được nâng cấp với hai cổng DB9 giúp kết nối thiết bị ngoại vi dễ dàng. Toàn bộ cổng I/O bố trí ở phía trên mặt sau của APEXA X-1500 giúp công tác kỹ thuật và bảo trì tận nơi trở nên thuận tiện, nhanh chóng hơn rất nhiều."
+  }
+ ]
+}

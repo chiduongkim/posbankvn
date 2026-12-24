@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-core-1500",
+ "name": "APEXA CORE 1500",
+ "cate": "POS dạng Module",
+ "intro_desc": "APEXA CORE 1500 ra mắt với vai trò là thế hệ kế nhiệm của dòng APEXA – sản phẩm bán chạy hàng đầu trong ngành. Kế thừa thiết kế và tính năng ưu việt của APEXA, thiết bị được trang bị CPU thế hệ 11 và 12, kết hợp viền màn hình siêu mỏng cùng mặt kính cường lực độ cứng 7H giúp nâng cao độ chính xác và độ tin cậy của thao tác cảm ứng.\nSản phẩm hỗ trợ CPU Intel thế hệ 13.",
+ "icons_title": "HIỆU NĂNG CẢI TIẾN VÀ MỞ RỘNG",
+ "icons": [
+  "Viền màn hình siêu mỏng",
+  "Bộ xử lý Intel thế hệ 11 và 12 mới nhất",
+  "Nâng cấp RAM và SSD dễ dàng",
+  "Mở rộng cổng giao tiếp với hộp I/O rời",
+  "Thiết kế thanh mảnh,\nhài hòa không gian hiện đại",
+  "Màn hình chuẩn công nghiệp 7H bền bỉ",
+  "Lắp đặt MSR không cần dụng cụ",
+  "Thiết kế thông minh tối giản kích thước đóng gói"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình kính cường lực 7H 15.0”\nTăng cường độ chính xác\nvà độ tin cậy khi chạm",
+   "desc": "APEXA CORE cải thiện khả năng phản hồi cảm ứng thông qua quy trình tạo mạch ITO rỗng, mang lại độ phân giải và khả năng hiển thị cao hơn cùng độ chính xác và độ ổn định vượt trội khi thao tác chạm.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng (cd/m²), đèn nền",
+    "Độ phân giải",
+    "Màn hình kính cường lực"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ",
+   "desc": "Được trang bị các bộ xử lý hiệu năng cao thế hệ 11 và 12 mới nhất của Intel® (Core™ i5/i3, Celeron®), thiết bị mang lại tốc độ vượt trội và sức mạnh xử lý ấn tượng. Bạn có thể lựa chọn cấu hình bộ xử lý phù hợp với môi trường kinh doanh của mình. Nhờ sử dụng CPU có hiệu năng ổn định gấp 2 đến 3 lần so với thế hệ trước, hệ thống dễ dàng xử lý công việc nhanh chóng ngay cả tại các cửa hàng đông khách.\n(Hỗ trợ tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thanh toán trực quan, mạch lạc\nNâng tầm không gian cửa hàng",
+   "desc": "Màn hình viền siêu mỏng giúp mở rộng diện tích hiển thị khi thanh toán, tạo môi trường làm việc thoải mái và thuận tiện cho người dùng. Kiểu dáng thanh mảnh của sản phẩm góp phần kiến tạo không gian quầy thu ngân tinh tế.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Dễ dàng mở rộng\nThuận tiện bảo trì",
+   "subtitle": "",
+   "desc": "APEXA CORE sở hữu hệ thống cổng I/O phong phú và khả năng mở rộng linh hoạt qua các giao diện kết nối. Các cổng I/O được bố trí ở mặt sau thiết bị giúp việc lắp đặt và bảo trì diễn ra nhanh chóng, tiết kiệm thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Đa dạng tùy chọn\nCấu hình thiết bị thuận tiện",
+   "subtitle": "",
+   "desc": "Hệ thống POS có thể được cấu hình linh hoạt với nhiều tùy chọn thiết thực nhằm nâng cao sự tiện lợi cho khách hàng và tối ưu hiệu quả vận hành cửa hàng, như đầu đọc thẻ IC Card / MSR, màn hình phụ (Second Display) và máy in. Đặc biệt, đầu đọc thẻ từ MSR có thể tháo lắp dễ dàng mà không cần bất kỳ dụng cụ nào.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình 15\" nhỏ gọn giúp tối ưu diện tích lắp đặt đồng thời hiển thị đầy đủ thông tin cần thiết. APEXA CORE là giải pháp lý tưởng cho các doanh nghiệp dịch vụ nhà hàng – khách sạn và bán lẻ đang gặp hạn chế về không gian lắp đặt hệ thống POS.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Khả năng mở rộng linh hoạt,\ntích hợp tính năng nâng cao",
+   "desc": "Hộp mở rộng cổng giao tiếp (External I/O Box) có thể sử dụng bằng cách kết nối tùy chọn Powered USB qua bộ nguồn 24V. Chức năng của máy POS được khai thác tối đa thông qua đa dạng cáp kết nối bổ sung cho các cổng USB và Serial."
+  },
+  {
+   "cate": "",
+   "title": "Thay thế RAM và SSD\ndễ dàng",
+   "desc": "Có thể thay thế trực tiếp RAM và SSD chỉ bằng thao tác mở nắp lưng sản phẩm, giúp việc nâng cấp hệ thống POS và công tác bảo trì trở nên vô cùng thuận tiện."
+  },
+  {
+   "cate": "",
+   "title": "Thiết kế thanh mảnh,\nhài hòa không gian hiện đại",
+   "desc": "Màn hình viền mỏng kết hợp cùng chân đế POS có đường nét mềm mại giúp biến khu vực thanh toán vốn khô cứng trở nên thân thiện, hiện đại và gần gũi hơn."
+  }
+ ]
+}

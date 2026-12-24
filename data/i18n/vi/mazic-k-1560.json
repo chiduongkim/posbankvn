@@ -1,0 +1,116 @@
+{
+ "slug": "mazic-k-1560",
+ "name": "MAZIC K-1560",
+ "cate": "Kiosk",
+ "intro_desc": "MAZIC K-1560 là mẫu Kiosk đặt bàn được trang bị màn hình kép hai mặt. Vận hành trên hệ điều hành Android hoặc CPU Intel thế hệ 12 với hiệu năng vượt trội, màn hình 15.6 inch cho phép khách hàng tự phục vụ hoặc hỗ trợ thanh toán trực tiếp tại quầy thu ngân. Mẫu Kiosk nhỏ gọn với ý tưởng đột phá này sẽ mang đến cho khách hàng trải nghiệm mua sắm hoàn toàn mới mẻ.\nSản phẩm hỗ trợ nâng cấp CPU Intel thế hệ 13.",
+ "icons_title": "Ý TƯỞNG MỚI, TỰ PHỤC VỤ HAI MẶT MÀN HÌNH",
+ "icons": [
+  "Màn hình kép hai mặt",
+  "Thiết kế đặt bàn nhỏ gọn",
+  "Điều chỉnh độ nghiêng màn hình",
+  "Xoay hướng màn hình linh hoạt",
+  "Màn hình cảm ứng\n15.6” / 15.6”",
+  "MDS",
+  "Bộ xử lý mới nhất\nAndroid / Intel",
+  "Tùy chọn đa dạng\n(máy in, Camera, máy quét...)"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MAZIC K-1560",
+   "subtitle": "",
+   "desc": "MAZIC K-1560 là mẫu Kiosk đặt bàn được trang bị màn hình kép hai mặt. Vận hành trên hệ điều hành Android hoặc CPU Intel thế hệ 12 với hiệu năng vượt trội, màn hình 15.6 inch cho phép khách hàng tự phục vụ hoặc hỗ trợ thanh toán trực tiếp tại quầy thu ngân. Mẫu Kiosk nhỏ gọn với ý tưởng đột phá này sẽ mang đến cho khách hàng trải nghiệm mua sắm hoàn toàn mới mẻ.\nSản phẩm hỗ trợ nâng cấp CPU Intel thế hệ 13.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Cảm ứng đa điểm PCAP (10 điểm)\nPhẳng hoàn toàn (Không viền)",
+   "desc": "Ứng dụng công nghệ cảm ứng PCAP nhận diện chạm chính xác, thiết bị mang đến trải nghiệm thao tác mượt mà và dễ dàng cho khách hàng. Tại cửa hàng, màn hình 15.6 inch còn có thể trình chiếu hình ảnh hoặc video quảng cáo trên màn hình chờ để thu hút khách hàng.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 300 cd/m² (tiêu chuẩn), Đèn nền LED",
+    "Độ phân giải Full HD",
+    "Độ tương phản 1000 (tiêu chuẩn)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng\nmạnh mẽ",
+   "desc": "Được trang bị hệ điều hành Android và bộ xử lý hiệu năng cao Intel® thế hệ 12 mới nhất, thiết bị mang lại tốc độ xử lý nhanh và vận hành mạnh mẽ. Bạn có thể tùy chọn cấu hình bộ xử lý phù hợp với môi trường kinh doanh. Với CPU có độ ổn định cao gấp 2 đến 3 lần thế hệ trước, hệ thống xử lý tác vụ nhanh chóng ngay cả trong giờ cao điểm đông khách.\n(Có tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i3-1335U",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1315U",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "ĐIỀU CHỈNH HƯỚNG VÀ\nGÓC NGHIÊNG MÀN HÌNH",
+   "desc": "Màn hình phía khách hàng và màn hình phía nhân viên của Kiosk đều có thể xoay dọc hoặc ngang linh hoạt, đồng thời màn hình phía cửa hàng có thể tháo rời để sử dụng độc lập. Khả năng điều chỉnh góc nghiêng ở mọi hướng lắp đặt giúp tối ưu tầm nhìn và thao tác chạm thoải mái cho người dùng.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Kết nối",
+   "title": "Khả năng mở rộng hệ thống\n& bảo trì dễ dàng",
+   "subtitle": "",
+   "desc": "MAZIC K-1560 mang đến khả năng mở rộng linh hoạt và tính sẵn sàng cao cho hệ thống. Các cổng kết nối I/O bố trí ở mặt sau sản phẩm giúp quá trình lắp đặt và bảo trì diễn ra nhanh chóng, tiết kiệm tối đa thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "Thiết bị ngoại vi & Tùy chọn",
+   "title": "Bố trí tùy chọn tối ưu trải nghiệm sử dụng",
+   "subtitle": "",
+   "desc": "Các chức năng thanh toán bao gồm đầu đọc thẻ từ MSR và máy in hóa đơn được sắp xếp khoa học ở mặt trước Kiosk nhằm nâng cao hiệu quả thao tác của người dùng.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Thiết bị có thể đặt trực tiếp trên bàn hoặc quầy nhỏ, rất thuận tiện khi di chuyển và lắp đặt. Kích thước nhỏ gọn giúp sản phẩm hòa hợp tinh tế mà không ảnh hưởng đến bố cục nội thất của cửa hàng.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Đa dạng phương thức thanh toán",
+   "desc": "MAZIC K-1560 tích hợp sẵn đầu đọc MSR, NFC và đầu đọc mã vạch, đồng thời trang bị giá đỡ thiết bị thanh toán EFT, cho phép thực hiện linh hoạt nhiều phương thức thanh toán khác nhau."
+  },
+  {
+   "cate": "",
+   "title": "Màn hình kép mang đến trải nghiệm mua sắm mới",
+   "desc": "Đối với khách hàng tự phục vụ trên Kiosk, màn hình kép giúp nhân viên dễ dàng hỗ trợ quy trình thanh toán khi cần thiết. Đồng thời, thiết kế này tạo sự kết nối tương tác tự nhiên với khách hàng trong suốt quá trình chọn hàng và thanh toán.\n* Màn hình kép là tùy chọn thêm."
+  },
+  {
+   "cate": "",
+   "title": "Hệ thống phần cứng bố trí phía dưới",
+   "desc": "Để đảm bảo Kiosk vận hành vững chắc và ổn định, toàn bộ hệ thống xử lý được bố trí ở phần đế dưới, giúp tăng khả năng mở rộng và thuận tiện hơn khi bảo trì."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "mgbox",
+ "name": "MG BOX",
+ "cate": "Box PC",
+ "intro_desc": "MG BOX là dòng Box PC sở hữu bo mạch chủ hai tầng (dual-layer) kết hợp bộ xử lý Intel® Core™ / Celeron®, mang lại hiệu năng tối đa cùng độ bền vượt trội. Thiết bị có thể sử dụng làm máy POS hoặc máy chủ tại cửa hàng, ứng dụng linh hoạt trong nhiều ngành công nghiệp khác nhau.",
+ "icons_title": "BỀN BỈ VÀ DỄ DÀNG MỞ RỘNG",
+ "icons": [
+  "Tối ưu cho ngành bán lẻ\nThiết bị đầu cuối hoặc máy chủ POS",
+  "Bo mạch chủ\nhai tầng",
+  "Độ bền và độ ổn định cao\nThiết bị POS dạng PC",
+  "Hiệu năng vận hành mạnh mẽ\nTrang bị bộ xử lý hiệu suất cao",
+  "Hỗ trợ đa dạng cổng I/O\nỔn định và khả năng mở rộng cao",
+  "Hỗ trợ tính năng RAID (tùy chọn)\n(Hỗ trợ tối đa 4 ổ HDD)",
+  "Hỗ trợ Powered USB (tùy chọn)\nĐơn giản hóa kết nối ngoại vi"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng\nmạnh mẽ vượt trội",
+   "desc": "MG BOX là giải pháp Box PC công nghiệp phổ biến và toàn diện. Thiết bị cho phép nâng cấp dễ dàng nhờ bộ xử lý hiệu suất cao và bo mạch mở rộng (carrier board), được trang bị CPU chuẩn mới nhất từ Intel gồm dòng Core và Celeron.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5",
+    "Intel® Core™ i3",
+    "Intel® Celeron J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thiết kế cứng cáp và bền bỉ",
+   "desc": "MG BOX được trang bị bo mạch chủ cấu trúc hai tầng cùng ngoại hình chắc chắn, mạnh mẽ. Bên cạnh đó, hệ thống cổng I/O đa dạng được bố trí khoa học mang lại khả năng mở rộng linh hoạt trong mọi môi trường vận hành.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Khả năng mở rộng phong phú",
+   "subtitle": "",
+   "desc": "Được trang bị đầy đủ cổng kết nối vào/ra (I/O) cho các thiết bị ngoại vi, MG BOX đáp ứng tối ưu môi trường kinh doanh của khách hàng và dễ dàng liên kết với nhiều trang thiết bị khác nhau. Nhờ số lượng cổng giao tiếp dồi dào, thiết bị cũng hỗ trợ mở rộng thêm dung lượng lưu trữ.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "MG BOX là thiết bị máy tính công nghiệp có thể lắp đặt trong hệ thống KDS, kiosk tự phục vụ, kiosk màn hình quảng cáo (DID) và máy ATM, đồng thời ứng dụng rộng rãi trong thiết bị tự động hóa nhà máy và máy tính điều khiển công nghiệp (IPC).",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Cấu trúc hai tầng\nKiểu dáng đột phá",
+   "desc": "MG BOX được thiết kế với kiến trúc hai tầng đột phá nhằm đáp ứng linh hoạt những nhu cầu vận hành đa dạng và luôn thay đổi của khách hàng."
+  },
+  {
+   "cate": "",
+   "title": "Hỗ trợ đa dạng cổng I/O",
+   "desc": "MG BOX hỗ trợ phong phú các cổng kết nối vào/ra, mang lại sự thuận tiện cho người dùng cũng như sự hài lòng cho quản trị viên nhờ khả năng bảo trì và quản lý cáp dễ dàng. Hệ thống cổng USB bao gồm 6 cổng ở tầng 1 và 2 cổng ở tầng 2."
+  },
+  {
+   "cate": "",
+   "title": "Tối ưu hóa cho máy tính công nghiệp",
+   "desc": "Nhờ vận hành trên các bộ xử lý thế hệ mới, MG BOX phát huy hiệu năng ổn định và vượt trội trong nhiều môi trường khác nhau. Độ ổn định, độ bền và tính tin cậy của hệ thống được thiết kế tối ưu cho các ứng dụng công nghiệp khắt khe."
+  }
+ ]
+}

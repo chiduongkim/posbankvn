@@ -1,0 +1,67 @@
+{
+ "slug": "a11-pos-printer",
+ "name": "A11",
+ "cate": "POS Printer",
+ "intro_desc": "A11 là một trong những dòng máy in hóa đơn POS Printer bán chạy và ổn định nhất của POSBANK. Tốc độ in 250mm/s giúp thiết bị trở thành lựa chọn lý tưởng cho các khu vực thanh toán đông khách, kết hợp độ bền vượt trội đáp ứng nhu cầu in ấn khối lượng lớn trong ngành bán lẻ và nhà hàng – khách sạn. Nhằm nâng cao trải nghiệm khách hàng, A11 tương thích tốt với các hệ điều hành di động hàng đầu như Android và iOS.",
+ "icons_title": "NHANH CHÓNG, BỀN BỈ, TƯƠNG THÍCH RỘNG",
+ "icons": [
+  "Máy in nhiệt POS Printer 2” hoặc 3”\ntích hợp Auto Cutter",
+  "Tốc độ in nhanh\n250mm/s",
+  "Độ bền vượt trội cho\nin ấn khối lượng lớn",
+  "Cổng kết nối\nUSB+Serial+Ethernet",
+  "Tùy chọn kết nối\nWi-Fi, Bluetooth",
+  "Tối ưu cho mPOS. Tương thích\nAndroid và iOS",
+  "Thay giấy nhanh kiểu Drop-in"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "HIỆU NĂNG IN ẤN",
+   "subtitle": "Hiệu năng cao",
+   "desc": "A11 là dòng máy in tốc độ nhanh đạt 250mm/s, giúp bạn phục vụ khách hàng nhanh chóng hơn trong các mô hình bán lẻ và dịch vụ F&B. Thiết kế phù hợp lý tưởng cho không gian quầy thu ngân bận rộn, với độ phân giải 180 dpi đảm bảo chất lượng chữ in và hình ảnh đồ họa rõ nét.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thiết kế thanh lịch\nvà bền bỉ",
+   "desc": "A11 sở hữu thiết kế thanh lịch và đáng tin cậy chuẩn mực của một chiếc máy in POS Printer chuyên nghiệp. Kiểu dáng tinh gọn, chắc chắn tạo nên dấu ấn riêng biệt so với các dòng máy in POS thông thường và hòa hợp hoàn hảo vào không gian cửa hàng hiện đại.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Khả năng tương thích và kết nối",
+   "subtitle": "",
+   "desc": "A11 tương thích với Android và iOS – những hệ điều hành di động phổ biến hàng đầu hiện nay. Máy in cung cấp các cổng giao tiếp USB, Serial và Ethernet, đồng thời hỗ trợ tùy chọn thẻ giao tiếp tháo lắp linh hoạt với Wi-Fi và Bluetooth, giúp A11 vận hành dễ dàng trên cả mạng có dây lẫn không dây. Việc thay đổi giao tiếp kết nối trở nên vô cùng đơn giản.",
+   "stat_keys": [
+    ""
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "A11 có thể đặt trên mặt quầy hoặc lắp treo tường dựa trên môi trường và nhu cầu kinh doanh thực tế của bạn.\nA11 mang đến trải nghiệm sử dụng tuyệt vời với trọn vẹn các tính năng của một máy in POS Printer tiêu chuẩn.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "ĐỘ TIN CẬY",
+   "title": "Độ bền vượt trội",
+   "desc": "Với độ bền cơ học MCBF 60 triệu dòng, tuổi thọ đầu in TPH 150 km và dao cắt tự động Auto Cutter đạt 1,5 triệu lần cắt, A11 đủ bền bỉ để vận hành lâu dài và ổn định trong các môi trường in ấn khối lượng lớn."
+  },
+  {
+   "cate": "TÍNH LINH HOẠT",
+   "title": "Thân thiện với người dùng",
+   "desc": "Kích thước cuộn giấy có thể tùy chọn giữa 2″ và 3″, cùng khả năng triển khai để bàn hoặc treo tường giúp khách hàng vận hành A11 linh hoạt theo đúng nhu cầu kinh doanh của mình."
+  }
+ ]
+}

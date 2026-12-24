@@ -1,0 +1,96 @@
+{
+ "slug": "pai-order",
+ "name": "PAI 1010",
+ "cate": "Mini Kiosk",
+ "intro_desc": "PAI 1010 is a mini kiosk product that allows customers to order and pay at the table. The display can be swiveled and tilted, and built-in battery and external battery options are provided, allowing stable use even in places with limited electrical power. Additionally, the installation method can be selected so it can be flexibly applied to various environments. This product puts customer convenience first and helps store employees work more efficiently.",
+ "icons_title": "MINI Kiosk, BUILT-IN BATTERY SYSTEM",
+ "icons": [
+  "10.1 inches\nFull Touch LCD",
+  "Octa-core processor",
+  "Bright and clear touch screen\n(PCAP touch)",
+  "Built-in Battery",
+  "Swivel",
+  "Tilt",
+  "Installation options",
+  "Convenient maintenance"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "10.1-inch\nprecise touch TFT LCD",
+   "desc": "It provides a bright screen with LED backlight so you can see it clearly in any environment. The 10.1-inch size provides a comfortable size that can be viewed on the table. The PCAP touch method provides precise and delicate touch response.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300cd/m²(typ.) Bright LED",
+    "Resolution"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "High performance\nwith octa-core processor",
+   "desc": "Has twice as many cores as a quad-core processor Equipped with an octa-core processor, it provides optimized speed and performance. High-speed work processing, multitasking, etc. Quick and stable work processing within the store is possible.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A73",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "ROTATION &\nDESK-TOP TYPES",
+   "desc": "This restaurant-specific ordering system has a simple and compact design and provides both stand and placement types to support a high sense of unity and easy installation in any installation environment. Additionally, the built-in battery makes it convenient to use without power wiring, and the reinforced bottom stand protects the device from various substances on the table.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "SCALABILITY",
+   "title": "From order to payment\none-stop system",
+   "subtitle": "",
+   "desc": "Equipped with a payment module option that provides one-stop support from order to payment, the entire process from entering an order to completing payment can be handled in an integrated manner. This optional payment module streamlines each step of the process and contributes to reduced overall operating time and cost savings through maximized business efficiency.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Various options,\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "You can conveniently configure the Mini Kiosk system by providing options necessary for improved customer convenience and efficient store operation, such as IC/MS card reader, NFC payment, and additional batteries. In particular, MSR is available in bulit-in USB and external USB-C types.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "We support a variety of installation methods to allow flexible installation to suit various store environments.\nIt can be used by placing it on a table or fixed to the table using a clamp type.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Free left and right swivel",
+   "desc": "PAI 1010 is a restaurant-specific ordering system that can swivel left and right up to 90 degrees, allowing multiple people sitting at a table to share the screen at any angle."
+  },
+  {
+   "cate": "",
+   "title": "Customized angle adjustment",
+   "desc": "PAI 1010 is a restaurant-specific ordering system that can be tilted up to 20 degrees to the side, allowing each user to adjust the optimal viewing angle, making it more convenient to use."
+  },
+  {
+   "cate": "",
+   "title": "Built-in & external battery installed",
+   "desc": "Equipped with a 6,000 mAh internal battery and a 20,000 mAh external battery, it can be used without power wiring, and the external battery can be replaced by opening the back cover. Additionally, the built-in battery allows you to be prepared for forced power off in unexpected situations."
+  }
+ ]
+}

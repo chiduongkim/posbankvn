@@ -1,0 +1,32 @@
+# Local MariaDB runtime & WordPress download archive
+.local/
+database/*.sql
+
+# Sensitive configs & local launchers with credentials
+wordpress/wp-config.php
+start-posbank-vn.bat
+
+# WordPress core, unused default themes/plugins & local uploads
+# (Static GitHub Pages build lives in ./docs/ with all required assets)
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/*.php
+wordpress/license.txt
+wordpress/readme.html
+wordpress/wp-content/uploads/
+wordpress/wp-content/themes/ipsum/
+wordpress/wp-content/themes/twentytwenty*/
+wordpress/wp-content/themes/index.php
+wordpress/wp-content/plugins/akismet/
+wordpress/wp-content/plugins/hello.php
+wordpress/wp-content/plugins/index.php
+
+# Raw scrape cache & scratch files
+data/cache/
+ok ok/
+image.png
+.github/modernize/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

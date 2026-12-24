@@ -1,0 +1,108 @@
+/* =========================================================================
+   BASE — Design Tokens, 60fps Scroll, Vietnamese Typography & Utilities
+   ========================================================================= */
+
+:root {
+  --pb-blue: #006bcc;
+  --pb-blue-bright: #1f94ff;
+  --pb-blue-light: #3da0ff;
+  --pb-blue-sky: #63b6ff;
+  --pb-navy: #001e3e;
+  --pb-topbar: #232a34;
+  --pb-text: #18202c;
+  --pb-border: #e6ebf1;
+  --pb-font-sans: 'Be Vietnam Pro', 'Inter', 'pretendard', sans-serif;
+  --pb-font-display: 'Barlow Semi Condensed', 'klavika', 'Inter', sans-serif;
+}
+
+/* Disable global CSS smooth-scroll on html so native wheel/trackpad scrolling never stutters */
+html {
+  scroll-behavior: auto !important;
+}
+
+/* Replace layout-thrashing `transition: all .5s` on fixed bars with GPU-friendly transitions */
+header,
+#relabar,
+.pos-header {
+  transition: background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease !important;
+}
+
+/* Vietnamese Typography & Diacritic Harmony */
+body,
+button,
+input,
+select,
+textarea,
+.popup__content .cont {
+  font-family: var(--pb-font-sans);
+}
+
+.main-pro-name,
+.pro-name {
+  font-family: var(--pb-font-display) !important;
+  letter-spacing: 0.01em;
+}
+
+.sub-header .sub-tit,
+.cs-header-01 .cs-tit,
+.cs-header-02 .cs-tit,
+.cont-header h2,
+.fea-intro .cont .tit,
+.all-list-wrap .tit {
+  overflow: visible !important;
+  line-height: 1.28 !important;
+}
+
+.pro-icon .pro-icon-wrap .pro-icon-label {
+  font-weight: 400;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: #4a4a4a;
+}
+
+.main-newsroom-wrap .rela .cont-header span,
+.main-company-wrap .rela .cont-header span {
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.more-btn {
+  font-weight: 400;
+}
+
+/* Shared Utility Classes (replacing inline style attributes) */
+.pb-inline-link {
+  color: var(--pb-blue);
+  text-decoration: underline;
+}
+
+.pb-btn-wrap-spaced {
+  margin-top: 40px;
+}
+
+.sub-page-wrap .page-tabs.pb-tabs-compact {
+  max-width: 680px;
+}
+
+.pb-iot-caption-row {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.pb-iot-caption-half {
+  width: 50%;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0 8px;
+}
+
+.pb-iot-caption-full {
+  width: 100%;
+  text-align: center;
+}
+
+.pb-honeypot {
+  display: none !important;
+}

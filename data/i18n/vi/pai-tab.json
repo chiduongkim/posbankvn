@@ -1,0 +1,96 @@
+{
+ "slug": "pai-tab",
+ "name": "PAI TAB",
+ "cate": "Tablet",
+ "intro_desc": "PAI TAB là máy tính bảng POS (POS Tablet) 10.1 inch được thiết kế nhằm nâng cao hiệu quả vận hành cửa hàng và trải nghiệm khách hàng. Thiết kế mỏng nhẹ, nhỏ gọn kết hợp bộ xử lý Octa-core mang lại hiệu năng nhanh chóng và đáng tin cậy. Thiết bị hỗ trợ Wi-Fi, Bluetooth cùng viên pin 6,000mAh và sạc POGO đảm bảo hoạt động ổn định lâu dài. Nhân viên phục vụ có thể sử dụng làm thiết bị gọi món di động tại bàn, hoặc kết hợp với đế sạc để làm trạm gọi món cố định, mang lại sự linh hoạt trong nhiều môi trường vận hành. Hội tụ cả tính di động lẫn khả năng mở rộng, PAI TAB hỗ trợ đột phá quy trình gọi món và thanh toán tại nhiều mô hình nhà hàng và cửa hàng bán lẻ.",
+ "icons_title": "DI ĐỘNG LINH HOẠT",
+ "icons": [
+  "10.1 inch\nFull Touch LCD",
+  "Bộ xử lý Octa-core",
+  "Màn hình cảm ứng sáng rõ\n(PCAP Touch)",
+  "Pin tích hợp",
+  "Camera – Trước (tiêu chuẩn) / Sau (tùy chọn)",
+  "Hỗ trợ Bluetooth + WLAN",
+  "Đế sạc (tùy chọn)",
+  "Bảo trì thuận tiện"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình IPS LCD 10.1” &\nCảm ứng chính xác",
+   "desc": "Được trang bị màn hình IPS LCD 10.1 inch, thiết bị mang đến không gian hiển thị rộng rãi và sắc nét. Công nghệ cảm ứng PCAP Touch đảm bảo phản hồi chạm chính xác và mượt mà.\nĐèn nền LED sáng rõ giúp hiển thị tốt ngay cả trong môi trường thiếu sáng hoặc dễ bị chói.",
+   "stat_keys": [
+    "IPS Full Touch LCD",
+    "300cd/m² (tiêu chuẩn) Đèn nền LED sáng",
+    "Độ phân giải"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Bộ xử lý Octa-core &\nhỗ trợ hệ điều hành mới nhất",
+   "desc": "Trang bị bộ xử lý Octa-core MediaTek MTK 8781, thiết bị mang lại hiệu năng mượt mà và ổn định ngay cả khi chạy đa nhiệm và xử lý nhiều ứng dụng. Hỗ trợ Android 15 cùng chứng nhận GMS, đảm bảo khả năng tương thích cao với đa dạng ứng dụng và dịch vụ.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A76",
+    "Arm Cortex-A55"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "DI ĐỘNG &\nCỐ ĐỊNH LINH HOẠT",
+   "desc": "Thân máy Tablet mỏng gọn, trọng lượng nhẹ lý tưởng cho nhu cầu cầm tay di động.\nKhi kết hợp với đế chuyên dụng, thiết bị có thể dùng làm trạm gọi món cố định tại bàn hoặc quầy thu ngân, đồng thời cấp nguồn ổn định qua cổng sạc POGO.\nTùy chọn pin rời giúp kéo dài thời gian sử dụng và thuận tiện hơn trong công tác bảo trì tùy theo môi trường vận hành.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KHẢ NĂNG MỞ RỘNG",
+   "title": "Dễ dàng mở rộng và bảo trì",
+   "subtitle": "",
+   "desc": "Thiết kế cho phép lắp thêm và thay thế pin rời nhanh chóng, giúp giảm thiểu tối đa thời gian gián đoạn khi bảo trì. Ngoài ra, có thể bổ sung các tính năng tùy chọn như camera sau theo nhu cầu khách hàng để đáp ứng đa dạng kịch bản ứng dụng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Hỗ trợ đế sạc chuyên dụng",
+   "subtitle": "",
+   "desc": "Cung cấp tùy chọn pin rời và hỗ trợ sạc nhanh chóng qua chân tiếp xúc POGO trên đế sạc chuyên dụng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Có thể sử dụng linh hoạt làm thiết bị cầm tay phục vụ gọi món tại bàn (Table Ordering), đặt tại quầy thu ngân hoặc gắn cố định làm trạm gọi món trên bàn.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Chế độ sử dụng kép\n(di động + cố định)",
+   "desc": "Có thể cầm tay máy tính bảng độc lập để phục vụ gọi món tại bàn, và khi gắn lên đế sạc, thiết bị chuyển đổi thành trạm gọi món cố định, hỗ trợ linh hoạt cho hoạt động vận hành cửa hàng."
+  },
+  {
+   "cate": "",
+   "title": "Thời lượng pin bền bỉ và sạc dễ dàng",
+   "desc": "Pin tích hợp dung lượng 6,000mAh đáp ứng thời gian sử dụng dài lâu, kết hợp khả năng sạc qua đế sạc hoặc chân POGO giúp đơn giản hóa thao tác sạc hàng ngày."
+  },
+  {
+   "cate": "",
+   "title": "Kết nối không dây tốc độ cao",
+   "desc": "Trang bị Wi-Fi băng tần kép 2.4GHz và 5GHz cùng mô-đun kết hợp Bluetooth 2.1, đảm bảo truyền thông không dây nhanh chóng, ổn định và độ phản hồi mạng tối ưu cho môi trường POS."
+  }
+ ]
+}

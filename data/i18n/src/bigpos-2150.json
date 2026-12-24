@@ -1,0 +1,100 @@
+{
+ "slug": "bigpos-2150",
+ "name": "BIGPOS 2150",
+ "cate": "Kiosk",
+ "intro_desc": "The BIGPOS® 2150 is a whole new self-service kiosk for retail stores and\nquick-service restaurants. It delivers an elegant look, easy installation and\nquick maintenance. Beyond comparison. Designed with diverse business\nneeds in mind, the BIGPOS® 2150 is engineered to offer rich functionalities\nwith peripheral and customized options.\nThe BIGPOS® 2150, surprisingly easy, takes self-service technology to the\nnext generation.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "THE NEXT GENERATION OF SELF-SERVICE TECHNOLOGY",
+ "icons": [
+  "21.5″ Full HD PCAP\nTouchscreen",
+  "Windows and Android\nOS Supported",
+  "Various Options (Scanner,\nMSR/SCR, NFC, Printer, Camera)",
+  "Modular Design\n(Effortless Setup)",
+  "Easy Maintenance (Quick\nAccess to Components)",
+  "Installation Flexibility\n(Floor / Wall / Table)",
+  "Compact, Slim,\nElegant Design",
+  "Customizable (Supporting\nOEM/ODM Inquires)"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "PCAP Multi-Touch (10 Points)\nTrue-Flat (Bezel-Free)",
+   "desc": "The kiosk is an important contact Point Between store and customer. BIGPOS 2150 provides elegance to your business and friendliness to customers. The BIGPOS 2150 has been developed to ease the usage by applying elegant design, modular architecture, and PCAP touch that supports multi-touch. The ergonomically designed 7° inclined display offers a more comfortable position while users are using the BIGPOS 2150.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300 cd/m² (typ.) Brightness LED Backlight",
+    "Full HD Resolution",
+    "3000 (typ.) Contrast Ratio"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful Performance",
+   "desc": "BIGPOS® offers the latest Intel® CPU that provides enhanced speed and powerful performance. BIGPOS® fulfills customers' diverse business environments and needs.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "SIMPLE IN\nEVERY WAY",
+   "desc": "Kiosks are the interface between stores and customers. Look and feel do matter, as they affect customer experiences. The curved structure adds elegant style to the BIGPOS® 2150. This elevates store space and enhances friendliness for customers. The BIGPOS® 2150 presents a new standard for kiosks and self-service technology.\nThe BIGPOS® 2150 is simple. Simple in every way. Compact and modular design enables easy shipping and installation. Just open a cover and drop in when loading a roll paper, like receipt printers. Its instant access to internal components speeds up easy maintenance. The BIGPOS® 2150 makes the operation of kiosks hassle-free.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Peripherals & Options",
+   "subtitle": "",
+   "desc": "BIGPOS® 2150 provides Built-in type options. Users can select Camera, NFC/RFID Reader, Barcode Reader, MSR/SCR Reader, and Receipt Printer. In addition, pedestal parts can be modified with diverse optional features upon your business needs, such as card payment device bracket, Cash Processing module, Passport or ID Card Reader, Ticket or Document Printer, UPS, and more.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "The highly configurable BIGPOS® is easily integrated with EMV devices, bill acceptor, barcode scanner, NFC, or speaker. Choose from 4 types of Intel® processors and operating systems of Windows and Android. The pedestal is designed to offer specific functionalities that customers request. Place it on the floor, wall, or counter, as your business needs.",
+   "stat_keys": [],
+   "captions": [
+    "Floor Standing",
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Modular Architecture",
+   "desc": "Maximized convenience of installation and maintenance by applying a modular design on the top and bottom. BIGPOS 2150 offers built-in type options so that users can easily install the system at the site. Connect Top, bottom and base plate with some screws. it is that easy! It is only 60% in weight and 80% in width compared to other kiosks based on similar specifications. It is light and compact enough to be delivered by courier. The modular design of the top and bottom enables quick assembly and installation."
+  },
+  {
+   "cate": "",
+   "title": "Digital Signage",
+   "desc": "BIGPOS® can be used as Digital Signage at your business. With its powerful performance, users can display pictures, video clips while it fully functions as a KIOSK system."
+  },
+  {
+   "cate": "",
+   "title": "Save Time and Cost",
+   "desc": "BIGPOS® 2150 is designed to provide quick access to I/O interfaces. Thanks to the I/O panel on the bottom side of the upperside of BIGPOS® 2150, field serviceability gets much easier and faster. In addition, BIGPOS® adapts drop-in paper feeding type same as the regular POS printer, so that users instantly change printer paper easily."
+  }
+ ]
+}

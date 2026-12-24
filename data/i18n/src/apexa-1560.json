@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-1560",
+ "name": "APEXA 1560",
+ "cate": "Modular POS",
+ "intro_desc": "APEXA® 1560 is a POS terminal that can perform the best performance with the latest CPU. The 15.6\" wide monitor screen provides the user with the visual convenience of seeing many configurations at a glance. APEXA® 1560 features modern and contemporary styling, powerful performance, superior touch display, multiple I/O interfaces, and flexible installation. Simply built for today’s retail and hospitality businesses.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "COMPACT WIDE POWERHOUSE™",
+ "icons": [
+  "15.6” Wide Touchscreen\nPOS Terminal",
+  "Intel’s latest Processors",
+  "Bezel-Free TFT Display with\nPCAP Touch & LED Backlight",
+  "Spill and dust Resistant",
+  "Contemporary and\nModern Styling",
+  "Multiple I/O Interfaces\nfor Peripherals",
+  "Flexible Deployment\non a Counter or a Wall",
+  "Fast Installation and\nEasy Serviceability"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "Superior Display with\n15.6″ Wide Touchscreen",
+   "desc": "The true-flat bezel-free touch display of APEXA® 1560 is designed for enhanced performance, durability, and usability. On its PCAP touch display, APEXA® 1560 delivers intuitive and familiar experiences similar to tablets providing less training time for staff. Industrial-grade LED panel offers bright and crisp images, extended product life, and energy efficiency.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "400 nit Brightness LED Backlight",
+    "Resolution",
+    "True-Flat Bezel-Free"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Latest high-performance processor",
+   "desc": "APEXA® 1560 is compact yet powerful in performance. Powered by Intel®’s latest high-performance processors, APEXA® 1560 delivers powerful performance and reliable operation enough to run today’s demanding POS applications. It can serve customers faster at increased speed with efficiency while improving the customer checkout experience.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® Celeron® J6412",
+    "Intel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "STYLE AND LOOK.\nEVOLVED.",
+   "desc": "APEXA®-1560 redefines the design of POS terminals as we know it. The modern and contemporary styling that sets it apart from other POS terminals blends seamlessly into today’s store environment while enhancing store decoration and brand image.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Connect It to All",
+   "subtitle": "",
+   "desc": "Multiple I/O interfaces are offered on APEXA®-1560 including 6 USB ports, 6 Serial ports, and more. Connect it to all the peripheral devices that meet your business needs.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "More Opportunities to\nEngage Customers",
+   "subtitle": "",
+   "desc": "Our 2×20 VFD and 2nd displays give customers information on the\ntransaction, order, advertisement, or promotional event at the point\nof purchase. Provide them with impressive checkout experiences\nand create more sales opportunities.",
+   "stat_keys": [
+    "2nd Display",
+    "Customer Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15.6\" widescreen offers a smaller installation space with more information on the screen.\nAPEXA®-1560 will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Spill and dust Resistant",
+   "desc": "APEXA® 1560 offers superior protection by adopting a special venting technology that prevents spills and dust from reaching the display and the key components inside. APEXA® 1560 is suitable for restaurants or retail stores with tough operating environments."
+  },
+  {
+   "cate": "INSTALLATION",
+   "title": "Flexible Installation\nOn or Above Counter",
+   "desc": "Meeting industry-standard VESA enables flexible mounting options. Place it on a counter or hang it on the wall as your business needs. An optional VESA-compatible wall mount kit is available. (Additional mounting option is available upon request.)"
+  },
+  {
+   "cate": "SERVICEABILITY",
+   "title": "Save Time and Cost",
+   "desc": "APEXA® 1560 is designed to provide quick access to I/O interfaces and storage. Thanks to the I/O panel on the upper side of the terminal, field serviceability gets much easier and faster."
+  }
+ ]
+}

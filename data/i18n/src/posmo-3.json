@@ -1,0 +1,70 @@
+{
+ "slug": "posmo-3",
+ "name": "POSMO III",
+ "cate": "POS Monitor",
+ "intro_desc": "The POSMO™ III is a compact touchscreen monitor featuring the same modern look as the APEXA® G and a compact body with a small footprint to save valuable counter space. Industrial-grade LED LCD panel offers bright and crisp images, extended product life, and energy efficiency. Its stable base stand, adjustable viewing angle, and integrated MSR/IC reader make it a versatile solution for Point-of-Sale or Point-of-Information environments. It can be placed above or on a counter and a wall.",
+ "icons_title": "Versatile, Space-Saving",
+ "icons": [
+  "15″ TFT LCD with\nLED Backlight",
+  "PCAP Touch or\nOptional Resistive Touch",
+  "Bezel-Free\nTrue-Flat Display",
+  "Resolution up to 1024 x 768,\nBrightness 300 cd/㎡",
+  "Compact Design for\nLimited Counter Space",
+  "Countertop or\nWall Mountable",
+  "Interactive Digital Signage,\nKiosk Solution, POS solution"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "Superior Touch Display",
+   "desc": "With a 15” TFT LCD and up to 1024 x 768 resolution, the POSMO™ lll delivers a more vivid and clear image. Its PCAP touch provides a fast and accurate touch response. The LED backlighting of the POSMO™ lll enables lower power consumption.",
+   "stat_keys": [
+    "TFT LCD, LED Backlight",
+    "15\" Resolution",
+    "15\" 300cd/㎡ (typ.)",
+    "Contrast Ratio 15\" 500 : 1 (typ.)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Simple and\nStylish Design",
+   "desc": "The POSMO™ III is a Touchscreen Monitor with a simple and practical design.\nIt blends well into any business environment whether it is a retail store or a restaurant.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Versatile Solution",
+   "subtitle": "",
+   "desc": "Removable base stand and mounting options supported by VESA standard make installation more flexible. On a wall, a counter, a shelf, or a pod, the POSMO™ III is the best suited to meet a variety of POS and interactive solutions. (Point-of-Sale, Kiosk for Point-of-Information, and digital signage.)",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15\" PCAP Touch screen offers smaller installation space with accurate touch sensitivity. POSMO III will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS Monitor.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "SERVICEABILITY",
+   "title": "Save Time and Cost.",
+   "desc": "POSMO™ III is designed to provide quick access to I/O interfaces. Thanks to the I/O panel on the upper side of the terminal, field serviceability gets much easier and faster."
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Better Connectivity",
+   "desc": "Multiple interfaces are offered on the POSMO™ lll including VGA, HDMI, and 5 USB ports to provide better connectivity to Point-of-Sale or Point-of-Information systems."
+  }
+ ]
+}

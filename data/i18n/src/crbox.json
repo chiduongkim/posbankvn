@@ -1,0 +1,74 @@
+{
+ "slug": "crbox",
+ "name": "CR BOX",
+ "cate": "Box PC",
+ "intro_desc": "CR BOX is an ultra-slim BOX PC with powerful performance applied with the latest Intel ® Celeron ® and Core ™.\nIt can be applied to various fields such as kiosk main system, ATM, digital signage, etc.",
+ "icons_title": "HYPER SLIM & POWERFUL PERFORMANCE",
+ "icons": [
+  "POS Terminal or POS Server\nfor Retail Stores",
+  "Compact and Small Footprint\nfor More Counter Space",
+  "Metal Housing\nExtreme Durability & Heat Dissipation",
+  "Intel® Celeron® and Core™ Processors",
+  "Multiple I/O Ports and Peripherals\nfor System Expansion",
+  "Interface extensibility\nSerial/USB type support"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "The most powerful performance",
+   "desc": "CR BOX is equipped with the latest specifications Intel® Celeron ®, Core ™. As a CPU with excellent speed and performance, it can be used in many industries, such as kiosks, mini PC-type POS solutions for retail industries, and embedded industrial PCs in smart factories.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5",
+    "Intel® Core™ i3",
+    "Intel® Celeron J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "COMPACT DESIGN",
+   "desc": "CR BOX is a compact BOX PC with an ultra-slim size of 25mm, so there is no problem in a limited space where the installation environment is not comfortable. Using a wall mount bracket or a VESA mount bracket, you can configure an extended interface by selecting either a USB type or a serial type.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "EXPANDABILITY",
+   "title": "Excellent Scalability",
+   "subtitle": "",
+   "desc": "CR BOX enhances system expandability with an internal mini-PCIe interface. Wireless LAN / Bluetooth / LTE (WiFi a/b/g/n/ac available, BT 4.0 is also available as an option.In addition, an external serial port is provided as an option to provide 5 serial port cables for USB type and 2 serial port cables for Serial type.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "CR BOX will be a representative product of BOX PC, which is the most useful in installation environments where space is limited due to the characteristics of its ultra-slim design.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "INTERFACE",
+   "title": "USB / Serial Type",
+   "desc": "For CR BOX, USB type and Serial type can be selected according to the requirements of the interface. On the front of both types, there are 1 USB C, 2 USB 2.0 and 2 RJ-45 ports respectively. However, USB 3.0 has 2 ports on the back, and Serial type has 4 COM ports on the back. It provides various port specifications so that it can be optimized for the installation environment and expands the user's interface."
+  },
+  {
+   "cate": "UHD DISPLAY",
+   "title": "UHD resolution implementation",
+   "desc": "CR BOX is a dual HDMI display that can realize up to 4096 x 2304 UHD resolution. It can be effectively used for DID (Digital Information Display) players, KDS (Kitchen Display Systems), self-service kiosks, parking kiosk solutions, and self-service vending machine kiosk solutions that require high resolution display output."
+  },
+  {
+   "cate": "DURABILITY",
+   "title": "Excellent Durability",
+   "desc": "CR BOX uses a die-casting case to meet the durability standards as an industrial PC. The structure is designed based on an efficient thermal management system to realize maximum performance. CR BOX has the advantage of operating without system noise or performance degradation."
+  }
+ ]
+}

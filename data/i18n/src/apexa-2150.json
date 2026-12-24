@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-2150",
+ "name": "APEXA 2150",
+ "cate": "Modular POS",
+ "intro_desc": "APEXA® 2150 is a POS terminal that can perform the best performance with the latest CPU. It is a 21.5-inch display screen that can provide users with a stable screen configuration and is a POS machine that can perform various functions on a wide screen. APEXA® 2150 features modern and contemporary styling, powerful performance, superior touch display, multiple I/O interfaces, and flexible installation. Simply built for today’s retail and hospitality businesses.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "COMPACT WIDE POWERHOUSE™",
+ "icons": [
+  "21.5” Wide Touchscreen\nPOS Terminal",
+  "Intel’s latest Processors",
+  "Bezel-Free TFT Display with\nPCAP Touch & LED Backlight",
+  "Spill and dust Resistant",
+  "Contemporary and\nModern Styling",
+  "Multiple I/O Interfaces\nfor Peripherals",
+  "Flexible Deployment\non a Counter or a Wall",
+  "Fast Installation and\nEasy Serviceability"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "Superior Display with\n21.5″ Wide Touchscreen",
+   "desc": "APEXA® 2150 allows you to perform various functions on a wider screen. LED backlight provides a clearer and brighter screen. PCAP touch method is adopted to provide fast and accurate touch response, allowing users to operate the screen quickly and accurately.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300 nit Brightness LED Backlight",
+    "Resolution",
+    "True-Flat Bezel-Free"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Latest high-performance processor",
+   "desc": "The APEXA® 2150 is compact yet powerful. Powered by the latest high-performance processors from Intel®, the APEXA® 2150 delivers powerful performance and reliable operation to run today’s demanding POS applications. You can serve your customers faster, increase efficiency, and improve the customer checkout experience.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "STYLE AND LOOK.\nEVOLVED.",
+   "desc": "APEXA®-2150 redefines the design of POS terminals as we know it. The modern and contemporary styling that sets it apart from other POS terminals blends seamlessly into today’s store environment while enhancing store decoration and brand image.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Connect It to All",
+   "subtitle": "",
+   "desc": "Multiple I/O interfaces are offered on APEXA®-2150 including 6 USB ports, 6 Serial ports, and more. Connect it to all the peripheral devices that meet your business needs.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "More Opportunities to\nEngage Customers",
+   "subtitle": "",
+   "desc": "Our 2×20 VFD and 2nd displays give customers information on the\ntransaction, order, advertisement or promotional event at the point\nof purchase. Provide them with impressive checkout experiences\nand create more sales opportunities.",
+   "stat_keys": [
+    "2nd Display",
+    "Customer Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 21.5\" widescreen offers a smaller installation space with more information on the screen. APEXA®-2150 will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Spill and dust Resistant",
+   "desc": "APEXA®-2150 offers superior protection by adopting a special venting technology that prevents spills and dust from reaching the display and the key components inside. APEXA®-2150 is suitable for restaurants or retail stores with tough operating environments."
+  },
+  {
+   "cate": "INSTALLATION",
+   "title": "Flexible Installation\nOn or Above Counter",
+   "desc": "Meeting industry-standard VESA enables flexible mounting options. Place it on a counter or hang it on the wall as your business needs. An optional VESA-compatible wall mount kit is available. (Additional mounting option is available upon request.)"
+  },
+  {
+   "cate": "SERVICEABILITY",
+   "title": "Save Time and Cost",
+   "desc": "The APEXA® 2150 is designed to provide quick access to I/O interfaces and storage. The I/O ports are located on the top rear of the APEXA® 2150, making field service much easier and faster."
+  }
+ ]
+}

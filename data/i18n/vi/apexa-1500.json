@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-1500",
+ "name": "APEXA 1500",
+ "cate": "POS dạng Module",
+ "intro_desc": "APEXA® 1500 là thiết bị POS mang lại hiệu suất vận hành tối ưu với CPU thế hệ mới nhất. Màn hình nhỏ gọn giúp người dùng tận dụng linh hoạt không gian quầy hạn chế theo nhiều cách khác nhau. APEXA® 1500 hội tụ kiểu dáng hiện đại, hiệu năng mạnh mẽ, màn hình cảm ứng vượt trội, đa dạng cổng giao tiếp I/O và khả năng lắp đặt linh hoạt – được chế tác chuyên biệt cho các doanh nghiệp bán lẻ và dịch vụ nhà hàng – khách sạn hiện nay.\nSản phẩm hỗ trợ CPU Intel thế hệ 13.",
+ "icons_title": "THIẾT KẾ GỌN GÀNG, HIỆU NĂNG MẠNH MẼ",
+ "icons": [
+  "Thiết bị POS màn hình cảm ứng\nrộng 15”",
+  "Bộ xử lý Intel thế hệ mới nhất",
+  "Màn hình TFT không viền\nPCAP Touch & đèn nền LED",
+  "Chống tràn nước và chống bụi",
+  "Kiểu dáng hiện đại\nvà tinh tế",
+  "Đa dạng cổng kết nối I/O\ncho thiết bị ngoại vi",
+  "Triển khai linh hoạt\ntrên quầy hoặc treo tường",
+  "Lắp đặt nhanh chóng và\ndễ dàng bảo trì"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình cảm ứng vượt trội",
+   "desc": "Màn hình cảm ứng được thiết kế nhằm tăng cường hiệu suất, độ bền và tính tiện dụng. Tấm nền LED chuẩn công nghiệp hiển thị hình ảnh sáng rõ, sắc nét, kéo dài tuổi thọ sản phẩm và tiết kiệm điện năng. Công nghệ PCAP cảm ứng đa điểm 10 điểm chạm mang lại trải nghiệm trực quan, quen thuộc như trên điện thoại thông minh hay máy tính bảng. Thao tác nhanh nhạy được đảm bảo ngay cả khi chạm bằng ngón tay trần hoặc đeo găng tay.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 300 nit, đèn nền LED",
+    "Độ phân giải",
+    "Màn hình phẳng không viền"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Bộ xử lý hiệu năng cao thế hệ mới nhất",
+   "desc": "APEXA® 1500 nhỏ gọn nhưng sở hữu hiệu năng đầy mạnh mẽ. Được trang bị các bộ xử lý hiệu năng cao thế hệ mới nhất từ Intel®, APEXA® 1500 đảm bảo tốc độ xử lý vượt trội và vận hành ổn định để đáp ứng các phần mềm POS khắt khe hiện nay, giúp phục vụ khách hàng nhanh hơn, hiệu quả hơn và nâng tầm trải nghiệm thanh toán.\n(Hỗ trợ tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "PHONG CÁCH VÀ DIỆN MẠO.\nĐƯỢC NÂNG TẦM.",
+   "desc": "Là một trong những hệ thống POS bán chạy hàng đầu của POSBANK, APEXA®-1500 đại diện cho bước tiến mới nhất trong thiết kế thiết bị đầu cuối POS. Kiểu dáng hiện đại và sang trọng nổi bật giữa các giải pháp POS khác, hòa quyện hoàn hảo vào không gian cửa hàng đồng thời nâng tầm thẩm mỹ nội thất và hình ảnh thương hiệu. Thân máy thanh thoát, nhỏ gọn với chân đế tiết kiệm diện tích giúp mở rộng không gian quầy thu ngân cho các hoạt động tương tác khách hàng và trưng bày khuyến mãi.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối toàn diện mọi thiết bị",
+   "subtitle": "",
+   "desc": "APEXA®-1500 trang bị hệ thống giao tiếp I/O phong phú bao gồm 6 cổng USB, 6 cổng Serial và nhiều cổng kết nối khác, đồng thời hỗ trợ tùy chọn mở rộng thêm. Sẵn sàng liên kết với mọi thiết bị ngoại vi phục vụ nhu cầu kinh doanh của bạn.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Gia tăng cơ hội\ntương tác với khách hàng",
+   "subtitle": "",
+   "desc": "Màn hình hiển thị VFD 2×20 và màn hình phụ (Second Display) cung cấp cho khách hàng thông tin chi tiết về giao dịch, đơn hàng, quảng cáo hoặc chương trình khuyến mãi ngay tại quầy thanh toán, mang đến trải nghiệm chuyên nghiệp và mở ra thêm nhiều cơ hội bán hàng.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình cảm ứng PCAP Touch 15\" nhỏ gọn giúp tối ưu không gian lắp đặt với độ nhạy cảm ứng chuẩn xác.\nAPEXA®-1500 là lời giải hoàn hảo cho lĩnh vực nhà hàng – khách sạn và bán lẻ đang cần tối ưu không gian quầy POS.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Chống tràn nước và chống bụi",
+   "desc": "APEXA® 1500 mang lại khả năng bảo vệ vượt trội nhờ ứng dụng công nghệ thoát khí đặc biệt, ngăn chất lỏng tràn và bụi bẩn xâm nhập vào màn hình cũng như các linh kiện quan trọng bên trong. APEXA® 1500 đặc biệt phù hợp cho các nhà hàng hoặc cửa hàng bán lẻ có môi trường vận hành khắc nghiệt."
+  },
+  {
+   "cate": "LẮP ĐẶT",
+   "title": "Lắp đặt linh hoạt\ntrên quầy hoặc treo tường",
+   "desc": "Chuẩn ngàm VESA công nghiệp giúp mở rộng tối đa phương án bố trí. Bạn có thể đặt máy trên quầy hoặc treo lên tường tùy theo nhu cầu kinh doanh, với bộ giá treo tường chuẩn VESA tùy chọn (có hỗ trợ thêm các tùy chọn giá đỡ khác theo yêu cầu)."
+  },
+  {
+   "cate": "BẢO TRÌ & DỊCH VỤ",
+   "title": "Tiết kiệm thời gian và chi phí",
+   "desc": "APEXA® 1500 được thiết kế để truy cập nhanh vào hệ thống cổng I/O và ổ lưu trữ. Nhờ cụm bảng mạch I/O bố trí ở phần trên mặt sau thiết bị, công tác kỹ thuật và bảo trì tận nơi trở nên dễ dàng và nhanh chóng hơn rất nhiều."
+  }
+ ]
+}

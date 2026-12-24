@@ -1,0 +1,97 @@
+{
+ "slug": "kds-2700",
+ "name": "KDS 2700",
+ "cate": "Kitchen Display System",
+ "intro_desc": "KDS nâng cao độ bền nhờ thiết kế chống nước, chống bụi kết hợp lớp phủ bảo vệ mạch (Conformal Coating). Thiết bị mở rộng phạm vi kết nối không dây nhờ Wi-Fi và ăng-ten ngoài. Công nghệ chống chói giúp giảm mỏi mắt và cải thiện khả năng quan sát, đồng thời lớp phủ chống bám vân tay hạn chế bám bẩn màn hình và nâng cao trải nghiệm sử dụng. KDS tối ưu sự tiện lợi khi thao tác với bàn phím Bump Bar và hỗ trợ mở rộng linh hoạt thành kiosk.",
+ "icons_title": "CHỐNG NƯỚC, CHỐNG BỤI, ĐỘ BỀN VƯỢT TRỘI",
+ "icons": [
+  "27“\nFull HD",
+  "Bộ xử lý\nWindows / Android",
+  "Màn hình cảm ứng sáng rõ\n(PCAP Touch)",
+  "Phủ mạch bảo vệ\n& IP54",
+  "Chống chói &\nChống vân tay",
+  "Ăng-ten ngoài",
+  "PoE",
+  "Kiosk"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình 27” Full HD sáng rõ\nPhản hồi cảm ứng chính xác và mượt mà",
+   "desc": "Màn hình đèn nền LED có độ sáng cao giúp hiển thị rõ nét trong mọi môi trường ánh sáng.\nKích thước lớn 27 inch đáp ứng linh hoạt nhu cầu theo không gian sử dụng.\nCông nghệ cảm ứng PCAP Touch mang lại khả năng phản hồi chạm chính xác và mượt mà.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "cd/m² (tiêu chuẩn) Đèn nền LED sáng",
+    "Độ phân giải Full HD"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng cao với bộ xử lý thế hệ mới\ncho cả Windows và Android",
+   "desc": "Bộ xử lý Intel thế hệ 12 mới nhất 'N97/N95' mang lại hiệu năng cải thiện *20% so với thế hệ trước. Bên cạnh đó, CPU chuyên dụng cho Android 'RK3399' cũng cung cấp tốc độ và hiệu suất tối ưu. Khách hàng có thể lựa chọn bộ xử lý phù hợp với môi trường vận hành để xử lý công việc nhanh chóng.\n(*PCMARK 10)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® N95\nIntel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Cấu trúc tối ưu cho\nmôi trường nhà bếp",
+   "desc": "Thiết kế tinh gọn và hiện đại giúp tối ưu hóa diện tích sử dụng, hài hòa tự nhiên với không gian bếp chuyên nghiệp. Việc lắp đặt dễ dàng mang lại sự thuận tiện tối đa cho người dùng, cùng độ bền vượt trội hỗ trợ vận hành hiệu quả trong mọi mô hình bếp từ nhà hàng cao cấp (Fine Dining) đến chuỗi thức ăn nhanh (QSR).",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Cấp nguồn qua mạng Ethernet (PoE)",
+   "subtitle": "",
+   "desc": "KDS tích hợp công nghệ PoE giúp truyền tải đồng thời nguồn điện và dữ liệu chỉ qua một sợi cáp mạng duy nhất mà không cần dây nguồn riêng, giúp dễ dàng lắp đặt, bảo trì và linh hoạt điều chỉnh vị trí thiết bị.\nNgoài ra, giải pháp này còn đảm bảo nguồn điện ổn định, hỗ trợ quản lý tập trung và mang lại tính thẩm mỹ gọn gàng khi không cần thêm bộ nguồn rời. (Windows: HDMI x 1)",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Bàn phím điều khiển Bump Bar (Tùy chọn)",
+   "subtitle": "",
+   "desc": "Thanh điều khiển Bump Bar có thể tùy chỉnh tới 20 cấu hình phím khác nhau, giúp thao tác nhanh chóng và linh hoạt theo quy trình chế biến, từ đó nâng cao sự tiện lợi và hiệu suất vận hành cho cửa hàng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Có thể lắp đặt và sử dụng linh hoạt mà không bị giới hạn không gian như đặt trên kệ, mặt bàn hoặc treo tường.\nThiết bị cũng có thể kết hợp cùng chân đế để sử dụng như một kiosk tự phục vụ.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Tăng độ tin cậy và kéo dài tuổi thọ\nnhờ lớp phủ bảo vệ mạch (Conformal Coating)",
+   "desc": "Bảo vệ bo mạch khỏi hơi ẩm, bụi bẩn, hóa chất và các tác nhân môi trường khác, đồng thời kéo dài tuổi thọ sản phẩm bằng cách giảm thiểu hư hỏng do ăn mòn.\nNhờ duy trì hiệu suất ổn định và tuổi thọ bền bỉ, doanh nghiệp có thể nâng cao độ tin cậy vận hành và tối ưu chi phí đầu tư."
+  },
+  {
+   "cate": "",
+   "title": "Chuẩn chống nước và chống bụi IP54",
+   "desc": "Ngăn chặn sự xâm nhập của bụi bẩn nhằm giảm thiểu tối đa ảnh hưởng đến chức năng hoạt động, đồng thời trang bị khả năng chống nước giúp bảo vệ thiết bị khỏi tia nước bắn.\nDuy trì hiệu năng ổn định và đáng tin cậy trong nhiều môi trường khắc nghiệt."
+  },
+  {
+   "cate": "",
+   "title": "Ăng-ten ngoài",
+   "desc": "Hệ thống KDS kết nối Wi-Fi được trang bị ăng-ten ngoài giúp tăng cường cường độ tín hiệu và mở rộng phạm vi phủ sóng, duy trì kết nối mạng mượt mà ngay cả khi có nhiều thiết bị truy cập đồng thời.\nNgoài ra, việc giảm thiểu dây cáp phức tạp còn giúp quản lý hệ thống hiệu quả hơn."
+  }
+ ]
+}

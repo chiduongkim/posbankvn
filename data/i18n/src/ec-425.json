@@ -1,0 +1,41 @@
+{
+ "slug": "ec-425",
+ "name": "EC 425",
+ "cate": "Peripherals",
+ "intro_desc": "EC 425",
+ "icons_title": "Heavy-duty, Silent, Durable Cash Drawer",
+ "icons": [
+  "Metal cash drawer with heavy-\nduty ball-bearing rollers",
+  "Stainless steel fascia",
+  "One Media Slot",
+  "Removable Bill & Coin dividers",
+  "4 Bills / 8 Coins\n5 Bills / 5 Coins",
+  "High-denomination note\ninsertion holes",
+  "3-Position Key Lock",
+  "Durability:1million transactions"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "EC 425",
+   "subtitle": "",
+   "desc": "",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Smooth, durable performance with\nball-bearing rollers and stainless-steel fascia.",
+   "desc": ""
+  },
+  {
+   "cate": "",
+   "title": "High-Denomination Slot, Optimized Cash Storage For Maximum On-Site Efficiency",
+   "desc": ""
+  }
+ ]
+}

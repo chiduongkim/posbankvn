@@ -1,0 +1,102 @@
+{
+ "slug": "mazic-1560rs",
+ "name": "MAZIC 1560R/S",
+ "cate": "High-end POS",
+ "intro_desc": "MAZIC 1560R/S is a POS that adds the classic meaning of having high quality or standards to the existing high-end MAZIC. While implementing the 11th and 12th generation CPU, the bezel of the 15.6-inch display is thinner, and the interface is designed to be richer so that up to 10 USBs can be connected, making it a cost-effective POS terminal optimized for the service industry.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "HIGH QUALITY, COST-EFFECTIVE",
+ "icons": [
+  "Ultra thin bezel",
+  "Intel's latest 11th and 12th generation processors",
+  "Easy upgrades of RAM and SSD",
+  "Interface extension\nwith External I/O Box",
+  "Fanless system\n(Celeron Only)",
+  "7H industrial grade monitor\nfor longevity",
+  "Adjustable Height\n& Viewing Angle",
+  "Fast installation/maintenance"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15.6” 7H reinforced glass monitor\nIncreased precision\nand reliability of touch",
+   "desc": "The MAZIC 1560R/S not only minimizes the size of the top and left and right bezels of the monitor, but also provides brighter and clearer images and higher energy efficiency by applying 7H reinforced glass to the display. It has reliability of MTBF of 30,000 hours or more, and it is a product with improved cost-effectiveness with a display with an extended product lifespan.",
+   "stat_keys": [
+    "TFT LCD / PCAP touch",
+    "cd/㎡ brightness, Backlight",
+    "Resolution",
+    "Reinforced glass monitor"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful Performance",
+   "desc": "Equipped with the latest CPU, Intel®'s 11th generation Core™ and Intel® Celeron® processor, you can quickly process your work with improved speed and performance. Processors can be selected to suit a variety of customer needs.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Elegant & Robust\nDual Hinge",
+   "desc": "MAZIC’s signature design is Dual Hinge which enables MAZIC 1560R/S to fold it as flat. MAZIC 1560R/S’s innovative dual hinge structure makes suitable usage for everyone to work with by easily adjusting the height and viewing angle of the system while the modern design and outstanding presence go well with any retail and hospitality settings. In addition, MAZIC 1560R/S’s minimized packaging size offers reduced logistics and storage costs.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "System Scalability and Availability\nEasy maintenance",
+   "subtitle": "",
+   "desc": "MAZIC 1560R/S is designed so that users can use up to 10 USB ports, so the system has high expandability and availability. I/O ports on the rear of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Many options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "The POS system can be configured conveniently by providing various options necessary for improved customer convenience and efficient store operation, such as IC/MS card reader, second display, and printer. In particular, the MSR can be conveniently attached and detached without any tools.",
+   "stat_keys": [
+    "Second display",
+    "Customer display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15.6\" widescreen offers a smaller installation space with more information on the screen. MAZIC 1560R/S will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Extensible and available\nfor enhanced features",
+   "desc": "The External I/O Box can be used by connecting the Powered USB option via a 24V adapter. The functions of POS can be maximized and realized with various cables for additional USB and serial ports."
+  },
+  {
+   "cate": "",
+   "title": "Easy replacement of\nRAM and SSD",
+   "desc": "RAM and SSD can be replaced directly by opening the rear case of the product. POS system upgrade is convenient and maintenance is also possible."
+  },
+  {
+   "cate": "",
+   "title": "Fanless design with power efficiency",
+   "desc": "For effective heat dissipation, MAZIC 1560R/S's unique heat management system is designed. The noiseless structure that does not use a cooling fan enhances the stability of the system without compromising performance."
+  }
+ ]
+}

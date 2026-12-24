@@ -1,0 +1,100 @@
+{
+ "slug": "edge-1560",
+ "name": "EDGE 1560",
+ "cate": "POS siêu mỏng",
+ "intro_desc": "EDGE ra đời với thiết kế siêu mỏng cùng cấu trúc tản nhiệt không quạt (Fanless). Thiết bị hỗ trợ cả hai hệ điều hành Android và Windows với các dòng CPU mới nhất, tích hợp chứng nhận GMS và các giải pháp quản lý thiết bị di động (MDM). Sở hữu kiểu dáng thanh mảnh, sắc sảo đầy cuốn hút, EDGE là thiết bị POS được ưa chuộng rộng rãi trong nhiều lĩnh vực như nhà hàng và bán lẻ.",
+ "icons_title": "THIẾT KẾ GỌN GÀNG, HIỆU NĂNG MẠNH MẼ",
+ "icons": [
+  "Android / Bộ xử lý Intel thế hệ mới nhất",
+  "Thiết kế siêu mỏng, hài hòa nội thất hiện đại",
+  "Kích thước nhỏ gọn giúp tiết kiệm\ndiện tích quầy thu ngân",
+  "Màn hình PCAP Touch 15.6 inch cảm ứng chính xác",
+  "Giao diện màn hình không viền tối ưu thao tác",
+  "Đa dạng cổng I/O hỗ trợ mở rộng hệ thống dễ dàng",
+  "Lắp đặt và bảo trì nhanh chóng",
+  "Tối ưu cho ngành phân phối, nhà hàng,\ncửa hàng chuyên doanh và chuỗi nhượng quyền"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình cảm ứng 15.6”\nHiển thị sáng rõ, sắc nét,\ncảm ứng tinh tế",
+   "desc": "EDGE mang lại hình ảnh sáng rõ và sắc nét hơn nhờ ứng dụng đèn nền LED. Công nghệ cảm ứng điện dung PCAP Touch giúp phản hồi chạm nhanh và chính xác, cho phép người dùng thao tác trên màn hình mượt mà và chuẩn xác.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng (cd/m²), đèn nền",
+    "Độ phân giải",
+    "Màn hình phẳng hoàn toàn"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Trang bị bộ xử lý hiệu năng cao",
+   "desc": "EDGE cung cấp tùy chọn nền tảng hệ điều hành Android với vi xử lý ARM Cortex-A72, A53 hoặc hệ điều hành Windows trang bị bộ xử lý Intel thế hệ mới nhất, mang lại tốc độ cải thiện vượt bậc và hiệu năng mạnh mẽ.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Tôn vinh không gian cửa hàng\nTối ưu diện tích hiệu quả",
+   "desc": "Viền màn hình mỏng, đường nét bo cong mềm mại cùng độ dày siêu mảnh tạo nên một không gian sang trọng và tinh tế hơn. Nhờ chân đế gọn gàng tiết kiệm diện tích, bạn có thể khai thác tối đa khu vực thanh toán tiếp xúc trực tiếp với khách hàng.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Dễ dàng mở rộng\nThuận tiện bảo trì",
+   "subtitle": "",
+   "desc": "Thiết bị tích hợp sẵn đa dạng cổng vào/ra bao gồm USB và Serial, đồng thời cho phép mở rộng giao diện kết nối thông qua hộp I/O rời (External I/O Box) qua cổng USB-C. Hệ thống cổng vào/ra được bố trí ở mặt sau giúp lắp đặt và bảo trì nhanh chóng, tiết kiệm thời gian và chi phí.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Đa dạng tùy chọn\nCấu hình thiết bị thuận tiện",
+   "subtitle": "",
+   "desc": "Hỗ trợ đầy đủ thiết bị ngoại vi tùy chọn như đầu đọc thẻ IC Card / MSR, màn hình phụ (Second Display), máy in và nhiều phụ kiện khác nhằm nâng cao sự tiện lợi cho khách hàng và tối ưu vận hành cửa hàng. Ngoài ra, màn hình phụ (Second Display) 10.1\" còn hỗ trợ tính năng SoftPOS, cho phép thanh toán thẻ và thanh toán không tiếp xúc mượt mà mà không cần thiết bị thanh toán rời.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình cảm ứng PCAP Touch 15.6\" nhỏ gọn giúp tiết kiệm không gian lắp đặt với độ nhạy cảm ứng chuẩn xác.\nEDGE là lời giải hoàn hảo cho lĩnh vực nhà hàng – khách sạn và bán lẻ đang cần tối ưu diện tích lắp đặt hệ thống POS.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Tản nhiệt hiệu quả vượt trội",
+   "desc": "Được hoàn thiện thành hệ thống POS có độ chính xác cao, bề mặt mịn màng cùng tỷ lệ độ bền trên trọng lượng tối ưu thông qua quy trình đúc nhôm nguyên khối."
+  },
+  {
+   "cate": "",
+   "title": "Đặt quầy hay treo tường\nLắp đặt ở bất cứ đâu bạn muốn",
+   "desc": "Cho phép lắp đặt linh hoạt tùy theo không gian cửa hàng. Bộ giá treo tường tiêu chuẩn VESA có sẵn dưới dạng tùy chọn, giúp bạn tự do bố trí thiết bị trên mặt quầy hoặc treo tường (có thể bổ sung thêm các tùy chọn giá đỡ khác)."
+  },
+  {
+   "cate": "",
+   "title": "Giảm thời gian và chi phí quản trị",
+   "desc": "EDGE được thiết kế để truy cập nhanh vào hệ thống cổng I/O và ổ lưu trữ. Các cổng I/O bố trí ở phía trên mặt sau của EDGE giúp công tác kỹ thuật và bảo trì tận nơi trở nên dễ dàng, nhanh chóng hơn rất nhiều."
+  }
+ ]
+}

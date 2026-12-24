@@ -1,0 +1,67 @@
+{
+ "slug": "a11-pos-printer",
+ "name": "A11",
+ "cate": "POS Printer",
+ "intro_desc": "The A11 is one of the steady selling POS printers. The printing speed of 250mm/s makes\nit deal for crowded checkout areas and advanced reliability for large volume printing\nin retail and hospitality segments. For enhanced customer experiences, the A11 is\ncompatible with leading mobile operating systems or Android and iOS.",
+ "icons_title": "FAST, RELIABLE, COMPATIBLE",
+ "icons": [
+  "2” or 3” Direct Thermal POS Printer\nwith Auto Cutter",
+  "Fast Printing Speed\nof 250mm/s",
+  "Advanced Reliability for\nLarge Volume Printing",
+  "USB+Serial+Ethernet\nInterface",
+  "Optional WiFi,\nBluetooth Interface",
+  "mPOS friendly. Compatible\nwith Android and iOS",
+  "Drop-in Paper Loading"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "PERFORMANCE",
+   "subtitle": "High Performance",
+   "desc": "The A11 is a fast-speed printer with a printing speed of 250mm/s, allowing you to serve your customers more quickly in retail and hospitality segments. The ideal fit for crowded counter spaces. With its 180 dpi resolution, you are assured of crisp and clear text and graphic results.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Stylish and\nReliable Design",
+   "desc": "All offers Stylish and Reliable Design of Standard POS Printer as we know it. Its simple\nand reliable desing that sets apart from other POS Printers, and blends seamlessly info\ntoday's store environment.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Compatibility and Connectivity",
+   "subtitle": "",
+   "desc": "The A11 is compatible with Android and iOS of today’s leading mobile operating systems. The printer offers USB, Serial, and Ethernet communication. And its swappable interface options are available in Wifi and Bluetooth, enabling the A11 to operate on a wireless and wired network. Interface change just gets simple.",
+   "stat_keys": [
+    ""
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "A11 can apply to the counter or wall, based on your business environment or needs.\nA11 will offer a great user experience with the full functions of a standard POS printer.",
+   "stat_keys": [],
+   "captions": [
+    "Counter Top",
+    "Wall Mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "RELIABILITY",
+   "title": "Advanced Reliability",
+   "desc": "With a MCBF of 60 million lines, TPH of 150 kilometers, and auto-cutting of 1.5 cuts, the A11 is reliable enough to last longer and operate in large volume printing environments."
+  },
+  {
+   "cate": "FLEXIBILITY",
+   "title": "User-Friendly",
+   "desc": "The size of paper rolls is selectable between 2″ and 3″. And deployment of the A11 is countertop or wall-mount. Customers can operate the A11 to meet their own business needs."
+  }
+ ]
+}

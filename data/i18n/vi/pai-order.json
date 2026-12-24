@@ -1,0 +1,96 @@
+{
+ "slug": "pai-order",
+ "name": "PAI 1010",
+ "cate": "Mini Kiosk",
+ "intro_desc": "PAI 1010 là thiết bị Mini Kiosk cho phép khách hàng trực tiếp gọi món và thanh toán ngay tại bàn (Table Ordering). Màn hình có khả năng xoay ngang và điều chỉnh góc nghiêng linh hoạt, đi kèm pin tích hợp và tùy chọn pin rời giúp vận hành ổn định ngay cả ở những vị trí hạn chế nguồn điện. Ngoài ra, phương thức lắp đặt đa dạng giúp thiết bị dễ dàng thích ứng với nhiều không gian khác nhau. Sản phẩm đặt sự thuận tiện của khách hàng lên hàng đầu đồng thời nâng cao hiệu suất làm việc cho nhân viên cửa hàng.",
+ "icons_title": "MINI KIOSK, HỆ THỐNG PIN TÍCH HỢP",
+ "icons": [
+  "10.1 inch\nFull Touch LCD",
+  "Bộ xử lý Octa-core",
+  "Màn hình cảm ứng sáng rõ\n(PCAP Touch)",
+  "Pin tích hợp",
+  "Xoay ngang",
+  "Điều chỉnh góc nghiêng",
+  "Tùy chọn lắp đặt",
+  "Bảo trì thuận tiện"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình TFT LCD 10.1 inch\ncảm ứng chính xác",
+   "desc": "Đèn nền LED độ sáng cao giúp màn hình hiển thị rõ nét trong mọi môi trường. Kích thước 10.1 inch mang lại không gian quan sát vừa vặn và thoải mái ngay trên bàn ăn. Công nghệ cảm ứng PCAP Touch đảm bảo thao tác chạm chính xác và mượt mà.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "300cd/m² (tiêu chuẩn) Đèn nền LED sáng",
+    "Độ phân giải"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng cao\nvới bộ xử lý Octa-core",
+   "desc": "Sở hữu số nhân gấp đôi bộ xử lý bốn nhân, chip Octa-core mang lại tốc độ và hiệu suất tối ưu. Hỗ trợ xử lý tác vụ tốc độ cao và đa nhiệm mượt mà, đảm bảo vận hành công việc tại cửa hàng luôn nhanh chóng và ổn định.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A73",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "KIỂU XOAY LINH HOẠT &\nĐẶT BÀN TIỆN LỢI",
+   "desc": "Hệ thống gọi món chuyên dụng cho nhà hàng sở hữu thiết kế tối giản, nhỏ gọn với cả tùy chọn chân đế cố định lẫn đặt bàn, tạo sự đồng bộ thẩm mỹ và dễ dàng lắp đặt trong mọi không gian. Bên cạnh đó, pin tích hợp giúp thiết bị hoạt động tiện lợi không cần đi dây nguồn, kết hợp chân đế gia cố chắc chắn bảo vệ thiết bị khỏi các tác nhân trên mặt bàn.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KHẢ NĂNG MỞ RỘNG",
+   "title": "Hệ thống khép kín\ntừ gọi món đến thanh toán",
+   "subtitle": "",
+   "desc": "Với tùy chọn mô-đun thanh toán hỗ trợ trọn gói từ khâu gọi món đến thanh toán, toàn bộ quy trình từ lúc chọn món đến khi hoàn tất giao dịch đều được xử lý đồng bộ trên một thiết bị. Mô-đun thanh toán tùy chọn giúp tinh gọn từng bước phục vụ, rút ngắn thời gian vận hành và tiết kiệm chi phí nhờ tối đa hóa hiệu quả kinh doanh.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Tùy chọn đa dạng,\nCấu hình thiết bị tiện lợi",
+   "subtitle": "",
+   "desc": "Dễ dàng cấu hình hệ thống Mini Kiosk với đầy đủ tùy chọn nâng cao trải nghiệm khách hàng và hiệu quả vận hành cửa hàng như đầu đọc thẻ IC Card/MSR, thanh toán NFC và pin mở rộng. Đặc biệt, đầu đọc MSR có sẵn cả phiên bản USB tích hợp và USB-C gắn ngoài.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Hỗ trợ nhiều phương thức lắp đặt linh hoạt phù hợp với từng không gian cửa hàng.\nCó thể đặt trực tiếp trên mặt bàn hoặc cố định chắc chắn vào cạnh bàn bằng ngàm kẹp chuyên dụng.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Xoay trái phải linh hoạt",
+   "desc": "PAI 1010 là hệ thống gọi món chuyên dụng cho nhà hàng với khả năng xoay trái và phải lên đến 90 độ, giúp nhiều thực khách ngồi quanh bàn dễ dàng chia sẻ màn hình ở mọi góc nhìn."
+  },
+  {
+   "cate": "",
+   "title": "Tùy chỉnh góc nghiêng linh hoạt",
+   "desc": "PAI 1010 cho phép điều chỉnh độ nghiêng màn hình lên đến 20 độ, giúp mỗi người dùng dễ dàng chọn được góc nhìn tối ưu và thao tác thuận tiện hơn."
+  },
+  {
+   "cate": "",
+   "title": "Trang bị pin tích hợp & pin rời",
+   "desc": "Được trang bị pin trong 6,000 mAh kết hợp pin rời 20,000 mAh, thiết bị có thể hoạt động hoàn toàn không cần dây nguồn, đồng thời dễ dàng tháo lắp thay pin rời chỉ bằng thao tác mở nắp lưng. Ngoài ra, pin tích hợp bên trong còn giúp ngăn ngừa tình trạng tắt nguồn đột ngột trong các tình huống ngoài ý muốn."
+  }
+ ]
+}

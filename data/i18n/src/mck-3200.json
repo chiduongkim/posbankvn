@@ -1,0 +1,110 @@
+{
+ "slug": "mck-3200",
+ "name": "MCK 3200",
+ "cate": "Customized Kiosk",
+ "intro_desc": "The MCK 3200 is a MAZIC Customized Kiosk featuring a 32” Full HD display. Leveraging the performance and scalability of the reliable MAZIC platform, this OEM/ODM kiosk allows customers to freely configure specifications and options to suit their business environment and operational objectives. The large 32-inch display can be used for ordering and payment as well as digital signage, maximizing in-store information delivery and brand exposure.",
+ "icons_title": "MAIN FEATURES",
+ "icons": [
+  "32\"\nFull HD",
+  "Windows\nAndroid",
+  "Built-in\nOptions",
+  "Modular\nDesign",
+  "Convenient\nMaintenance",
+  "Flexible\nInstallation",
+  "Compact &\nSlim Design",
+  "Custom\nOptions"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MAIN FEATURES",
+   "subtitle": "",
+   "desc": "EXCELLENCE IN LARGE-FORMAT KIOSKS",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "PCAP TOUCH MULTI POINT",
+   "desc": "The 32” TFT LCD display with LED backlighting features an anti-glare treatment for excellent readability even in retail environments, and its vivid contrast effectively captures customers' attention. With a long lifespan of approximately 30,000 hours, the panel reliably displays ordering screens, advertising, and promotional content. Furthermore, the precision PCAP multi-touch sensor and fast response speed ensure a smooth, natural touch experience without afterimages, even when switching between images.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "250 nit (typ.)",
+    "Full HD Resolution",
+    "Display life time (hours)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "MORE POWERFUL\nPROCESSORS",
+   "desc": "The MCK 3200 boasts a high-performance system configuration based on the latest Intel® CPU and supports the Android operating system, enabling flexible adaptation to a variety of business environments. With stable processing performance and fast response times, it enables smooth and efficient store operations, from ordering and payment to content management and system integration.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i3-1335U",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1315U",
+    "Intel® N97",
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Designed for every space",
+   "desc": "The MCK 3200 maximizes space utilization with a refined design that minimizes unnecessary elements and balanced proportions. The soft edges of the large display reduce visual burden and allow for neat and stable placement in a variety of store environments.\n\nThe structural design, which considers cable management and maintenance, ensures efficient space management even after installation. It is flexible enough for a variety of environments, including airports, retail stores, quick-service restaurants (QSRs), offices, and public spaces.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "",
+   "subtitle": "Connectivity",
+   "desc": "The MCK 3200 allows users to have high system scalability and availability. The input/output ports on the back of the product allow for quick installation and maintenance, saving time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Peripherals & Options",
+   "subtitle": "",
+   "desc": "Payment functions, including MSR, and printers are arranged in order on the front of the kiosk to increase user interface efficiency.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Various payment methods",
+   "desc": "We have increased user interface efficiency by arranging payment functions, including the MSR, and printer in order at the front of the kiosk."
+  },
+  {
+   "cate": "",
+   "title": "Simple design ideal for tabletop use",
+   "desc": "The MCK 3200 features a simple, uncluttered design that seamlessly blends into any tabletop environment. Notably, its large 32-inch display provides a clear overview of the screen layout and information delivery, enabling a more intuitive and engaging presentation of ordering screens and guidance content. The impressive screen size, even on a tabletop, effectively focuses customers' attention, providing a kiosk experience optimized for real-world use."
+  },
+  {
+   "cate": "",
+   "title": "Lower system space",
+   "desc": "For stable use of the kiosk, all systems are designed at the bottom to increase expandability and convenience of maintenance."
+  }
+ ]
+}

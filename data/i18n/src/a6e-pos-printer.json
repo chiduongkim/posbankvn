@@ -1,0 +1,58 @@
+{
+ "slug": "a6e-pos-printer",
+ "name": "A6E",
+ "cate": "POS Printer",
+ "intro_desc": "The A6E is the new sleek design POS printer of POSBANK. It will make your business place more neat and sensuous. You can choose the size of paper rolls between 2” and 3”. And A6E supports 203 dpi high resolution printing with high speed of 220mm/s. Its compact size can be empowered in cramped spatial circumstances. Various additional functions such as auto-cutting and notification of three types of melody help improve efficiency.",
+ "icons_title": "NEAT, SIMPLE, ELEGANT",
+ "icons": [
+  "2” or 3” Direct\nThermal POS Printer\nwith Auto Cutter",
+  "Compact Cube Design for\nLimited Counter Space",
+  "Various Sensors\n(Paper End, Cover Open, Black Mark)",
+  "Fast Printing\nSpeed of 220mm/s",
+  "High Resolution of\nup to 203dpi",
+  "Drop-in Paper Loading",
+  "Three types of\nMelody notification",
+  "USB+Serial+Ethernet\nInterface"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "PERFORMANCE",
+   "subtitle": "High Performance",
+   "desc": "The A6E is a fast-speed printer with a printing speed of 220mm/s, allowing you to serve your customers more quickly in the retail and hospitality industry. The ideal fit for crowded counter spaces. With its 203 dpi resolution, you are assured of crisp and clear text and graphic results.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Broad and Useful Connectivity",
+   "subtitle": "",
+   "desc": "The A6E offers USB, Serial and Ethernet communication. It can also be connected in a variety of business environments, including Windows, Linux, and Mac.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "A6E can apply to the counter or wall, based on your business environment or needs.\nA6E will offer a great user experience with the full functions of a standard POS printer.",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "RELIABILITY",
+   "title": "Advanced Reliability",
+   "desc": "With a MCBF of 80,000H, TPH of 100 kilometers, and auto-cutting of 1.5 million cuts, the A6E is reliable enough to last longer and operate in large volume printing environments."
+  },
+  {
+   "cate": "FLEXIBILITY",
+   "title": "User-Friendly",
+   "desc": "The size of paper rolls is selectable between2″ and 3″. And deployment of the A6E is counter-top or wall-mount. Customers can operate the A6E to meet their own business needs"
+  }
+ ]
+}

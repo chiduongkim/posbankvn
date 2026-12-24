@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-core-1500",
+ "name": "APEXA CORE 1500",
+ "cate": "Modular POS",
+ "intro_desc": "APEXA CORE 1500 was launched as the successor to APEXA, which was recognized as a best-seller in the industry. In addition to the design and functionality of APEXA, we applied the 11th and 12th generation CPUs, and used an ultra-thin bezel and 7H tempered glass monitor to improve touch precision and reliability.\nThis supports Intel 13th generation CPU.",
+ "icons_title": "IMPROVED AND EXPANDED PERFORMANCE",
+ "icons": [
+  "Ultra thin bezel",
+  "Intel's latest 11th and 12th generation processors",
+  "Easy upgrades of RAM and SSD",
+  "Interface extension with External I/O Box",
+  "Slim design,\nmodern interior design",
+  "7H industrial grade monitor for longevity",
+  "Tool-less MSR Installation",
+  "Smart design reducing overall box size"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "15.0” 7H reinforced glass monitor\nIncreased precision\nand reliability of touch",
+   "desc": "APEXA CORE has improved touch response through the ITO hollow pattern process with higher resolution and visibility and higher touch precision and reliability.",
+   "stat_keys": [
+    "TFT LCD / PCAP touch",
+    "cd/m2 brightness, backlight",
+    "resolution",
+    "reinforced glass monitor"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Powerful Performance",
+   "desc": "Equipped with Intel®'s latest high-performance 11th and 12th generation processors (Core™ i5/i3, Celeron®), it delivers improved speed and powerful performance. You can select a processor to suit your business environment. By using a CPU with 2 to 3 times more stable performance than before, you can quickly process work in crowded stores.\n(Available for Intel 13th generation CPU)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U\nIntel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1215U\nIntel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Clear the payment process\nRefining the store environment",
+   "desc": "The monitor with ultra-thin bezel expands the size of the payment screen, creating a comfortable and convenient environment for users. The slim design of the product helps create space design.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Easy expansion\nEasy maintenance",
+   "subtitle": "",
+   "desc": "APEXA CORE has ample I/O ports and easy expandability through interfaces. I/O ports on the rear of the product allow for quick installation and maintenance, saving you time and money.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Many options\nConvenient equipment configuration",
+   "subtitle": "",
+   "desc": "The POS system can be configured conveniently by providing various options necessary for improved customer convenience and efficient store operation, such as IC/MS card reader, second display and printer. In particular, the MSR can be conveniently attached and detached without any tools.",
+   "stat_keys": [
+    "Second display",
+    "Customer display window"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Compact 15\" widescreen offers a smaller installation space with more information on the screen. APEXA CORE will be an answer to hospitality or retail sectors that were struggling with installation spaces of the POS System.",
+   "stat_keys": [],
+   "captions": [
+    "Counter top",
+    "Wall mount"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Extensible,\navailable with enhanced features",
+   "desc": "The External I/O Box can be used by connecting the Powered USB option via a 24V adapter. The functions of POS can be maximized and realized with various cables for additional USB and serial ports."
+  },
+  {
+   "cate": "",
+   "title": "Easy replacement of\nRAM and SSD",
+   "desc": "RAM and SSD can be replaced directly by opening the rear case of the product. It is convenient to upgrade the POS system and easy maintenance is also possible."
+  },
+  {
+   "cate": "",
+   "title": "Slim design,\nmodern interior design",
+   "desc": "The display design with a thin bezel and the soft design of the POS stand transform what could otherwise be a rigid payment environment into an approachable atmosphere without resistance."
+  }
+ ]
+}

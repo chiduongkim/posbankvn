@@ -1,0 +1,95 @@
+{
+ "slug": "ptc-2150",
+ "name": "PTC 2150",
+ "cate": "Panel PC",
+ "intro_desc": "PTC là dòng Panel PC dạng khung mở (Open Frame).\nỨng dụng tấm nền LED công nghiệp 21.5 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau.\nSản phẩm có thể dùng làm máy tính điều khiển và giám sát vận hành nhà máy thông minh, hoặc ứng dụng trong nhiều môi trường như triển lãm hay màn hình quảng cáo kỹ thuật số.",
+ "icons_title": "MÁY TÍNH CẢM ỨNG KHUNG MỞ",
+ "icons": [
+  "Màn hình rộng 21.5” mang lại không gian hiển thị thoáng đãng",
+  "Trang bị cảm ứng PCAP Touch chính xác. Màn hình sáng rõ với đèn nền LED",
+  "Trang bị CPU Intel Core, Celeron",
+  "Cung cấp đa dạng cổng I/O để kết nối nhiều thiết bị ngoại vi",
+  "Tối ưu không gian vượt trội nhờ thiết kế mỏng gọn",
+  "Đi dây và quản lý cáp dễ dàng"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình sáng rõ,\ncảm ứng mượt mà",
+   "desc": "Màn hình hiển thị sáng và sắc nét nhờ đèn nền LED. Công nghệ cảm ứng PCAP Touch mang lại tốc độ phản hồi nhanh và mượt mà. Với kích thước 21.5 inch, bạn có thể lựa chọn phù hợp theo môi trường lắp đặt. Góc nghiêng màn hình cảm ứng có thể điều chỉnh linh hoạt theo nhu cầu người dùng.",
+   "stat_keys": [
+    "21.5\" TFT LCD / PCAP Touch",
+    "250 cd/m² (tiêu chuẩn) Đèn nền LED",
+    "Độ phân giải"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ và tốc độ cao",
+   "desc": "Được trang bị bộ xử lý Intel® Core™ và Celeron®, thiết bị giúp xử lý công việc nhanh chóng với tốc độ cao. Vận hành trên hệ điều hành Windows, sản phẩm đảm bảo khả năng tương thích cao với các hệ thống khác cùng độ an toàn trong xử lý dữ liệu. Giao diện thân thiện mang lại sự thuận tiện tối đa cho người dùng.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1135G7",
+    "Intel® Core™ i3-1115G4",
+    "Intel® Celeron® J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Tối ưu hóa không gian\nvới thiết kế mỏng gọn",
+   "desc": "Với độ mỏng ấn tượng chỉ 45.9mm, thiết bị giúp tối ưu hóa không gian lắp đặt hiệu quả. Sản phẩm tích hợp lỗ gắn tường chuẩn VESA và hỗ trợ giá đỡ gắn tường chuyên dụng ở cả bốn cạnh trên, dưới, trái, phải, giúp việc đi dây và quản lý cáp trở nên dễ dàng.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Giao diện kết nối\nthiết bị ngoại vi",
+   "subtitle": "",
+   "desc": "Hỗ trợ lắp đặt nhiều tùy chọn mở rộng thông qua cổng USB 2.0 và Micro USB.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Khả năng mở rộng vượt trội",
+   "subtitle": "",
+   "desc": "PTC 2150 có thể kết nối đồng thời nhiều thiết bị ngoại vi. Bạn có thể tận dụng các thiết bị sẵn có hoặc bổ sung thiết bị ngoại vi mới phù hợp với nhu cầu vận hành tại cửa hàng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Dù đặt tại quầy hay gắn tường, đây sẽ là lựa chọn tối ưu cho các nhà hàng, cửa hàng chuyên doanh và chuỗi nhượng quyền đang gặp hạn chế về không gian lắp đặt hệ thống POS.",
+   "stat_keys": [],
+   "captions": [
+    "Quầy thu ngân",
+    "Không gian lắp đặt nhỏ gọn"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "TẤM NỀN LED",
+   "title": "Ứng dụng tấm nền LED công nghiệp Full HD",
+   "desc": "Mang lại màn hình hiển thị sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều ứng dụng đa dạng. Trang bị màn hình LCD 21.5 inch định dạng màn hình rộng tỷ lệ 16:9."
+  },
+  {
+   "cate": "CẢM ỨNG ĐA ĐIỂM PCAP",
+   "title": "Thao tác cảm ứng chính xác",
+   "desc": "Màn hình phẳng hoàn toàn tích hợp công nghệ PCAP Touch hỗ trợ cảm ứng đa điểm, mang lại trải nghiệm chạm chính xác và nhạy bén."
+  },
+  {
+   "cate": "ỨNG DỤNG",
+   "title": "Ứng dụng đa dạng",
+   "desc": "Có thể triển khai linh hoạt trong nhiều mô hình như máy tính điều khiển/giám sát sản xuất tại nhà máy thông minh, màn hình trình chiếu triển lãm/quảng cáo kỹ thuật số, hệ thống kiosk đa năng, thiết bị kiểm tra giá sản phẩm tại cửa hàng bán lẻ và hệ thống Table Ordering tại nhà hàng."
+  }
+ ]
+}

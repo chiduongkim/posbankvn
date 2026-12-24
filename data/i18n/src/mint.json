@@ -1,0 +1,98 @@
+{
+ "slug": "mint",
+ "name": "MINT",
+ "cate": "All-in-one POS",
+ "intro_desc": "Mint is a compact and powerful all-in-one POS terminal that allows payment and receipt printing with a single terminal.\nIt features 10.1-inch screen display that can interchange directions for sign pad use with a simple tilt of a screen. Also, with an interface that includes various USB and serial ports, wide range of functions are possible.",
+ "icons_title": "ALL-IN-ONE COMPACT POS",
+ "icons": [
+  "Android / Intel’s latest Processors",
+  "with a tilting screen sign pad replacement",
+  "precise touch PCAP touch display",
+  "Ample I/O ports Easy system expansion",
+  "Jam-Free 3inch Auto cutter printer",
+  "10.1” Display",
+  "With tool-less design convenient maintenance",
+  "Retail and restaurant Optimized payment terminal"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "10.1” touch screen\nBright, clear and\ndelicate touch",
+   "desc": "A 10.1\" screen that provides not only a bright and clear display environment with a high energy-efficient LED backlight but also, fast and accurate touch response through PCAP multi-touch.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "cd/m², LED Backlight",
+    "Resolution",
+    "True-Flat Display"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Equipped with high-performance processor",
+   "desc": "Based on the Android 9 version of OS, ARM's A72, A53, or Windows OS is equipped with Intel's latest processors for improved speed and powerful performance.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53",
+    "Intel® Celeron® J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Efficient space\nmanagement through\nits compact design",
+   "desc": "Thanks to its stylish design MINT can take minimum space while being able to print receipts and process payments. MINT is a new state of the art, all-in-one POS that enhances the space utilization of the user.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Various peripheral devices can be connected",
+   "subtitle": "",
+   "desc": "With abundant I/O ports available, you can conveniently configure nearby instruments necessary for store operation.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "Integrated functionality",
+   "subtitle": "",
+   "desc": "MINT is a compact all-in-one POS that allows payment and receipt printing at the same time. With accessible USB and serial ports to connect nearby equipment, it can act as a connecting option for numerous possibilities.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "Despite its’ compactness, the 10.1” display is among the best in presenting screen information while utilizing benefits of its’ size.\nMINT is an all-in-one POS perfectly optimized for businesses that have difficulty in installing POS terminals and need to maximize space utilization.",
+   "stat_keys": [],
+   "captions": [
+    "Counter",
+    "Narrow installation space"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Signature pad function through One single auto-tilting button.",
+   "desc": "With a push of an auto-tilting button, the display can be shifted for the use of customer signature pad."
+  },
+  {
+   "cate": "",
+   "title": "Built-in high-speed printer",
+   "desc": "Boasting a max printing speed of 250mm/s and automatic receipt cutting function, the built-in printer allows for an efficient customer interaction. Moreover, with a separate printer cable and wires out of the equation, the counter area is kept tidy and neat."
+  },
+  {
+   "cate": "",
+   "title": "Useful expansion,\nEasy Maintenance",
+   "desc": "Various input/output ports including USB and serial ports are available to connect to existing store equipment in different ways. With the input/output ports available at the bottom side of the terminal, it’s easily accessible, quickly installed and maintained."
+  }
+ ]
+}

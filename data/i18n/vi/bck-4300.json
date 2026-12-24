@@ -1,0 +1,108 @@
+{
+ "slug": "bck-4300",
+ "name": "BCK 4300",
+ "cate": "Kiosk tùy chỉnh",
+ "intro_desc": "BCK 4300 là dòng Kiosk cỡ cực lớn được trang bị màn hình LCD 43\" Full HD. Kế thừa chất lượng đã được khẳng định của dòng BIGPOS, sản phẩm cho phép tùy chỉnh linh hoạt thông số kỹ thuật và các tùy chọn ngoại vi theo đúng nhu cầu khách hàng. Thiết kế mở mặt trước (Open-Front) giúp việc bảo trì màn hình chính và hộp I/O trở nên vô cùng thuận tiện. Sự kết hợp giữa tông màu đen nhám và trắng nhám tôn thêm nét sang trọng cho cửa hàng, đồng thời cho phép tùy chọn màu sắc thân máy, hộp I/O và dải đèn LED theo nhận diện riêng của từng không gian. Hãy ứng dụng mẫu Kiosk tùy chỉnh tối ưu BCK 4300 cho môi trường kinh doanh của bạn.",
+ "icons_title": "",
+ "icons": [],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "TÍNH NĂNG NỔI BẬT",
+   "subtitle": "",
+   "desc": "NỀN TẢNG TỰ PHỤC VỤ\nTHẾ HỆ MỚI",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "CẢM ỨNG ĐA ĐIỂM PCAP",
+   "desc": "BCK 4300 trang bị màn hình TFT LCD cùng đèn nền LED thu hút ánh nhìn của khách hàng nhờ tấm nền sắc nét với độ sáng 450 nit và tỷ lệ tương phản 4000, giúp trình chiếu quảng cáo và chương trình khuyến mãi hiệu quả. Cảm biến chạm PCAP mang lại trải nghiệm cảm ứng mượt mà vượt trội, kết hợp cùng tốc độ phản hồi nhanh 8 ms giúp hiển thị các khung hình chuyển động rõ nét, tự nhiên và không bị bóng mờ như các tấm nền thông thường.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "450 nit (tiêu chuẩn)",
+    "Độ phân giải Full HD",
+    "Độ tương phản 4000 (tiêu chuẩn)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "BỘ XỬ LÝ\nMẠNH MẼ HƠN",
+   "desc": "BCK 4300 được trang bị CPU Intel® tiên tiến mang lại tốc độ xử lý vượt trội và hiệu năng mạnh mẽ, giúp hoạt động kinh doanh vận hành nhanh chóng và liền mạch hơn.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Celeron® J3455"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "ĐƠN GIẢN NHƯNG SANG TRỌNG\nTRONG MỌI KHÔNG GIAN",
+   "desc": "Viền màn hình lớn được bo cong tinh tế, tạo nên tổng thể không gian gọn gàng và thanh lịch. BCK 4300 sở hữu kết cấu chú trọng tối ưu việc đi dây và bảo trì sau lắp đặt. Thiết bị có thể ứng dụng rộng rãi ở mọi nơi như sân bay, trung tâm phân phối, nhà hàng phục vụ nhanh (QSR), phòng họp doanh nghiệp và văn phòng.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "TÍNH NĂNG NỔI BẬT",
+   "subtitle": "Thiết kế mở mặt trước (Open-Front)",
+   "desc": "Đây là mẫu Kiosk tiết kiệm không gian bảo trì nhờ cơ chế mở từ mặt trước. Kỹ thuật viên có thể thay thế hệ thống chính bằng cách kéo màn hình về phía trước mà không cần tháo hay siết ốc từ mặt sau thiết bị. Phương thức thao tác từ mặt trước giúp loại bỏ quy trình tháo tách phần đế phức tạp và tiết kiệm đáng kể thời gian bảo trì.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Mỏng gọn & Sang trọng",
+   "subtitle": "",
+   "desc": "Độ dày cạnh bên của BCK 4300 cùng hộp hệ thống tinh tế chỉ khoảng 16.5cm (6.5\"), không chiếm nhiều diện tích khi bố trí sát tường. Kỹ thuật hoàn thiện tỉ mỉ không chỉ ở mặt trước, mặt sau mà cả ở thiết kế cạnh bên chính là dấu ấn tạo nên sự khác biệt của POSBANK.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Digital Signage",
+   "subtitle": "",
+   "desc": "BCK 4300 có thể hoạt động hiệu quả như một màn hình quảng cáo Digital Signage. Đây là mẫu Kiosk lý tưởng phát huy trọn vẹn lợi thế màn hình lớn và hiệu năng mạnh mẽ để trình chiếu nội dung truyền thông. Bên cạnh đó, BCK 4300 còn đáp ứng đa dạng mục đích sử dụng tại sân bay, khách sạn, cơ quan hành chính và trung tâm văn hóa.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "",
+   "subtitle": "Kết nối",
+   "desc": "BCK 4300 tích hợp 5 cổng USB, 1 cổng Serial cùng nhiều giao diện I/O phong phú khác, cho phép kết nối dễ dàng với mọi thiết bị ngoại vi cần thiết tại cửa hàng.",
+   "stat_keys": [
+    "Cổng (x 5)",
+    "Cổng (x 1)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Thiết bị ngoại vi & Tùy chọn",
+   "subtitle": "",
+   "desc": "BCK 4300 cung cấp đa dạng tùy chọn mở rộng, hỗ trợ tích hợp Camera, đầu đọc NFC/RFID, đầu đọc mã vạch, đầu đọc thẻ MSR/SCR và máy in hóa đơn ở cụm phía dưới. Ngoài ra, phần chân đế bên dưới có thể trang bị thêm mô-đun xử lý tiền mặt, đầu đọc hộ chiếu hoặc căn cước, máy in vé hoặc tài liệu, bộ lưu điện UPS... tùy theo từng nhu cầu vận hành thực tế.",
+   "stat_keys": [],
+   "captions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  }
+ ],
+ "key_features": []
+}

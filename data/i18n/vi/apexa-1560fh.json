@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-1560fh",
+ "name": "APEXA 1560FH",
+ "cate": "POS dạng Module",
+ "intro_desc": "APEXA® 1560FH là thiết bị POS mang lại hiệu suất vận hành tối ưu với CPU thế hệ mới nhất. Màn hình 15.6\" độ phân giải Full HD hiển thị hình ảnh sắc nét, rõ ràng, tối ưu hóa trải nghiệm cho người vận hành POS. APEXA® 1560FH hội tụ kiểu dáng hiện đại, hiệu năng mạnh mẽ, màn hình cảm ứng vượt trội, đa dạng cổng giao tiếp I/O và khả năng lắp đặt linh hoạt – được chế tác chuyên biệt cho các doanh nghiệp bán lẻ và dịch vụ nhà hàng – khách sạn hiện nay.\nSản phẩm hỗ trợ CPU Intel thế hệ 13.",
+ "icons_title": "THIẾT KẾ GỌN GÀNG, HIỆU NĂNG MẠNH MẼ",
+ "icons": [
+  "Thiết bị POS màn hình cảm ứng\nrộng 15.6”",
+  "Bộ xử lý Intel thế hệ mới nhất",
+  "Màn hình TFT không viền\nPCAP Touch & đèn nền LED",
+  "Chống tràn nước và chống bụi",
+  "Kiểu dáng hiện đại\nvà tinh tế",
+  "Đa dạng cổng kết nối I/O\ncho thiết bị ngoại vi",
+  "Triển khai linh hoạt\ntrên quầy hoặc treo tường",
+  "Lắp đặt nhanh chóng và\ndễ dàng bảo trì"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Hiển thị vượt trội với\nmàn hình cảm ứng rộng 15.6″",
+   "desc": "Màn hình cảm ứng phẳng không viền của APEXA®-1560FH được thiết kế nhằm nâng cao hiệu suất, độ bền và tính tiện dụng. Trên tấm nền cảm ứng PCAP, APEXA®-1560FH mang lại trải nghiệm chạm trực quan, quen thuộc như máy tính bảng, giúp rút ngắn thời gian đào tạo nhân viên. Tấm nền LED chuẩn công nghiệp cho hình ảnh sáng rõ, sắc nét, kéo dài tuổi thọ sản phẩm và tiết kiệm điện năng.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 400 nit, đèn nền LED",
+    "Độ phân giải",
+    "Màn hình phẳng không viền"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Bộ xử lý hiệu năng cao thế hệ mới nhất",
+   "desc": "APEXA® 1560FH nhỏ gọn nhưng sở hữu hiệu năng đầy mạnh mẽ. Được trang bị các bộ xử lý hiệu năng cao thế hệ mới nhất từ Intel®, APEXA® 1560FH đảm bảo tốc độ xử lý vượt trội và vận hành ổn định để đáp ứng các phần mềm POS khắt khe hiện nay, giúp phục vụ khách hàng nhanh hơn, hiệu quả hơn và nâng tầm trải nghiệm thanh toán.\n(Hỗ trợ tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "PHONG CÁCH VÀ DIỆN MẠO.\nĐƯỢC NÂNG TẦM.",
+   "desc": "APEXA®-1560FH tái định nghĩa chuẩn mực thiết kế của thiết bị đầu cuối POS. Kiểu dáng hiện đại và sang trọng tạo nên dấu ấn khác biệt, hòa quyện hoàn hảo vào không gian cửa hàng đồng thời tôn lên nét thẩm mỹ nội thất và hình ảnh thương hiệu.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối toàn diện mọi thiết bị",
+   "subtitle": "",
+   "desc": "APEXA®-1560FH trang bị hệ thống giao tiếp I/O phong phú bao gồm 6 cổng USB, 6 cổng Serial và nhiều cổng kết nối khác, sẵn sàng liên kết với mọi thiết bị ngoại vi phục vụ nhu cầu kinh doanh của bạn.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Gia tăng cơ hội\ntương tác với khách hàng",
+   "subtitle": "",
+   "desc": "Màn hình hiển thị VFD 2×20 và màn hình phụ (Second Display) cung cấp cho khách hàng thông tin chi tiết về giao dịch, đơn hàng, quảng cáo hoặc chương trình khuyến mãi ngay tại quầy thanh toán, mang đến trải nghiệm chuyên nghiệp và mở ra thêm nhiều cơ hội bán hàng.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình rộng 15.6\" nhỏ gọn giúp tiết kiệm diện tích lắp đặt trong khi vẫn hiển thị nhiều thông tin hơn trên màn hình.\nAPEXA®-1560FH là lời giải hoàn hảo cho lĩnh vực nhà hàng – khách sạn và bán lẻ đang cần tối ưu không gian quầy POS.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Chống tràn nước và chống bụi",
+   "desc": "APEXA®-1560FH mang lại khả năng bảo vệ vượt trội nhờ ứng dụng công nghệ thoát khí đặc biệt, ngăn chất lỏng tràn và bụi bẩn xâm nhập vào màn hình cũng như các linh kiện quan trọng bên trong. Thiết bị đặc biệt phù hợp cho các nhà hàng hoặc cửa hàng bán lẻ có môi trường vận hành khắc nghiệt."
+  },
+  {
+   "cate": "LẮP ĐẶT",
+   "title": "Lắp đặt linh hoạt\ntrên quầy hoặc treo tường",
+   "desc": "Đạt chuẩn ngàm VESA công nghiệp giúp mở rộng tối đa phương án bố trí. Bạn có thể đặt máy trên quầy hoặc treo lên tường tùy theo nhu cầu sử dụng, với bộ giá treo tường chuẩn VESA tùy chọn (có hỗ trợ thêm các tùy chọn giá đỡ khác theo yêu cầu)."
+  },
+  {
+   "cate": "BẢO TRÌ & DỊCH VỤ",
+   "title": "Tiết kiệm thời gian và chi phí",
+   "desc": "APEXA® 1560FH được thiết kế để truy cập nhanh vào hệ thống cổng I/O và ổ lưu trữ. Nhờ cụm bảng mạch I/O bố trí ở phần trên mặt sau thiết bị, công tác kỹ thuật và bảo trì tận nơi trở nên dễ dàng và nhanh chóng hơn rất nhiều."
+  }
+ ]
+}

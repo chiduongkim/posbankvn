@@ -1,0 +1,478 @@
+[
+  {
+    "title": "1. Sản phẩm POSBANK – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "tat-ca-san-pham/",
+    "type": "page",
+    "desc": "Khám phá danh mục sản phẩm của POSBANK và tìm kiếm thiết bị lý tưởng cho doanh nghiệp của bạn.",
+    "image": ""
+  },
+  {
+    "title": "Tin tức & Hoạt động – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "tin-tuc/",
+    "type": "page",
+    "desc": "Chúng tôi hướng tới trở thành doanh nghiệp đáng tin cậy và được tôn trọng nhất trong ngành Bán lẻ, Nhà hàng và Khách sạn và làm hài lòng khách hàng bằng những sản phẩm và dịch vụ tốt nhất.",
+    "image": ""
+  },
+  {
+    "title": "4. Case Study – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "du-an/",
+    "type": "page",
+    "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
+    "image": ""
+  },
+  {
+    "title": "Tổng quan – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "gioi-thieu/",
+    "type": "page",
+    "desc": "POSBANK là nhà sản xuất POS và Kiosk cung cấp sản phẩm và dịch vụ chất lượng hàng đầu dựa trên hơn 25 năm kinh nghiệm và công nghệ.",
+    "image": ""
+  },
+  {
+    "title": "Chứng nhận – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "chung-nhan/",
+    "type": "page",
+    "desc": "POSBANK là nhà sản xuất POS và Kiosk cung cấp sản phẩm và dịch vụ chất lượng hàng đầu dựa trên hơn 25 năm kinh nghiệm và công nghệ.",
+    "image": ""
+  },
+  {
+    "title": "Lĩnh vực kinh doanh – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "nang-luc-san-xuat/",
+    "type": "page",
+    "desc": "POSBANK là công ty chuyên về POS/Kiosk cung cấp những sản phẩm và dịch vụ tốt nhất dựa trên kinh nghiệm lâu năm và công nghệ tiên tiến.",
+    "image": ""
+  },
+  {
+    "title": "Phân phối tại Việt Nam – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "phan-phoi-tai-viet-nam/",
+    "type": "page",
+    "desc": "Thông tin đơn vị phân phối chính thức sản phẩm POSBANK tại thị trường Việt Nam.",
+    "image": ""
+  },
+  {
+    "title": "Embedded IoT – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "giai-phap-iot/",
+    "type": "page",
+    "desc": "Mảng kinh doanh Embedded IoT (Internet of Things) của POSBANK cung cấp dịch vụ tích hợp hệ thống toàn diện, phần cứng và thiết kế tùy chỉnh. Chúng tôi hợp tác chặt chẽ với các đối tác để cung cấp đa dạng ứng dụng IoT và ",
+    "image": ""
+  },
+  {
+    "title": "OEM·ODM – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "oem-odm/",
+    "type": "page",
+    "desc": "POSBANK là một trong những nhà sản xuất thương hiệu POS và Kiosk hàng đầu, áp dụng hệ thống công nghệ tiên tiến nhằm đảm bảo chất lượng sản phẩm ở mức cao nhất. Với năng lực nghiên cứu phát triển và sản xuất vượt trội, P",
+    "image": ""
+  },
+  {
+    "title": "MDM – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "giai-phap-mdm/",
+    "type": "page",
+    "desc": "Dịch vụ PCCL là giải pháp MDM Web Console dành cho quản trị thiết bị POSBANK dựa trên triết lý Passion / Collaboration / Communication / Link. PCCL giúp quản lý tập trung các thiết bị Android POS đồng thời duy trì bảo mậ",
+    "image": ""
+  },
+  {
+    "title": "Trung tâm tải về – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "trung-tam-tai-ve/",
+    "type": "page",
+    "desc": "Tải xuống tài liệu thông số kỹ thuật (Datasheet) và hướng dẫn sử dụng sản phẩm POSBANK.",
+    "image": ""
+  },
+  {
+    "title": "Hỗ trợ kỹ thuật – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "ho-tro-ky-thuat/",
+    "type": "page",
+    "desc": "Nếu có câu hỏi về sản phẩm POSBANK chưa có trong mục FAQ, vui lòng gửi yêu cầu hỗ trợ kỹ thuật cho chúng tôi.",
+    "image": ""
+  },
+  {
+    "title": "FAQ – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "cau-hoi-thuong-gap/",
+    "type": "page",
+    "desc": "Tìm kiếm các câu hỏi thường gặp về sản phẩm POSBANK.",
+    "image": ""
+  },
+  {
+    "title": "Liên hệ báo giá – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "lien-he/",
+    "type": "page",
+    "desc": "Nếu Quý khách cần hỗ trợ hoặc yêu cầu báo giá, vui lòng gửi thông tin cho chúng tôi.",
+    "image": ""
+  },
+  {
+    "title": "Liên hệ kỹ thuật – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "lien-he-ky-thuat/",
+    "type": "page",
+    "desc": "Nếu Quý khách cần hỗ trợ kỹ thuật hoặc có thắc mắc về thiết bị, vui lòng gửi yêu cầu cho chúng tôi.",
+    "image": ""
+  },
+  {
+    "title": "MAZIC K-2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-k-2150/",
+    "type": "product",
+    "desc": "MAZIC K-2150 không chỉ đạt hiệu năng vượt trội nhờ trang bị hệ điều hành Android và CPU Intel thế hệ 12, mà còn sở hữu thiết kế nhỏ gọn, giàu tính thẩm mỹ để lắp đặt trên bàn quầy như một điểm nhấn nội thất tự nhiên. Đây",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-k-2150-c4180e.jpg"
+  },
+  {
+    "title": "KDS 2700 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/kds-2700/",
+    "type": "product",
+    "desc": "KDS nâng cao độ bền nhờ thiết kế chống nước, chống bụi kết hợp lớp phủ bảo vệ mạch (Conformal Coating). Thiết bị mở rộng phạm vi kết nối không dây nhờ Wi-Fi và ăng-ten ngoài. Công nghệ chống chói giúp giảm mỏi mắt và cải",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-kds-ae3efd.jpg"
+  },
+  {
+    "title": "FORGED 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/forged-1560/",
+    "type": "product",
+    "desc": "FORGED 1560 là dòng máy POS cao cấp kết hợp hoàn hảo giữa hiệu năng mạnh mẽ và thiết kế tinh tế. Được thiết kế chuyên biệt cho môi trường dịch vụ ẩm thực (F&B) và bán lẻ, thiết bị sở hữu màn hình 15.6 inch cùng CPU Intel",
+    "image": "wp-content/uploads/posbank/products/All-product_forged_1560-ca30c1.jpg"
+  },
+  {
+    "title": "MAZIC PRIME 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-prime-1560/",
+    "type": "product",
+    "desc": "MAZIC PRIME 1560 là dòng máy POS đáp ứng trọn vẹn nhu cầu của phân khúc khách hàng cao cấp với bộ tản nhiệt nâng cấp và thiết kế mỏng gọn hơn so với dòng MAZIC cao cấp trước đây. Trang bị CPU thế hệ 12, viền màn hình 15.",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-prime-49dc75.jpg"
+  },
+  {
+    "title": "EDGE 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/edge-1560/",
+    "type": "product",
+    "desc": "EDGE ra đời với thiết kế siêu mỏng cùng cấu trúc tản nhiệt không quạt (Fanless). Thiết bị hỗ trợ cả hai hệ điều hành Android và Windows với các dòng CPU mới nhất, tích hợp chứng nhận GMS và các giải pháp quản lý thiết bị",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-edge-1560-b374a2.jpg"
+  },
+  {
+    "title": "PAI 1010 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/pai-order/",
+    "type": "product",
+    "desc": "PAI 1010 là thiết bị Mini Kiosk cho phép khách hàng trực tiếp gọi món và thanh toán ngay tại bàn (Table Ordering). Màn hình có khả năng xoay ngang và điều chỉnh góc nghiêng linh hoạt, đi kèm pin tích hợp và tùy chọn pin ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-pai-order-207841.jpg"
+  },
+  {
+    "title": "NRF 2027 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "nrf-2027/",
+    "type": "news",
+    "desc": "Chúng tôi hướng tới trở thành doanh nghiệp đáng tin cậy và được tôn trọng nhất trong ngành Bán lẻ, Nhà hàng và Khách sạn.",
+    "image": "wp-content/uploads/posbank/marketing/Newsroom_NRF-2027-6b9313.jpg"
+  },
+  {
+    "title": "GITEX Global 2026 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "gitex-global-2026/",
+    "type": "news",
+    "desc": "Chúng tôi hướng tới trở thành doanh nghiệp đáng tin cậy và được tôn trọng nhất trong ngành Bán lẻ, Nhà hàng và Khách sạn.",
+    "image": "wp-content/uploads/posbank/marketing/Newsroom_GITEX-2026-49bf9c.jpg"
+  },
+  {
+    "title": "RSPA 2026 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "rspa-2026/",
+    "type": "news",
+    "desc": "Chúng tôi hướng tới trở thành doanh nghiệp đáng tin cậy và được tôn trọng nhất trong ngành Bán lẻ, Nhà hàng và Khách sạn.",
+    "image": "wp-content/uploads/posbank/marketing/Newsroom_RSPA-2026-b87acc.jpg"
+  },
+  {
+    "title": "COMPUTEX 2026 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "computex-2026/",
+    "type": "news",
+    "desc": "Chúng tôi hướng tới trở thành doanh nghiệp đáng tin cậy và được tôn trọng nhất trong ngành Bán lẻ, Nhà hàng và Khách sạn.",
+    "image": "wp-content/uploads/posbank/marketing/newsroom_Computex2026-823c5f.jpg"
+  },
+  {
+    "title": "FORGED 1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/forged-1500/",
+    "type": "product",
+    "desc": "FORGED 1500 là dòng máy POS 15 inch cao cấp hội tụ hiệu năng vượt trội và thiết kế tinh tế. Được tối ưu cho ngành nhà hàng và chuỗi phân phối bán lẻ, FORGED trang bị CPU Intel thế hệ 13 hiệu năng cao, giúp tối đa hóa hiệ",
+    "image": "wp-content/uploads/posbank/products/All-product_forged_1560-ca30c1.jpg"
+  },
+  {
+    "title": "MAZIC PRIME 1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-prime-1500/",
+    "type": "product",
+    "desc": "MAZIC PRIME 1500 là dòng máy POS đáp ứng tích cực nhu cầu của phân khúc khách hàng cao cấp với bộ tản nhiệt nâng cấp và thiết kế mỏng gọn hơn so với dòng MAZIC cao cấp trước đây. Mẫu máy nổi bật với thiết kế tinh xảo, mà",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-prime-49dc75.jpg"
+  },
+  {
+    "title": "MAZIC 1560R/S – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-1560rs/",
+    "type": "product",
+    "desc": "MAZIC 1560R/S là dòng máy POS kế thừa chuẩn mực chất lượng cao cấp đặc trưng của thương hiệu MAZIC. Trang bị CPU thế hệ 11 và 12, viền màn hình 15.6 inch mỏng hơn cùng hệ thống cổng giao tiếp phong phú cho phép kết nối l",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-cl-5924f4.jpg"
+  },
+  {
+    "title": "MAZIC 1500R/S – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-1500rs/",
+    "type": "product",
+    "desc": "MAZIC 1500R/S là dòng máy POS thuộc thương hiệu MAZIC được trang bị CPU thế hệ 11 và 12. Mẫu máy sở hữu kiểu dáng thời thượng với màn hình 15 inch nhỏ gọn cùng chân đế màn hình bản lề kép. Với hệ thống cổng giao tiếp I/O",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-cl-5924f4.jpg"
+  },
+  {
+    "title": "MAZIC CX-1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-cx-1560/",
+    "type": "product",
+    "desc": "MAZIC CX-1560 là hệ thống POS được tối ưu cho khách hàng trong ngành nhà hàng và bán lẻ nhờ ứng dụng mô-đun màn hình LCM dựa trên nền tảng dòng MAZIC. Đây là thiết bị POS được ưa chuộng hàng đầu với hiệu năng xuất sắc từ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-cl-5924f4.jpg"
+  },
+  {
+    "title": "MAZIC CX-1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-cx-1500/",
+    "type": "product",
+    "desc": "MAZIC CX-1500 là hệ thống POS được tối ưu cho khách hàng trong ngành nhà hàng và bán lẻ nhờ ứng dụng mô-đun màn hình LCM dựa trên nền tảng dòng MAZIC. Đây là thiết bị POS được ưa chuộng hàng đầu với hiệu năng xuất sắc từ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-cl-5924f4.jpg"
+  },
+  {
+    "title": "APEXA CORE 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-core-1560/",
+    "type": "product",
+    "desc": "APEXA CORE 1560 ra mắt với vai trò là phiên bản kế nhiệm hoàn hảo của APEXA — dòng sản phẩm vốn được công nhận là bán chạy hàng đầu trong ngành. Kế thừa thiết kế và tính năng ưu việt của APEXA, thiết bị được nâng cấp lên",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-core-e5b318.jpg"
+  },
+  {
+    "title": "APEXA CORE 1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-core-1500/",
+    "type": "product",
+    "desc": "APEXA CORE 1500 ra mắt với vai trò là thế hệ kế nhiệm của dòng APEXA – sản phẩm bán chạy hàng đầu trong ngành. Kế thừa thiết kế và tính năng ưu việt của APEXA, thiết bị được trang bị CPU thế hệ 11 và 12, kết hợp viền màn",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-core-e5b318.jpg"
+  },
+  {
+    "title": "APEXA CX-1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-cx-1500/",
+    "type": "product",
+    "desc": "APEXA CX 1500 nâng cao hiệu quả kinh tế và tính tiện dụng nhờ trang bị ổ cứng SATA SSD trên nền tảng màn hình 15 inch nhỏ gọn của dòng APEXA CORE. Thiết bị sử dụng CPU thế hệ 12 mang lại hiệu năng vận hành xuất sắc cho c",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-core-e5b318.jpg"
+  },
+  {
+    "title": "APEXA 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-2150/",
+    "type": "product",
+    "desc": "APEXA® 2150 là thiết bị POS mang lại hiệu suất vận hành tối ưu nhờ trang bị CPU thế hệ mới nhất. Với màn hình lớn 21.5 inch, thiết bị cung cấp bố cục hiển thị ổn định, trực quan và cho phép thực hiện đa dạng nghiệp vụ tr",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-tl-fa7668.jpg"
+  },
+  {
+    "title": "APEXA 1560FH – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-1560fh/",
+    "type": "product",
+    "desc": "APEXA® 1560FH là thiết bị POS mang lại hiệu suất vận hành tối ưu với CPU thế hệ mới nhất. Màn hình 15.6\" độ phân giải Full HD hiển thị hình ảnh sắc nét, rõ ràng, tối ưu hóa trải nghiệm cho người vận hành POS. APEXA® 1560",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-tl-fa7668.jpg"
+  },
+  {
+    "title": "APEXA 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-1560/",
+    "type": "product",
+    "desc": "APEXA® 1560 là thiết bị POS mang lại hiệu suất vận hành tối ưu với CPU thế hệ mới nhất. Màn hình rộng 15.6\" mang đến sự thuận tiện trực quan, giúp người dùng bao quát nhiều thông tin và danh mục chỉ trong một ánh nhìn. A",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-tl-fa7668.jpg"
+  },
+  {
+    "title": "APEXA 1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-1500/",
+    "type": "product",
+    "desc": "APEXA® 1500 là thiết bị POS mang lại hiệu suất vận hành tối ưu với CPU thế hệ mới nhất. Màn hình nhỏ gọn giúp người dùng tận dụng linh hoạt không gian quầy hạn chế theo nhiều cách khác nhau. APEXA® 1500 hội tụ kiểu dáng ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-tl-fa7668.jpg"
+  },
+  {
+    "title": "APEXA X-1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/apexa-x-1500/",
+    "type": "product",
+    "desc": "APEXA X-1500 sở hữu màn hình nhỏ gọn cùng khả năng xử lý mạnh mẽ đa dạng nghiệp vụ trong ngành bán lẻ và nhà hàng nhờ bộ xử lý Intel N97 kiến trúc Alder Lake thế hệ 12 của Intel. Cổng Mini DP cho phép thiết lập màn hình ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-apexa-tl-fa7668.jpg"
+  },
+  {
+    "title": "ACT 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/act-1560/",
+    "type": "product",
+    "desc": "ACT là thiết bị POS nền tảng Android được trang bị phiên bản Android 12 mới nhất, cho phép quản lý thiết bị an toàn và hiệu quả nhờ chứng nhận GMS cùng các giải pháp quản lý thiết bị di động (MDM). Bên cạnh đó, ACT còn c",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-act-b22e6d.jpg"
+  },
+  {
+    "title": "MINT – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mint/",
+    "type": "product",
+    "desc": "MINT là thiết bị All-in-one POS nhỏ gọn và mạnh mẽ, cho phép thực hiện thanh toán và in hóa đơn chỉ trên một thiết bị duy nhất. Sản phẩm sở hữu màn hình 10.1 inch có thể đổi hướng linh hoạt để sử dụng như bảng ký điện tử",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mint-a8d5e1.jpg"
+  },
+  {
+    "title": "MAZIC K-1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mazic-k-1560/",
+    "type": "product",
+    "desc": "MAZIC K-1560 là mẫu Kiosk đặt bàn được trang bị màn hình kép hai mặt. Vận hành trên hệ điều hành Android hoặc CPU Intel thế hệ 12 với hiệu năng vượt trội, màn hình 15.6 inch cho phép khách hàng tự phục vụ hoặc hỗ trợ tha",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mazic-k-1560-e9b0e6.jpg"
+  },
+  {
+    "title": "MCK 3200 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mck-3200/",
+    "type": "product",
+    "desc": "MCK 3200 là dòng Kiosk tùy chỉnh thuộc nền tảng MAZIC với màn hình lớn 32” Full HD. Kế thừa hiệu năng mạnh mẽ và khả năng mở rộng của nền tảng MAZIC tin cậy, mẫu Kiosk OEM/ODM này cho phép khách hàng tự do cấu hình thông",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mck-3200-df0cd0.jpg"
+  },
+  {
+    "title": "BIGPOS 2700 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/bigpos-2700/",
+    "type": "product",
+    "desc": "BIGPOS® 2700 là mẫu Self-Service Kiosk thế hệ mới hoàn toàn dành cho cửa hàng bán lẻ và nhà hàng phục vụ nhanh. Sản phẩm mang đến diện mạo sang trọng, lắp đặt dễ dàng và bảo trì nhanh chóng vượt trội. Được thiết kế đáp ứ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-bigpos-637851.jpg"
+  },
+  {
+    "title": "BIGPOS 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/bigpos-2150/",
+    "type": "product",
+    "desc": "BIGPOS® 2150 là mẫu Self-Service Kiosk thế hệ mới hoàn toàn dành cho cửa hàng bán lẻ và nhà hàng phục vụ nhanh. Sản phẩm mang đến diện mạo sang trọng, lắp đặt dễ dàng và bảo trì nhanh chóng vượt trội. Được thiết kế đáp ứ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-bigpos-637851.jpg"
+  },
+  {
+    "title": "BCK 4300 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/bck-4300/",
+    "type": "product",
+    "desc": "BCK 4300 là dòng Kiosk cỡ cực lớn được trang bị màn hình LCD 43\" Full HD. Kế thừa chất lượng đã được khẳng định của dòng BIGPOS, sản phẩm cho phép tùy chỉnh linh hoạt thông số kỹ thuật và các tùy chọn ngoại vi theo đúng ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-bck-9f415e.jpg"
+  },
+  {
+    "title": "BCK 3200 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/bck-3200/",
+    "type": "product",
+    "desc": "BCK 3200 là dòng Kiosk cỡ lớn được trang bị màn hình LCD 32\" Full HD. Kế thừa chất lượng đã được khẳng định của dòng BIGPOS, sản phẩm cho phép tùy chỉnh linh hoạt thông số kỹ thuật và các tùy chọn ngoại vi theo đúng nhu ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-bck-9f415e.jpg"
+  },
+  {
+    "title": "PTM 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/ptm-2150/",
+    "type": "product",
+    "desc": "PTM 2150 là dòng thiết bị Panel PC, viết tắt của Posbank Touch Monitor. Mẫu Kiosk kiêm màn hình cảm ứng này lược bỏ các mô-đun thanh toán và phụ kiện không cần thiết nhằm tối ưu hiệu quả chi phí trong khi vẫn giữ trọn th",
+    "image": "wp-content/uploads/posbank/products/etc-all-product-ptm-9f2a82.jpg"
+  },
+  {
+    "title": "PTC 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/ptc-2150/",
+    "type": "product",
+    "desc": "PTC là dòng Panel PC dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 21.5 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. Sản p",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-ptc-2c2c4a.jpg"
+  },
+  {
+    "title": "PTC 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/ptc-1560/",
+    "type": "product",
+    "desc": "PTC là dòng Panel PC dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 15.6 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. Sản p",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-ptc-2c2c4a.jpg"
+  },
+  {
+    "title": "PTC 1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/ptc-1500/",
+    "type": "product",
+    "desc": "PTC là dòng Panel PC dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 15 inch, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. Sản phẩm có thể",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-ptc-2c2c4a.jpg"
+  },
+  {
+    "title": "KDS 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/kds-2150/",
+    "type": "product",
+    "desc": "KDS nâng cao độ bền nhờ thiết kế chống nước, chống bụi kết hợp lớp phủ bảo vệ mạch (Conformal Coating). Thiết bị mở rộng phạm vi kết nối không dây nhờ Wi-Fi và ăng-ten ngoài. Công nghệ chống chói giúp giảm mỏi mắt và cải",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-kds-ae3efd.jpg"
+  },
+  {
+    "title": "PAI TAB – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/pai-tab/",
+    "type": "product",
+    "desc": "PAI TAB là máy tính bảng POS (POS Tablet) 10.1 inch được thiết kế nhằm nâng cao hiệu quả vận hành cửa hàng và trải nghiệm khách hàng. Thiết kế mỏng nhẹ, nhỏ gọn kết hợp bộ xử lý Octa-core mang lại hiệu năng nhanh chóng v",
+    "image": "wp-content/uploads/posbank/products/etc-all-product-pai-tab-c05ce5.jpg"
+  },
+  {
+    "title": "MG BOX – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/mgbox/",
+    "type": "product",
+    "desc": "MG BOX là dòng Box PC sở hữu bo mạch chủ hai tầng (dual-layer) kết hợp bộ xử lý Intel® Core™ / Celeron®, mang lại hiệu năng tối đa cùng độ bền vượt trội. Thiết bị có thể sử dụng làm máy POS hoặc máy chủ tại cửa hàng, ứng",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-mgbox-b030e1.jpg"
+  },
+  {
+    "title": "CR BOX – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/crbox/",
+    "type": "product",
+    "desc": "CR BOX là dòng Box PC siêu mỏng với hiệu năng mạnh mẽ nhờ trang bị bộ xử lý Intel® Celeron® và Core™ thế hệ mới nhất. Thiết bị có thể ứng dụng linh hoạt trong nhiều lĩnh vực như hệ thống điều khiển chính cho kiosk, máy A",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-crbox-066782.jpg"
+  },
+  {
+    "title": "POSMO III – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/posmo-3/",
+    "type": "product",
+    "desc": "POSMO™ III là màn hình cảm ứng POS Monitor nhỏ gọn, mang diện mạo hiện đại đồng bộ với dòng APEXA® G cùng thiết kế chân đế tối ưu giúp tiết kiệm diện tích quầy thu ngân. Tấm nền LED LCD chuẩn công nghiệp mang lại hình ản",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-posmo-9e9d55.png"
+  },
+  {
+    "title": "A400 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/a400-pos-printer/",
+    "type": "product",
+    "desc": "A400 là máy in hóa đơn POS Printer hiệu năng cao sở hữu tốc độ in vượt trội lên đến 400mm/s. Thiết bị đáp ứng toàn diện các yêu cầu khắt khe trong ngành nhà hàng và bán lẻ, hỗ trợ linh hoạt hai khổ giấy 2” và 3”. A400 cu",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
+  },
+  {
+    "title": "A250 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/a250-pos-printer/",
+    "type": "product",
+    "desc": "A250 là máy in hóa đơn POS Printer hiệu năng cao sở hữu tốc độ in nhanh 250mm/s. Thiết bị đáp ứng đa dạng nhu cầu vận hành trong ngành nhà hàng và bán lẻ, đồng thời hỗ trợ hai khổ giấy 2” và 3”. A250 cung cấp bộ SDK cho ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
+  },
+  {
+    "title": "A6E – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/a6e-pos-printer/",
+    "type": "product",
+    "desc": "A6E là mẫu máy in hóa đơn POS Printer mang thiết kế thanh lịch mới của POSBANK, giúp không gian kinh doanh của bạn trở nên gọn gàng và tinh tế hơn. Bạn có thể tùy chọn khổ cuộn giấy giữa 2” và 3”. A6E hỗ trợ in độ phân g",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
+  },
+  {
+    "title": "A8 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/a8-pos-printer/",
+    "type": "product",
+    "desc": "A8 là dòng máy in hóa đơn POS Printer dạng khối vuông nhỏ gọn mới của POSBANK. Kích thước nhỏ gọn giúp thiết bị phát huy tối đa hiệu quả trong những không gian quầy thu ngân chật hẹp. Thiết kế linh hoạt cho phép chuyển đ",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
+  },
+  {
+    "title": "A11 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/a11-pos-printer/",
+    "type": "product",
+    "desc": "A11 là một trong những dòng máy in hóa đơn POS Printer bán chạy và ổn định nhất của POSBANK. Tốc độ in 250mm/s giúp thiết bị trở thành lựa chọn lý tưởng cho các khu vực thanh toán đông khách, kết hợp độ bền vượt trội đáp",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
+  },
+  {
+    "title": "L8 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/linerless-l8/",
+    "type": "product",
+    "desc": "L8 là giải pháp in tem nhãn không đế (Linerless Printer) thế hệ mới, mang lại đồng thời tính bền vững và hiệu quả vận hành vượt trội. Bằng việc loại bỏ rác thải giấy đế, thiết bị góp phần hỗ trợ các sáng kiến ESG, trong ",
+    "image": "wp-content/uploads/posbank/products/All-product-L8-d8f612.jpg"
+  },
+  {
+    "title": "EC 425 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "san-pham/ec-425/",
+    "type": "product",
+    "desc": "EC 425 là ngăn đựng tiền thu ngân (Cash Drawer) kim loại chịu tải cao của POSBANK, sở hữu mặt trước bằng thép không gỉ, hệ thống con lăn bi vận hành êm ái và độ bền lên đến 1 triệu lần đóng mở, mang lại giải pháp quản lý",
+    "image": "wp-content/uploads/posbank/products/etc-all-list-m8577-a114fc.jpg"
+  },
+  {
+    "title": "Kiosk ngoài trời cho chuỗi quán cà phê Robot vận hành 24/7 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "case-study/kiosk-ngoai-troi-cho-quan-ca-phe-robot-24-7/",
+    "type": "case",
+    "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
+    "image": "wp-content/uploads/posbank/marketing/case_study_th_20230111_1673404667-de299d.png"
+  },
+  {
+    "title": "Thu gọn diện tích bếp và tiết kiệm nhân sự thông qua hệ thống Kiosk tự gọi món hoàn toàn – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "case-study/toi-uu-dien-tich-bep-va-tiet-kiem-nhan-su-nho-kiosk-tu-goi-mon/",
+    "type": "case",
+    "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
+    "image": "wp-content/uploads/posbank/marketing/case_study_th_20221114_1668414655-8e86e7.jpg"
+  },
+  {
+    "title": "Kiosk tự check-in cho chuỗi Study Cafe vận hành không người phục vụ 24 giờ – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "case-study/kiosk-tu-check-in-cho-study-cafe-khong-nguoi-phuc-vu-24-gio/",
+    "type": "case",
+    "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
+    "image": "wp-content/uploads/posbank/marketing/case_study_th_20221114_1668413282-e5c960.jpg"
+  },
+  {
+    "title": "Kiosk Android phục vụ mua và đăng ký gói hội viên tại trung tâm Fitness – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "case-study/kiosk-android-dang-ky-goi-hoi-vien-trung-tam-fitness/",
+    "type": "case",
+    "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
+    "image": "wp-content/uploads/posbank/marketing/case_study_th_20221114_1668411982-077bba.jpg"
+  },
+  {
+    "title": "Triển khai hệ thống Kiosk tự thanh toán cho chuỗi thức ăn nhanh chuyên về gà rán – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "url": "case-study/he-thong-kiosk-tu-thanh-toan-cho-chuoi-thuc-an-nhanh-ga-ran/",
+    "type": "case",
+    "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
+    "image": "wp-content/uploads/posbank/marketing/case_study_th_20220805_1659685490-509198.jpg"
+  }
+]

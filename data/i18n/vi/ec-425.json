@@ -1,0 +1,41 @@
+{
+ "slug": "ec-425",
+ "name": "EC 425",
+ "cate": "Thiết bị ngoại vi POS",
+ "intro_desc": "EC 425 là ngăn đựng tiền thu ngân (Cash Drawer) kim loại chịu tải cao của POSBANK, sở hữu mặt trước bằng thép không gỉ, hệ thống con lăn bi vận hành êm ái và độ bền lên đến 1 triệu lần đóng mở, mang lại giải pháp quản lý tiền mặt an toàn, bền bỉ cho quầy thanh toán POS.",
+ "icons_title": "Ngăn đựng tiền Cash Drawer chịu tải cao, êm ái, bền bỉ",
+ "icons": [
+  "Ngăn kéo kim loại với hệ thống\ncon lăn bi chịu tải nặng",
+  "Mặt trước bằng thép không gỉ",
+  "1 khe nhét chứng từ tiện lợi",
+  "Vách ngăn tiền giấy & tiền xu tháo rời",
+  "4 ngăn tiền giấy / 8 ngăn tiền xu\n5 ngăn tiền giấy / 5 ngăn tiền xu",
+  "Khe cất tiền mệnh giá lớn\nan toàn",
+  "Ổ khóa 3 chế độ an toàn",
+  "Độ bền: 1 triệu lần giao dịch"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "EC 425",
+   "subtitle": "",
+   "desc": "",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Vận hành mượt mà, bền bỉ với hệ thống\ncon lăn bi chịu lực và mặt trước bằng thép không gỉ.",
+   "desc": ""
+  },
+  {
+   "cate": "",
+   "title": "Khe cất tiền mệnh giá lớn, tối ưu lưu trữ tiền mặt cho hiệu suất thu ngân tối đa tại quầy",
+   "desc": ""
+  }
+ ]
+}

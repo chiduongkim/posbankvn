@@ -1,0 +1,58 @@
+{
+ "slug": "a400-pos-printer",
+ "name": "A400",
+ "cate": "POS Printer",
+ "intro_desc": "A400 là máy in hóa đơn POS Printer hiệu năng cao sở hữu tốc độ in vượt trội lên đến 400mm/s. Thiết bị đáp ứng toàn diện các yêu cầu khắt khe trong ngành nhà hàng và bán lẻ, hỗ trợ linh hoạt hai khổ giấy 2” và 3”. A400 cung cấp bộ SDK đầy đủ cho tất cả các hệ điều hành Windows, Android và iOS, mang lại độ tin cậy và hiệu suất vận hành tối ưu.",
+ "icons_title": "HIỆN ĐẠI, SIÊU TỐC, HIỆU QUẢ",
+ "icons": [
+  "Máy in nhiệt POS Printer\nkhổ 2” hoặc 3”\ntích hợp Auto Cutter",
+  "Thiết kế khối vuông nhỏ gọn\ntối ưu diện tích quầy",
+  "Đa cảm biến thông minh\n(Hết giấy, Mở nắp, Điểm đen)",
+  "Tốc độ in siêu tốc\n400mm/s",
+  "Độ phân giải cao\nlên đến 203dpi",
+  "Thay giấy nhanh kiểu Drop-in",
+  "Còi báo ngoài",
+  "Cổng kết nối\nUSB+Serial+Ethernet"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "HIỆU NĂNG IN ẤN",
+   "subtitle": "Hiệu năng vượt trội",
+   "desc": "Máy in hóa đơn POS Printer A400 đạt tốc độ in lên đến 400mm/s, lý tưởng cho những môi trường có lưu lượng đơn hàng lớn cần in nhanh số lượng lớn hóa đơn. Thiết bị sở hữu thông số ấn tượng với độ phân giải sắc nét 203dpi cùng khổ in linh hoạt 50mm, 58mm và lên đến 80mm.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối đa dạng và tiện lợi",
+   "subtitle": "",
+   "desc": "Máy in POS Printer A400 kết nối dễ dàng với nhiều môi trường vận hành doanh nghiệp bao gồm Windows, Linux và iOS. Cổng giao tiếp có thể mở rộng qua kết nối cáp Serial, đồng thời hỗ trợ kết nối không dây nâng cao với Bluetooth 5.2 và Wi-Fi 2.4GHz.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Máy in A400 sở hữu kiểu dáng tinh tế và hiện đại, cho phép bạn lựa chọn phương thức lắp đặt phù hợp theo không gian kinh doanh.\nBạn có thể giúp quầy làm việc gọn gàng hơn bằng cách đặt máy trên mặt phẳng quầy hoặc lắp treo tường (tùy chọn).",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên mặt quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Độ bền vượt trội",
+   "desc": "Máy in POS Printer A400 vận hành bền bỉ trong các môi trường đòi hỏi in ấn tần suất cao và lâu dài với độ bền cơ học MCBF đạt 60 triệu dòng, tuổi thọ đầu in TPH 150 km và dao cắt tự động Auto Cutter đạt 2 triệu lần cắt."
+  },
+  {
+   "cate": "",
+   "title": "Thân thiện với người dùng",
+   "desc": "Máy in POS Printer A400 hỗ trợ hai kích thước giấy in nhiệt 2 inch và 3 inch. Thiết bị có thể đặt trên mặt quầy hoặc gắn lên tường để phù hợp tối ưu với không gian kinh doanh của bạn."
+  }
+ ]
+}

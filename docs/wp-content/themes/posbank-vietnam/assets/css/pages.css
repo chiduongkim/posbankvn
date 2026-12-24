@@ -1,0 +1,159 @@
+/* =========================================================================
+   PAGES — Homepage Newsroom, Catalog, Product Detail, Network & Download Center
+   ========================================================================= */
+
+.pb-home-news-area {
+  padding-top: 50px;
+}
+
+@media screen and (min-width: 1200px) {
+  .main-newsroom-wrap .news-list-wrap {
+    max-width: 1520px;
+  }
+
+  .main-newsroom-wrap .news-list-wrap > ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+  }
+
+  .main-newsroom-wrap .news-list-wrap > ul > li {
+    width: 100% !important;
+    margin: 0 !important;
+    float: none !important;
+  }
+
+  .main-newsroom-wrap .news-list-wrap ul li .pic {
+    height: 195px;
+  }
+
+  .main-newsroom-wrap .news-list-wrap ul li .cont {
+    height: 250px;
+    width: calc(100% - 50px);
+    padding: 0 24px;
+  }
+}
+
+@media screen and (min-width: 900px) {
+  body:not(.home) .news-list-wrap > ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}
+
+.news-list-wrap ul li .pic img,
+.case-list-wrap ul li .pic img {
+  object-fit: cover;
+}
+
+/* Single News & Case Study body */
+.view-page-wrap .vpw-cont * {
+  font-family: var(--pb-font-sans) !important;
+  font-weight: 400;
+  color: #2b2b2b;
+}
+
+.view-page-wrap .vpw-cont strong,
+.view-page-wrap .vpw-cont b {
+  font-weight: 600;
+  color: #111111;
+}
+
+.view-page-wrap .vpw-cont h3 {
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: var(--pb-blue) !important;
+  margin: 30px 0 10px;
+  padding-bottom: 6px;
+}
+
+.view-page-wrap .vpw-cont p,
+.view-page-wrap .vpw-cont li {
+  font-size: 16px !important;
+  line-height: 1.8 !important;
+}
+
+.view-page-wrap .vpw-cont ul {
+  list-style: disc;
+  padding-left: 22px;
+  margin-bottom: 16px;
+}
+
+.view-page-wrap .vpw-cont .pic-item {
+  text-align: center;
+  margin: 24px 0 32px;
+}
+
+.view-page-wrap .vpw-cont .pic-item img {
+  max-width: 100%;
+  height: auto !important;
+}
+
+/* Product Catalog Grid */
+@media screen and (min-width: 901px) {
+  .all-list-wrap > ul,
+  .all-list-wrap ul.product_wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .all-list-wrap > ul > li,
+  .all-list-wrap ul.product_wrap > li {
+    float: none !important;
+  }
+}
+
+/* Product Detail Page */
+.pb-intro-hero {
+  position: relative;
+}
+
+@media screen and (min-width: 1200px) {
+  .key-item .cont {
+    padding: 56px 64px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+
+.pos-header .rela .pos-select-menu .pos-rs-list ul {
+  min-width: 210px !important;
+}
+
+/* Download Center */
+.pb-dl-search-input {
+  padding: 0 16px;
+}
+
+.download-result-wrap.pb-dl-result-visible {
+  display: block;
+}
+
+.pb-dl-empty {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Vietnam Distribution Network (3 Branches) */
+@media screen and (min-width: 960px) {
+  .comp-network > ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 72px;
+  }
+
+  .comp-network > ul > li {
+    width: 100% !important;
+    height: auto !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 28px 26px;
+    border: 1px solid #e2e6ec;
+    border-top: 3px solid var(--pb-blue);
+    background: #ffffff;
+    box-sizing: border-box;
+  }
+}

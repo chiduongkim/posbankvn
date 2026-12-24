@@ -1,0 +1,100 @@
+{
+ "slug": "forged-1560",
+ "name": "FORGED 1560",
+ "cate": "POS cao cấp Premium",
+ "intro_desc": "FORGED 1560 là dòng máy POS cao cấp kết hợp hoàn hảo giữa hiệu năng mạnh mẽ và thiết kế tinh tế. Được thiết kế chuyên biệt cho môi trường dịch vụ ẩm thực (F&B) và bán lẻ, thiết bị sở hữu màn hình 15.6 inch cùng CPU Intel thế hệ 13 hiệu năng cao, khả năng chống nước và chống bụi vượt trội, viền màn hình siêu mỏng cùng nhiều tùy chọn lắp đặt linh hoạt. Hộp mở rộng I/O dạng trượt (slide-in) giúp dễ dàng bổ sung các cổng giao tiếp theo yêu cầu dự án, mang lại khả năng kết nối phong phú và linh hoạt bao gồm cả cổng Powered USB.",
+ "icons_title": "ĐỊNH NGHĨA LẠI SỰ BỀN BỈ VÀ SANG TRỌNG",
+ "icons": [
+  "Vỏ nhôm đúc nguyên khối\n(Die-casting)",
+  "Viền siêu mỏng &\nđường cong tinh tế",
+  "Bộ xử lý Intel thế hệ 13\nhiệu năng cao",
+  "Hộp mở rộng I/O\ndạng trượt",
+  "Độ bền vượt trội với khả năng\nchống nước và chống bụi",
+  "Cấu trúc mở mặt sau dễ dàng\nthay thế RAM/SSD",
+  "Ngàm VESA và đa dạng\ntùy chọn lắp đặt",
+  "Lắp đặt và bảo trì\nnhanh chóng"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Màn hình 15.6” cao cấp\nHỗ trợ điều chỉnh góc chạm cảm ứng",
+   "desc": "FORGED 1560 mang đến diện mạo tinh tế, hài hòa với không gian nội thất cửa hàng nhờ màn hình rộng 15.6 inch có viền mỏng và những đường cong thanh lịch. Viền trên cùng hai cạnh trái phải đạt độ mỏng tối ưu, giúp tăng sự tập trung vào màn hình và tạo ấn tượng sang trọng. Mặt trước màn hình được trang bị kính cường lực độ bền cao giúp tăng cường độ sắc nét và khả năng chống chịu va đập, kết hợp góc chạm cảm ứng có thể điều chỉnh mang lại khả năng thao tác tối ưu trong nhiều môi trường làm việc.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 350cd/㎡, đèn nền",
+    "Độ phân giải",
+    "Màn hình kính cường lực"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Hiệu năng mạnh mẽ hơn\nvà tốc độ nhanh hơn",
+   "desc": "FORGED được trang bị bộ xử lý Intel Core i5/i3 thế hệ 13 mang lại hiệu năng mạnh mẽ, xử lý nhanh chóng các tác vụ phức tạp. Hệ thống vận hành ổn định ngay cả trong môi trường cửa hàng đông đúc, đồng thời cho phép triển khai cấu hình tùy chỉnh tối ưu theo từng môi trường kinh doanh của khách hàng.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1335U",
+    "Intel® Core™ i3-1315U"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "Thiết kế tối giản tôn vinh\nvẻ đẹp sang trọng",
+   "desc": "FORGED 1560 nâng tầm thiết kế máy POS lên một đẳng cấp mới với màn hình rộng 15.6 inch, thân máy vuông vắn cứng cáp và chân đế vững chãi. Viền màn hình siêu mỏng kết hợp độ dày uốn cong tinh tế tạo ấn tượng hiện đại và thời thượng, cùng họa tiết vân vải cao cấp ở mặt sau chân đế tạo điểm nhấn thẩm mỹ tinh xảo. Thiết bị hỗ trợ chuẩn ngàm VESA, đáp ứng linh hoạt nhiều môi trường lắp đặt như treo tường, gắn tay đỡ hay đặt trên bàn quầy, đáp ứng trọn vẹn cả tính thực tiễn lẫn phong cách.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Khả năng mở rộng mạnh mẽ\nkhông làm ảnh hưởng thiết kế",
+   "subtitle": "",
+   "desc": "FORGED hỗ trợ đa dạng cổng giao tiếp bao gồm cổng Powered USB, đồng thời có thể mở rộng linh hoạt khi cần thiết thông qua hộp I/O rời dạng module. Bạn có thể kết nối nhiều thiết bị ngoại vi tùy theo môi trường dự án mà vẫn giữ nguyên tính thẩm mỹ đồng nhất của thiết kế.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Tùy chọn linh hoạt cho\nmọi cửa hàng",
+   "subtitle": "",
+   "desc": "Hỗ trợ nhiều thiết bị ngoại vi và tùy chọn nâng cao sự tiện lợi cho người dùng như đầu đọc thẻ IC Card/MSR, màn hình phụ Second Display đa dạng kích thước và màn hình VFD. Đặc biệt, khi lắp đặt màn hình phụ Second Display, FORGED có thể kết nối trực tiếp vào thân máy chính mà không cần dây cáp rời, giúp đi dây gọn gàng và lắp đặt dễ dàng.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Đủ linh hoạt để phù hợp với nhiều không gian lắp đặt từ treo tường, đặt bàn quầy đến Kiosk, sản phẩm được tối ưu như một máy POS All-in-One cho ngành bán lẻ và dịch vụ ăn uống. Thiết kế tối đa hóa hiệu năng và công năng trong khi giảm thiểu diện tích lắp đặt, nâng tầm trải nghiệm khách hàng và hiệu quả vận hành cửa hàng.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Thiết kế tản nhiệt nhôm không quạt Fanless",
+   "desc": "FORGED áp dụng hệ thống quản lý nhiệt không quạt Fanless cho phép kiểm soát nhiệt lượng hiệu quả mà không cần quạt tản nhiệt riêng. Nhiệt độ được phân tán đồng đều khắp vỏ nhôm, giúp máy vận hành ổn định, êm ái không tiếng ồn và giảm thiểu bụi bẩn xâm nhập vào bên trong, qua đó gia tăng độ bền cùng độ tin cậy lâu dài. Thiết kế này mang lại sự tiện lợi tối đa cho công tác bảo trì trong môi trường vận hành POS."
+  },
+  {
+   "cate": "",
+   "title": "Hộp mở rộng I/O dạng Module",
+   "desc": "Hộp I/O dạng trượt ẩn phía dưới cho phép dễ dàng mở rộng kết nối theo nhu cầu khách hàng mà vẫn đảm bảo sự liền mạch trong thiết kế."
+  },
+  {
+   "cate": "",
+   "title": "Cấu trúc dễ bảo trì,\nlắp đặt linh hoạt",
+   "desc": "Bạn có thể trực tiếp thay thế RAM và SSD chỉ bằng thao tác mở nắp lưng, giúp việc nâng cấp và bảo trì trở nên dễ dàng. FORGED được trang bị tiêu chuẩn ngàm VESA nên có thể lắp đặt linh hoạt trong nhiều mô hình như Kiosk, quầy tự thanh toán (SCO) và treo tường."
+  }
+ ]
+}

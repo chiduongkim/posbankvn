@@ -1,0 +1,75 @@
+{
+ "slug": "mgbox",
+ "name": "MG BOX",
+ "cate": "Box PC",
+ "intro_desc": "MG BOX is a BOX PC equipped with a dual-layer main board Equipped with Intel® Core™ / Celeron® processor, it provides maximum performance and maximum durability.It can be used as a POS terminal or server, and can be applied to various industries.",
+ "icons_title": "DURABLE AND EXPANDABLE",
+ "icons": [
+  "Optimized for the retail Industry\nPOS terminal or server",
+  "Dual layer\nmain board",
+  "High durability and stability\nPC type POS terminal",
+  "Providing powerful performance\nEquipped with high-performance processor",
+  "Supports various I/O ports\nStable and highly scalable",
+  "RAID function support (optional)\n(Supports up to 4 HDDs)",
+  "Powered USB support (optional)\nSimplify peripheral connectivity"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "The most powerful\nperformance",
+   "desc": "MG BOX is the most common industrial BOX PC solution.Easy upgrades with high-performance,high-efficiency processors and carrier boards.Equipped with Intel's latest specification CPU, CORE and Celeron processor.",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5",
+    "Intel® Core™ i3",
+    "Intel® Celeron J6412"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "Solid and rugged design",
+   "desc": "MG BOX is equipped with a main board composed of dual layers, and has a solid image appearance. In addition, various I/O ports are arranged, so it has expandability that can be applied in any environment.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Ample expansion",
+   "subtitle": "",
+   "desc": "Equipped with peripheral devices and various input/output ports, MG BOX is tailored to the customer's business environment. It can be connected with various equipment. By providing abundant input/output ports, Additional storage is also possible.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "MG BOX is an INDUSTRIAL SET-TOP that can be installed in KDS, self-service kiosks, DID-type kiosks and ATM machines, It can be applied to various applications such as factory automation equipment and control IPC.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Dual layer\nInnovative form factor",
+   "desc": "MG BOX is designed as a dual layer to meet the changing needs of our customers it has an innovative form factor."
+  },
+  {
+   "cate": "",
+   "title": "Various I/O support",
+   "desc": "MG BOX supports various input/output ports, providing convenience to users as well as satisfaction to administrators through easy maintenance and cable management. USB has 6 on layer 1 and 2 on layer 2."
+  },
+  {
+   "cate": "",
+   "title": "Optimized for Industrial PC",
+   "desc": "Because the MG BOX runs the latest processors Stable and excellent performance in various environments exert. The stability, durability and reliability of the system. It is designed and optimized for demanding industrial use."
+  }
+ ]
+}

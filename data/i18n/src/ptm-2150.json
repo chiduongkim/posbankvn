@@ -1,0 +1,95 @@
+{
+ "slug": "ptm-2150",
+ "name": "PTM 2150",
+ "cate": "Panel PC",
+ "intro_desc": "The PTM 2150 is a type of panel PC. It's short for Posbank Touch Monitor.\nThis kiosk or touch monitor eliminates payment modules and\nother accessories, maximizing cost-effectiveness while maintaining a\nminimalist design. Equipped with a 21.5″ FHD industrial LED panel,\nit delivers a bright, clear display with low power consumption. It can be\nused in a variety of environments, including smart factory operation\ncontrol and monitoring PCs, exhibitions, and digital signage for video.",
+ "icons_title": "BRIGHT DISPLAY, LOW POWER CONSUMPTION",
+ "icons": [
+  "21.5″ FHD LCD",
+  "Android\nProcessor",
+  "Slim Design",
+  "Bright and clear touch screen\n(PCAP touch)",
+  "VESA\nWall-Mount",
+  "Gigabit Ehternet\nWi-Fi + BT Combo",
+  "Digital signage",
+  "Kiosk"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "DISPLAY",
+   "subtitle": "21.5” Full HD bright, clear screen\nPrecise and delicate touch response",
+   "desc": "It provides a bright screen with LED backlight so you can see it clearly in any environment. A 27-inch size is provided, allowing you to choose according to your usage environment. The PCAP touch method provides precise and delicate touch response.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "250 cd/m² (typ.) Brightness LED",
+    "Full HD resolution"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "PROCESSOR",
+   "subtitle": "Applying Android AP for\nhigh scalability and flexibility",
+   "desc": "Android AP using ARM-based processors allows flexible\ndevelopment, such as adding features or removing\nunnecessary features.",
+   "stat_keys": [],
+   "captions": [
+    "Arm Cortex-A72",
+    "Arm Cortex-A53"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "DESIGN",
+   "subtitle": "A design that combines simplicity and usability",
+   "desc": "The PTM is a panel PC-based touch monitor that eliminates unnecessary modules, pursuing both efficiency and simplicity. With a 21.5-inch FHD display and an ultra-slim thickness of just 40.5mm, it maximizes space utilization and creates a sophisticated look in any environment. Available in white and black, it allows you to choose the color that best suits your environment and preferences.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "CONNECTIVITY",
+   "title": "Basic I/O and flexible scalability",
+   "subtitle": "",
+   "desc": "It provides standard interfaces, including USB and LAN, ensuring compatibility with a wide range of devices. Furthermore, it supports interface expansion tailored to the customer's environment, enhancing installation and operation efficiency.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "PERIPHERALS & OPTIONS",
+   "title": "VESA wall mount support",
+   "subtitle": "",
+   "desc": "Supports standard VESA mounting for stable, seamless wall installation, and can be flexibly adapted to various environments with the dedicated PTM stand.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Applications",
+   "subtitle": "",
+   "desc": "It can be used in a variety of commercial and industrial environments, including smart factory operation control and monitoring PCs, exhibition displays, video playback, and digital signage. It can also be easily applied to walls.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "21.5” Full HD industrial panel",
+   "desc": "Equipped with a bright and clear FHD LED panel, it provides a visual experience optimized for various applications, from smart factory monitoring to digital signage."
+  },
+  {
+   "cate": "",
+   "title": "40.5mm ultra-slim structure",
+   "desc": "Despite being a panel PC, it maintains a thin thickness of 40.5 mm, minimizing space constraints when installing a wall-mounted display."
+  },
+  {
+   "cate": "",
+   "title": "Simplified I/O ports and customization capabilities",
+   "desc": "It provides an efficient and simple interface by default, and additional ports can be expanded upon customer request, providing flexibility to respond to various operating environments."
+  }
+ ]
+}

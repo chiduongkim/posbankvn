@@ -1,0 +1,102 @@
+{
+ "slug": "apexa-2150",
+ "name": "APEXA 2150",
+ "cate": "POS dạng Module",
+ "intro_desc": "APEXA® 2150 là thiết bị POS mang lại hiệu suất vận hành tối ưu nhờ trang bị CPU thế hệ mới nhất. Với màn hình lớn 21.5 inch, thiết bị cung cấp bố cục hiển thị ổn định, trực quan và cho phép thực hiện đa dạng nghiệp vụ trên không gian màn hình rộng. APEXA® 2150 hội tụ phong cách thiết kế hiện đại, hiệu năng mạnh mẽ, màn hình cảm ứng vượt trội, đa dạng cổng giao tiếp I/O và khả năng lắp đặt linh hoạt – được chế tác chuyên biệt cho các doanh nghiệp bán lẻ và dịch vụ nhà hàng – khách sạn hiện đại.\nSản phẩm hỗ trợ CPU Intel thế hệ 13.",
+ "icons_title": "THIẾT KẾ GỌN GÀNG, HIỆU NĂNG MẠNH MẼ",
+ "icons": [
+  "Thiết bị POS màn hình cảm ứng\nrộng 21.5”",
+  "Bộ xử lý Intel thế hệ mới nhất",
+  "Màn hình TFT không viền\nPCAP Touch & đèn nền LED",
+  "Chống tràn nước và chống bụi",
+  "Kiểu dáng hiện đại\nvà tinh tế",
+  "Đa dạng cổng kết nối I/O\ncho thiết bị ngoại vi",
+  "Triển khai linh hoạt\ntrên quầy hoặc treo tường",
+  "Lắp đặt nhanh chóng và\ndễ dàng bảo trì"
+ ],
+ "blocks": [
+  {
+   "cate": "",
+   "title": "MÀN HÌNH",
+   "subtitle": "Hiển thị vượt trội với\nmàn hình cảm ứng rộng 21.5″",
+   "desc": "APEXA® 2150 cho phép thực hiện nhiều tác vụ trên một không gian màn hình rộng rãi hơn. Đèn nền LED mang lại hình ảnh sáng rõ và sắc nét. Công nghệ cảm ứng điện dung PCAP giúp phản hồi chạm nhanh nhạy và chuẩn xác, hỗ trợ nhân viên thao tác mượt mà, hiệu quả.",
+   "stat_keys": [
+    "TFT LCD / PCAP Touch",
+    "Độ sáng 300 nit, đèn nền LED",
+    "Độ phân giải",
+    "Màn hình phẳng không viền"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "BỘ XỬ LÝ",
+   "subtitle": "Bộ xử lý hiệu năng cao thế hệ mới nhất",
+   "desc": "APEXA® 2150 nhỏ gọn nhưng đầy uy lực. Nhờ sức mạnh từ các bộ xử lý hiệu năng cao thế hệ mới nhất của Intel®, APEXA® 2150 đảm bảo hiệu suất mạnh mẽ và khả năng vận hành bền bỉ để chạy mượt các ứng dụng POS chuyên sâu hiện nay, giúp phục vụ khách hàng nhanh hơn, nâng cao hiệu suất làm việc và cải thiện trải nghiệm thanh toán.\n(Hỗ trợ tùy chọn CPU Intel thế hệ 13)",
+   "stat_keys": [],
+   "captions": [
+    "Intel® Core™ i5-1235U",
+    "Intel® Core™ i3-1215U",
+    "Intel® Celeron® J6412",
+    "Intel® N95\nIntel® N97"
+   ]
+  },
+  {
+   "cate": "",
+   "title": "THIẾT KẾ",
+   "subtitle": "PHONG CÁCH VÀ DIỆN MẠO.\nĐƯỢC NÂNG TẦM.",
+   "desc": "APEXA®-2150 tái định nghĩa chuẩn mực thiết kế của thiết bị đầu cuối POS. Kiểu dáng hiện đại và sang trọng tạo nên dấu ấn khác biệt, hòa quyện hoàn hảo vào không gian cửa hàng đồng thời tôn lên nét thẩm mỹ nội thất và hình ảnh thương hiệu.",
+   "stat_keys": [],
+   "captions": [
+    ""
+   ]
+  },
+  {
+   "cate": "KẾT NỐI",
+   "title": "Kết nối toàn diện mọi thiết bị",
+   "subtitle": "",
+   "desc": "APEXA®-2150 trang bị hệ thống giao tiếp I/O phong phú bao gồm 6 cổng USB, 6 cổng Serial và nhiều cổng kết nối khác, sẵn sàng liên kết với mọi thiết bị ngoại vi phục vụ nhu cầu kinh doanh của bạn.",
+   "stat_keys": [],
+   "captions": []
+  },
+  {
+   "cate": "THIẾT BỊ NGOẠI VI & TÙY CHỌN",
+   "title": "Gia tăng cơ hội\ntương tác với khách hàng",
+   "subtitle": "",
+   "desc": "Màn hình hiển thị VFD 2×20 và màn hình phụ (Second Display) cung cấp cho khách hàng thông tin chi tiết về giao dịch, đơn hàng, quảng cáo hoặc chương trình khuyến mãi ngay tại quầy thanh toán, mang đến trải nghiệm chuyên nghiệp và mở ra thêm nhiều cơ hội bán hàng.",
+   "stat_keys": [
+    "Màn hình phụ (Second Display)",
+    "Màn hình khách hàng (Customer Display)"
+   ],
+   "captions": []
+  },
+  {
+   "cate": "",
+   "title": "Ứng dụng thực tế",
+   "subtitle": "",
+   "desc": "Màn hình rộng 21.5\" với chân đế gọn gàng giúp tiết kiệm diện tích lắp đặt mà vẫn hiển thị được lượng thông tin phong phú. APEXA®-2150 là lời giải hoàn hảo cho lĩnh vực nhà hàng – khách sạn và bán lẻ đang cần tối ưu không gian quầy POS.",
+   "stat_keys": [],
+   "captions": [
+    "Đặt trên quầy",
+    "Treo tường"
+   ]
+  }
+ ],
+ "key_features": [
+  {
+   "cate": "",
+   "title": "Chống tràn nước và chống bụi",
+   "desc": "APEXA®-2150 mang lại khả năng bảo vệ vượt trội nhờ ứng dụng công nghệ thoát khí đặc biệt, ngăn chất lỏng tràn và bụi bẩn xâm nhập vào màn hình cũng như các linh kiện quan trọng bên trong. Thiết bị đặc biệt phù hợp cho các nhà hàng hoặc cửa hàng bán lẻ có môi trường vận hành khắc nghiệt."
+  },
+  {
+   "cate": "LẮP ĐẶT",
+   "title": "Lắp đặt linh hoạt\ntrên quầy hoặc treo tường",
+   "desc": "Đạt chuẩn ngàm VESA công nghiệp giúp mở rộng tối đa phương án bố trí. Bạn có thể đặt máy trên quầy hoặc treo lên tường tùy theo nhu cầu sử dụng, với bộ giá treo tường chuẩn VESA tùy chọn (có hỗ trợ thêm các tùy chọn giá đỡ khác theo yêu cầu)."
+  },
+  {
+   "cate": "BẢO TRÌ & DỊCH VỤ",
+   "title": "Tiết kiệm thời gian và chi phí",
+   "desc": "APEXA® 2150 được thiết kế để truy cập nhanh vào hệ thống cổng I/O và ổ lưu trữ. Các cổng I/O được bố trí ở phía trên mặt sau của APEXA® 2150 giúp công tác kỹ thuật và bảo trì tận nơi trở nên dễ dàng, nhanh chóng hơn rất nhiều."
+  }
+ ]
+}
