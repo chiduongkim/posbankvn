@@ -100,6 +100,7 @@
     var $searchRoot = $('#pb-static-search-results');
     if ($searchRoot.length) {
       var q = $.trim(params.get('s') || '');
+      document.title = (q ? ('Tìm kiếm: “' + q + '” – ') : 'Tìm kiếm – ') + 'POSBANK Việt Nam';
       $('#pb-static-search-title').text(q ? ('Tìm kiếm: “' + q + '”') : 'Tìm kiếm sản phẩm POSBANK');
       $('input[name="s"]').val(q);
 
