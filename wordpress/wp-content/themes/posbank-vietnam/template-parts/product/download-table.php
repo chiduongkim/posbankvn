@@ -24,7 +24,7 @@ $extra_class = $args['extra_class'] ?? '';
             <col width="140">
         </colgroup>
         <tr>
-            <th class="mh no-translate" translate="no">No.</th>
+            <th class="mh">STT</th>
             <th>Tiêu đề</th>
             <th colspan="2">Ngày</th>
         </tr>
@@ -37,7 +37,7 @@ $extra_class = $args['extra_class'] ?? '';
                 <tr>
                     <td class="mh"><div class="num"><?php echo count($downloads) - $idx; ?></div></td>
                     <td>
-                        <a href="javascript:void(0)" class="tit no-translate" translate="no"><?php echo esc_html($dl['title']); ?></a>
+                        <a href="javascript:void(0)" class="tit"><?php echo esc_html((string) preg_replace('/\b(Data\s*Sheet|Datasheet)\b/i', 'Tài liệu kỹ thuật', $dl['title'])); ?></a>
                     </td>
                     <td colspan="2">
                         <?php if (!empty($dl['date'])): ?>

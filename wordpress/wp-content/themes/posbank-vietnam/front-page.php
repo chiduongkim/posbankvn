@@ -96,10 +96,10 @@ $news_query      = new WP_Query([
                                     </div>
                                 </div>
                                 <div class="swiper-button-next">
-                                    <img src="<?php echo esc_url(pb_asset('https://cdn.posbank.com/assets/image/ico/swiper-button-next.png')); ?>" alt="Next">
+                                    <img src="<?php echo esc_url(pb_asset('https://cdn.posbank.com/assets/image/ico/swiper-button-next.png')); ?>" alt="Tiếp">
                                 </div>
                                 <div class="swiper-button-prev">
-                                    <img src="<?php echo esc_url(pb_asset('https://cdn.posbank.com/assets/image/ico/swiper-button-prev.png')); ?>" alt="Prev">
+                                    <img src="<?php echo esc_url(pb_asset('https://cdn.posbank.com/assets/image/ico/swiper-button-prev.png')); ?>" alt="Trước">
                                 </div>
                             </div>
                         <?php endforeach; ?>

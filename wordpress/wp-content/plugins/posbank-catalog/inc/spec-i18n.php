@@ -1,6 +1,7 @@
 <?php
 /**
  * Vietnamese translations for POSBANK specification group headers and keys.
+ * Strict rule: keep English only for abbreviations (CPU, RAM, COM, VFD, MSR, IC/EMV, TPH, MCBF, VESA...) and proper names.
  */
 
 if (!defined('ABSPATH')) {
@@ -9,20 +10,20 @@ if (!defined('ABSPATH')) {
 
 function pb_translate_spec_group(string $group): string {
     static $map = [
-        'System'                   => 'Hệ thống (System)',
-        'Display'                  => 'Màn hình hiển thị (Display)',
-        'Touchscreen'              => 'Màn hình cảm ứng (Touchscreen)',
-        'Interface'                => 'Cổng giao tiếp & Kết nối (Interface)',
-        'Power'                    => 'Nguồn điện (Power)',
+        'System'                   => 'Hệ thống',
+        'Display'                  => 'Màn hình hiển thị',
+        'Touchscreen'              => 'Màn hình cảm ứng',
+        'Interface'                => 'Cổng giao tiếp & Kết nối',
+        'Power'                    => 'Nguồn điện',
         'Physical & Environmental' => 'Kích thước & Môi trường vận hành',
         'Options & Peripherals'    => 'Tùy chọn & Thiết bị ngoại vi',
-        'Options'                  => 'Tùy chọn mở rộng (Options)',
-        'Pedestal'                 => 'Chân đế Kiosk (Pedestal)',
-        'Print'                    => 'Thông số in (Print)',
-        'Print Font'               => 'Phông chữ & Mã vạch (Print Font)',
-        'Media'                    => 'Giấy in (Media)',
-        'Reliability'              => 'Độ bền linh kiện (Reliability)',
-        'General'                  => 'Thông số chung (General)',
+        'Options'                  => 'Tùy chọn mở rộng',
+        'Pedestal'                 => 'Chân đế Kiosk',
+        'Print'                    => 'Thông số in',
+        'Print Font'               => 'Phông chữ & Mã vạch',
+        'Media'                    => 'Giấy in',
+        'Reliability'              => 'Độ bền linh kiện',
+        'General'                  => 'Thông số chung',
     ];
 
     return $map[trim($group)] ?? $group;
@@ -33,13 +34,13 @@ function pb_translate_spec_key(string $key): string {
 
     static $map = [
         'Processors'                        => 'Bộ vi xử lý (CPU)',
-        'Chipset'                           => 'Chipset',
+        'Chipset'                           => 'Bộ vi mạch chủ',
         'Memory'                            => 'Bộ nhớ RAM',
-        'Storage'                           => 'Lưu trữ (Storage)',
+        'Storage'                           => 'Ổ cứng lưu trữ',
         'RAID'                              => 'Hỗ trợ RAID',
         'Operating Systems'                 => 'Hệ điều hành hỗ trợ',
         'Suppport Mobile Operating Systems' => 'Hệ điều hành di động hỗ trợ',
-        'Audio'                             => 'Âm thanh (Audio)',
+        'Audio'                             => 'Âm thanh',
         'Type'                              => 'Loại màn hình',
         'Size'                              => 'Kích thước màn hình',
         'Resolution'                        => 'Độ phân giải',
@@ -53,21 +54,21 @@ function pb_translate_spec_key(string $key): string {
         'VGA'                               => 'Cổng VGA',
         'HDMI'                              => 'Cổng HDMI',
         'USB'                               => 'Cổng USB',
-        'USB (A Type)'                      => 'Cổng USB (Type-A)',
-        'USB (B Type)'                      => 'Cổng USB (Type-B)',
-        'Serial'                            => 'Cổng Serial (COM)',
+        'USB (A Type)'                      => 'Cổng USB (Loại A)',
+        'USB (B Type)'                      => 'Cổng USB (Loại B)',
+        'Serial'                            => 'Cổng nối tiếp (COM)',
         'CashDrawer Port'                   => 'Cổng ngăn kéo đựng tiền',
         'Drawer'                            => 'Kết nối ngăn kéo tiền',
-        'LAN'                               => 'Mạng LAN (Ethernet)',
+        'LAN'                               => 'Mạng LAN',
         'WiFi'                              => 'Kết nối Wi-Fi',
         'Bluetooth'                         => 'Kết nối Bluetooth',
         'Wi-Fi/BT'                          => 'Kết nối không dây Wi-Fi / Bluetooth',
         'Extension Slot'                    => 'Khe cắm mở rộng',
         'SD Card Slot'                      => 'Khe thẻ nhớ SD',
         'I/O Expansion'                     => 'Mở rộng cổng I/O',
-        'Power Supply'                      => 'Bộ nguồn (Power Supply)',
+        'Power Supply'                      => 'Bộ nguồn',
         'Power DC-IN'                       => 'Nguồn đầu vào DC-IN',
-        'Battery'                           => 'Pin (Battery)',
+        'Battery'                           => 'Pin',
         'Operating Temperature'             => 'Nhiệt độ hoạt động',
         'Storage Temperature'               => 'Nhiệt độ bảo quản',
         'Temperature & Humidity'            => 'Nhiệt độ & Độ ẩm',
@@ -88,19 +89,19 @@ function pb_translate_spec_key(string $key): string {
         'Certification'                     => 'Chứng nhận chất lượng',
         'Safety Standards'                  => 'Tiêu chuẩn an toàn',
         'Color'                             => 'Màu sắc',
-        '2nd Displays'                      => 'Màn hình phụ thứ 2 (2nd Display)',
+        '2nd Displays'                      => 'Màn hình phụ thứ 2',
         'Customer Display'                  => 'Màn hình hiển thị khách hàng (VFD)',
         'Magnetic Stripe Reader'            => 'Đầu đọc thẻ từ (MSR)',
         'MSR'                               => 'Đầu đọc thẻ từ (MSR)',
         'Smart Card Reader'                 => 'Đầu đọc thẻ thông minh (IC/EMV)',
-        'Multi-Reader'                      => 'Đầu đọc đa năng (Multi-Reader)',
+        'Multi-Reader'                      => 'Đầu đọc đa năng',
         'NFC Reader'                        => 'Đầu đọc NFC',
-        'Barcode Scanner'                   => 'Đầu đọc mã vạch QR / Barcode',
-        'Dallas'                            => 'Khóa định danh Dallas i-Button',
+        'Barcode Scanner'                   => 'Đầu đọc mã vạch / mã QR',
+        'Dallas'                            => 'Khóa định danh Dallas',
         'Fingerprint'                       => 'Cảm biến vân tay',
-        'Camera'                            => 'Camera tích hợp',
+        'Camera'                            => 'Máy ảnh tích hợp',
         'Wall Mount Kit'                    => 'Bộ ngàm treo tường VESA',
-        'Serial Conversion Cable'           => 'Cáp chuyển đổi Serial',
+        'Serial Conversion Cable'           => 'Cáp chuyển đổi cổng COM',
         'Speaker'                           => 'Loa tích hợp',
         'Printer'                           => 'Máy in hóa đơn tích hợp',
         'Built-in Printer'                  => 'Máy in nhiệt tích hợp',
@@ -114,19 +115,19 @@ function pb_translate_spec_key(string $key): string {
         'Character per Line'                => 'Số ký tự trên mỗi dòng',
         'Character Sets'                    => 'Bảng mã ký tự',
         'Barcode Types'                     => 'Chuẩn mã vạch hỗ trợ',
-        'Graphics'                          => 'Hỗ trợ đồ họa / Logo',
+        'Graphics'                          => 'Hỗ trợ đồ họa / Biểu trưng',
         'Paper Feed'                        => 'Cơ chế nạp giấy',
         'Loading'                           => 'Cách thay giấy',
         'Width'                             => 'Khổ giấy',
         'Roll Diameter'                     => 'Đường kính cuộn giấy',
         'Thickness'                         => 'Độ dày giấy',
-        'Auto Cutter'                       => 'Dao cắt giấy tự động (Auto Cutter)',
+        'Auto Cutter'                       => 'Dao cắt giấy tự động',
         'Partition'                         => 'Vách chia khổ giấy',
         'TPH'                               => 'Tuổi thọ đầu in nhiệt (TPH)',
         'MCBF'                              => 'Độ bền cơ khí trung bình (MCBF)',
         'Interface'                         => 'Giao tiếp kết nối',
         'Receive Buffer'                    => 'Bộ nhớ đệm nhận dữ liệu',
-        'Printer Driver'                    => 'Trình điều khiển (Driver)',
+        'Printer Driver'                    => 'Trình điều khiển máy in',
         'Utility'                           => 'Phần mềm tiện ích',
         'Sensors'                           => 'Cảm biến giấy',
         'Options'                           => 'Tùy chọn thêm',
@@ -134,4 +135,33 @@ function pb_translate_spec_key(string $key): string {
     ];
 
     return $map[$norm] ?? $key;
+}
+
+/**
+ * Localize common English phrases inside specification values while keeping abbreviations & model names.
+ */
+function pb_translate_spec_value(string $value): string {
+    $rules = [
+        'LED Backlight'    => 'đèn nền LED',
+        'LED backlight'    => 'đèn nền LED',
+        'Backlight'        => 'đèn nền',
+        'Touchscreen'      => 'Cảm ứng',
+        'Optional'         => 'Tùy chọn',
+        'Standard'         => 'Tiêu chuẩn',
+        'Built-in'         => 'Tích hợp sẵn',
+        'Fanless'          => 'Không quạt',
+        'Black'            => 'Đen',
+        'White'            => 'Trắng',
+        'Silver'           => 'Bạc',
+        'Dark Gray'        => 'Xám đậm',
+        'Dark Grey'        => 'Xám đậm',
+        'Gray'             => 'Xám',
+        'Aluminum'         => 'Nhôm',
+        'Die-casting'      => 'Đúc khuôn',
+        'up to'            => 'tối đa',
+        'Cache'            => 'bộ nhớ đệm',
+        'Processor'        => 'Bộ vi xử lý',
+    ];
+
+    return str_replace(array_keys($rules), array_values($rules), $value);
 }

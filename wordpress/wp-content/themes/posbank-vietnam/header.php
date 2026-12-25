@@ -118,7 +118,7 @@ $is_news_section    = strpos($req_uri, '/tin-tuc') !== false
                 <a href="<?php echo esc_url(home_url('/tin-tuc/')); ?>">Tin tức &amp; Hoạt động</a>
                 <ul class="product_dept">
                     <li><a href="<?php echo esc_url(home_url('/tin-tuc/')); ?>">Tin tức &amp; Hoạt động</a></li>
-                    <li><a href="<?php echo esc_url(home_url('/du-an/')); ?>" translate="no">Case Study</a></li>
+                    <li><a href="<?php echo esc_url(home_url('/du-an/')); ?>">Dự án tiêu biểu</a></li>
                 </ul>
             </li>
             <li class="product_menu <?php echo strpos($req_uri, '/lien-he') !== false ? 'is-active' : ''; ?>">
@@ -152,7 +152,7 @@ $is_news_section    = strpos($req_uri, '/tin-tuc') !== false
                 <button type="button" id="pb-close-search" aria-label="Đóng">✕</button>
             </div>
             <form role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>" class="pb-search-bar">
-                <input type="search" name="s" placeholder="Nhập tên model (VD: APEXA, FORGED, BIGPOS, KDS...)" value="<?php echo esc_attr(get_search_query()); ?>">
+                <input type="search" name="s" placeholder="Nhập mã sản phẩm (VD: APEXA, FORGED, BIGPOS, KDS...)" value="<?php echo esc_attr(get_search_query()); ?>">
                 <button type="submit">Tìm kiếm</button>
             </form>
             <div class="pb-search-keywords">
@@ -204,7 +204,7 @@ $is_news_section    = strpos($req_uri, '/tin-tuc') !== false
                     <li><a href="<?php echo esc_url(home_url('/ho-tro-ky-thuat/')); ?>">Hỗ trợ kỹ thuật</a></li>
                     <li><a href="<?php echo esc_url(home_url('/cau-hoi-thuong-gap/')); ?>">FAQ</a></li>
                     <li><a href="<?php echo esc_url(home_url('/tin-tuc/')); ?>">Tin tức &amp; Hoạt động</a></li>
-                    <li><a href="<?php echo esc_url(home_url('/du-an/')); ?>">Case Study</a></li>
+                    <li><a href="<?php echo esc_url(home_url('/du-an/')); ?>">Dự án tiêu biểu</a></li>
                     <li><a href="<?php echo esc_url(home_url('/lien-he/')); ?>">Liên hệ báo giá</a></li>
                     <li><a href="<?php echo esc_url(home_url('/lien-he-ky-thuat/')); ?>">Liên hệ kỹ thuật</a></li>
                 </ul>

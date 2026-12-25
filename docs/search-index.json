@@ -14,7 +14,7 @@
     "image": ""
   },
   {
-    "title": "4. Case Study – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "title": "Dự án tiêu biểu – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "du-an/",
     "type": "page",
     "desc": "Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.",
@@ -49,10 +49,10 @@
     "image": ""
   },
   {
-    "title": "Embedded IoT – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
+    "title": "IoT nhúng – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "giai-phap-iot/",
     "type": "page",
-    "desc": "Mảng kinh doanh Embedded IoT (Internet of Things) của POSBANK cung cấp dịch vụ tích hợp hệ thống toàn diện, phần cứng và thiết kế tùy chỉnh. Chúng tôi hợp tác chặt chẽ với các đối tác để cung cấp đa dạng ứng dụng IoT và ",
+    "desc": "Mảng kinh doanh IoT nhúng của POSBANK cung cấp dịch vụ tích hợp hệ thống toàn diện, phần cứng và thiết kế tùy chỉnh. Chúng tôi hợp tác chặt chẽ với các đối tác để cung cấp đa dạng ứng dụng IoT và giải pháp tối ưu cho nhi",
     "image": ""
   },
   {
@@ -66,14 +66,14 @@
     "title": "MDM – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "giai-phap-mdm/",
     "type": "page",
-    "desc": "Dịch vụ PCCL là giải pháp MDM Web Console dành cho quản trị thiết bị POSBANK dựa trên triết lý Passion / Collaboration / Communication / Link. PCCL giúp quản lý tập trung các thiết bị Android POS đồng thời duy trì bảo mậ",
+    "desc": "Dịch vụ PCCL là giải pháp quản trị thiết bị trên nền tảng web (MDM) dành riêng cho thiết bị POSBANK với định hướng Đam mê · Hợp tác · Giao tiếp · Kết nối. PCCL cho phép quản lý tập trung các thiết bị Android POS đồng thờ",
     "image": ""
   },
   {
     "title": "Trung tâm tải về – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "trung-tam-tai-ve/",
     "type": "page",
-    "desc": "Tải xuống tài liệu thông số kỹ thuật (Datasheet) và hướng dẫn sử dụng sản phẩm POSBANK.",
+    "desc": "POSBANK cung cấp tài nguyên hỗ trợ khách hàng và tài liệu tải về trực tuyến. Vui lòng chọn sản phẩm và tùy chọn bên dưới.",
     "image": ""
   },
   {
@@ -136,14 +136,14 @@
     "title": "EDGE 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/edge-1560/",
     "type": "product",
-    "desc": "EDGE ra đời với thiết kế siêu mỏng cùng cấu trúc tản nhiệt không quạt (Fanless). Thiết bị hỗ trợ cả hai hệ điều hành Android và Windows với các dòng CPU mới nhất, tích hợp chứng nhận GMS và các giải pháp quản lý thiết bị",
+    "desc": "EDGE ra đời với thiết kế siêu mỏng cùng cấu trúc tản nhiệt không quạt (không quạt). Thiết bị hỗ trợ cả hai hệ điều hành Android và Windows với các dòng CPU mới nhất, tích hợp chứng nhận GMS và các giải pháp quản lý thiết",
     "image": "wp-content/uploads/posbank/products/etc-all-list-edge-1560-b374a2.jpg"
   },
   {
     "title": "PAI 1010 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/pai-order/",
     "type": "product",
-    "desc": "PAI 1010 là thiết bị Mini Kiosk cho phép khách hàng trực tiếp gọi món và thanh toán ngay tại bàn (Table Ordering). Màn hình có khả năng xoay ngang và điều chỉnh góc nghiêng linh hoạt, đi kèm pin tích hợp và tùy chọn pin ",
+    "desc": "PAI 1010 là thiết bị Kiosk mini cho phép khách hàng trực tiếp gọi món và thanh toán ngay tại bàn (Gọi món tại bàn). Màn hình có khả năng xoay ngang và điều chỉnh góc nghiêng linh hoạt, đi kèm pin tích hợp và tùy chọn pin",
     "image": "wp-content/uploads/posbank/products/etc-all-list-pai-order-207841.jpg"
   },
   {
@@ -283,7 +283,7 @@
     "title": "MINT – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/mint/",
     "type": "product",
-    "desc": "MINT là thiết bị All-in-one POS nhỏ gọn và mạnh mẽ, cho phép thực hiện thanh toán và in hóa đơn chỉ trên một thiết bị duy nhất. Sản phẩm sở hữu màn hình 10.1 inch có thể đổi hướng linh hoạt để sử dụng như bảng ký điện tử",
+    "desc": "MINT là thiết bị POS tất cả trong một nhỏ gọn và mạnh mẽ, cho phép thực hiện thanh toán và in hóa đơn chỉ trên một thiết bị duy nhất. Sản phẩm sở hữu màn hình 10.1 inch có thể đổi hướng linh hoạt để sử dụng như bảng ký đ",
     "image": "wp-content/uploads/posbank/products/etc-all-list-mint-a8d5e1.jpg"
   },
   {
@@ -332,28 +332,28 @@
     "title": "PTM 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/ptm-2150/",
     "type": "product",
-    "desc": "PTM 2150 là dòng thiết bị Panel PC, viết tắt của Posbank Touch Monitor. Mẫu Kiosk kiêm màn hình cảm ứng này lược bỏ các mô-đun thanh toán và phụ kiện không cần thiết nhằm tối ưu hiệu quả chi phí trong khi vẫn giữ trọn th",
+    "desc": "PTM 2150 là dòng thiết bị PC màn hình công nghiệp, viết tắt của Posbank Touch Monitor. Mẫu Kiosk kiêm màn hình cảm ứng này lược bỏ các mô-đun thanh toán và phụ kiện không cần thiết nhằm tối ưu hiệu quả chi phí trong khi ",
     "image": "wp-content/uploads/posbank/products/etc-all-product-ptm-9f2a82.jpg"
   },
   {
     "title": "PTC 2150 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/ptc-2150/",
     "type": "product",
-    "desc": "PTC là dòng Panel PC dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 21.5 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. Sản p",
+    "desc": "PTC là dòng PC màn hình công nghiệp dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 21.5 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng k",
     "image": "wp-content/uploads/posbank/products/etc-all-list-ptc-2c2c4a.jpg"
   },
   {
     "title": "PTC 1560 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/ptc-1560/",
     "type": "product",
-    "desc": "PTC là dòng Panel PC dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 15.6 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. Sản p",
+    "desc": "PTC là dòng PC màn hình công nghiệp dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 15.6 inch Full HD, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng k",
     "image": "wp-content/uploads/posbank/products/etc-all-list-ptc-2c2c4a.jpg"
   },
   {
     "title": "PTC 1500 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/ptc-1500/",
     "type": "product",
-    "desc": "PTC là dòng Panel PC dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 15 inch, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. Sản phẩm có thể",
+    "desc": "PTC là dòng PC màn hình công nghiệp dạng khung mở (Open Frame). Ứng dụng tấm nền LED công nghiệp 15 inch, thiết bị mang lại màn hình sáng rõ với mức tiêu thụ điện năng thấp, phù hợp cho nhiều mục đích sử dụng khác nhau. ",
     "image": "wp-content/uploads/posbank/products/etc-all-list-ptc-2c2c4a.jpg"
   },
   {
@@ -367,77 +367,77 @@
     "title": "PAI TAB – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/pai-tab/",
     "type": "product",
-    "desc": "PAI TAB là máy tính bảng POS (POS Tablet) 10.1 inch được thiết kế nhằm nâng cao hiệu quả vận hành cửa hàng và trải nghiệm khách hàng. Thiết kế mỏng nhẹ, nhỏ gọn kết hợp bộ xử lý Octa-core mang lại hiệu năng nhanh chóng v",
+    "desc": "PAI TAB là máy tính bảng POS (POS Máy tính bảng) 10.1 inch được thiết kế nhằm nâng cao hiệu quả vận hành cửa hàng và trải nghiệm khách hàng. Thiết kế mỏng nhẹ, nhỏ gọn kết hợp bộ xử lý 8 nhân mang lại hiệu năng nhanh chó",
     "image": "wp-content/uploads/posbank/products/etc-all-product-pai-tab-c05ce5.jpg"
   },
   {
     "title": "MG BOX – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/mgbox/",
     "type": "product",
-    "desc": "MG BOX là dòng Box PC sở hữu bo mạch chủ hai tầng (dual-layer) kết hợp bộ xử lý Intel® Core™ / Celeron®, mang lại hiệu năng tối đa cùng độ bền vượt trội. Thiết bị có thể sử dụng làm máy POS hoặc máy chủ tại cửa hàng, ứng",
+    "desc": "MG BOX là dòng PC dạng hộp sở hữu bo mạch chủ hai tầng (dual-layer) kết hợp bộ xử lý Intel® Core™ / Celeron®, mang lại hiệu năng tối đa cùng độ bền vượt trội. Thiết bị có thể sử dụng làm máy POS hoặc máy chủ tại cửa hàng",
     "image": "wp-content/uploads/posbank/products/etc-all-list-mgbox-b030e1.jpg"
   },
   {
     "title": "CR BOX – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/crbox/",
     "type": "product",
-    "desc": "CR BOX là dòng Box PC siêu mỏng với hiệu năng mạnh mẽ nhờ trang bị bộ xử lý Intel® Celeron® và Core™ thế hệ mới nhất. Thiết bị có thể ứng dụng linh hoạt trong nhiều lĩnh vực như hệ thống điều khiển chính cho kiosk, máy A",
+    "desc": "CR BOX là dòng PC dạng hộp siêu mỏng với hiệu năng mạnh mẽ nhờ trang bị bộ xử lý Intel® Celeron® và Core™ thế hệ mới nhất. Thiết bị có thể ứng dụng linh hoạt trong nhiều lĩnh vực như hệ thống điều khiển chính cho kiosk, ",
     "image": "wp-content/uploads/posbank/products/etc-all-list-crbox-066782.jpg"
   },
   {
     "title": "POSMO III – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/posmo-3/",
     "type": "product",
-    "desc": "POSMO™ III là màn hình cảm ứng POS Monitor nhỏ gọn, mang diện mạo hiện đại đồng bộ với dòng APEXA® G cùng thiết kế chân đế tối ưu giúp tiết kiệm diện tích quầy thu ngân. Tấm nền LED LCD chuẩn công nghiệp mang lại hình ản",
+    "desc": "POSMO™ III là màn hình cảm ứng Màn hình POS nhỏ gọn, mang diện mạo hiện đại đồng bộ với dòng APEXA® G cùng thiết kế chân đế tối ưu giúp tiết kiệm diện tích quầy thu ngân. Tấm nền LED LCD chuẩn công nghiệp mang lại hình ả",
     "image": "wp-content/uploads/posbank/products/etc-all-list-posmo-9e9d55.png"
   },
   {
     "title": "A400 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/a400-pos-printer/",
     "type": "product",
-    "desc": "A400 là máy in hóa đơn POS Printer hiệu năng cao sở hữu tốc độ in vượt trội lên đến 400mm/s. Thiết bị đáp ứng toàn diện các yêu cầu khắt khe trong ngành nhà hàng và bán lẻ, hỗ trợ linh hoạt hai khổ giấy 2” và 3”. A400 cu",
+    "desc": "A400 là máy in hóa đơn Máy in POS hiệu năng cao sở hữu tốc độ in vượt trội lên đến 400mm/s. Thiết bị đáp ứng toàn diện các yêu cầu khắt khe trong ngành nhà hàng và bán lẻ, hỗ trợ linh hoạt hai khổ giấy 2” và 3”. A400 cun",
     "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
   },
   {
     "title": "A250 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/a250-pos-printer/",
     "type": "product",
-    "desc": "A250 là máy in hóa đơn POS Printer hiệu năng cao sở hữu tốc độ in nhanh 250mm/s. Thiết bị đáp ứng đa dạng nhu cầu vận hành trong ngành nhà hàng và bán lẻ, đồng thời hỗ trợ hai khổ giấy 2” và 3”. A250 cung cấp bộ SDK cho ",
+    "desc": "A250 là máy in hóa đơn Máy in POS hiệu năng cao sở hữu tốc độ in nhanh 250mm/s. Thiết bị đáp ứng đa dạng nhu cầu vận hành trong ngành nhà hàng và bán lẻ, đồng thời hỗ trợ hai khổ giấy 2” và 3”. A250 cung cấp bộ SDK cho c",
     "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
   },
   {
     "title": "A6E – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/a6e-pos-printer/",
     "type": "product",
-    "desc": "A6E là mẫu máy in hóa đơn POS Printer mang thiết kế thanh lịch mới của POSBANK, giúp không gian kinh doanh của bạn trở nên gọn gàng và tinh tế hơn. Bạn có thể tùy chọn khổ cuộn giấy giữa 2” và 3”. A6E hỗ trợ in độ phân g",
+    "desc": "A6E là mẫu máy in hóa đơn Máy in POS mang thiết kế thanh lịch mới của POSBANK, giúp không gian kinh doanh của bạn trở nên gọn gàng và tinh tế hơn. Bạn có thể tùy chọn khổ cuộn giấy giữa 2” và 3”. A6E hỗ trợ in độ phân gi",
     "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
   },
   {
     "title": "A8 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/a8-pos-printer/",
     "type": "product",
-    "desc": "A8 là dòng máy in hóa đơn POS Printer dạng khối vuông nhỏ gọn mới của POSBANK. Kích thước nhỏ gọn giúp thiết bị phát huy tối đa hiệu quả trong những không gian quầy thu ngân chật hẹp. Thiết kế linh hoạt cho phép chuyển đ",
+    "desc": "A8 là dòng máy in hóa đơn Máy in POS dạng khối vuông nhỏ gọn mới của POSBANK. Kích thước nhỏ gọn giúp thiết bị phát huy tối đa hiệu quả trong những không gian quầy thu ngân chật hẹp. Thiết kế linh hoạt cho phép chuyển đổ",
     "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
   },
   {
     "title": "A11 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/a11-pos-printer/",
     "type": "product",
-    "desc": "A11 là một trong những dòng máy in hóa đơn POS Printer bán chạy và ổn định nhất của POSBANK. Tốc độ in 250mm/s giúp thiết bị trở thành lựa chọn lý tưởng cho các khu vực thanh toán đông khách, kết hợp độ bền vượt trội đáp",
+    "desc": "A11 là một trong những dòng máy in hóa đơn Máy in POS bán chạy và ổn định nhất của POSBANK. Tốc độ in 250mm/s giúp thiết bị trở thành lựa chọn lý tưởng cho các khu vực thanh toán đông khách, kết hợp độ bền vượt trội đáp ",
     "image": "wp-content/uploads/posbank/products/etc-all-list-a400-series-6b3215.jpg"
   },
   {
     "title": "L8 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/linerless-l8/",
     "type": "product",
-    "desc": "L8 là giải pháp in tem nhãn không đế (Linerless Printer) thế hệ mới, mang lại đồng thời tính bền vững và hiệu quả vận hành vượt trội. Bằng việc loại bỏ rác thải giấy đế, thiết bị góp phần hỗ trợ các sáng kiến ESG, trong ",
+    "desc": "L8 là giải pháp in tem nhãn không đế (Máy in tem không đế) thế hệ mới, mang lại đồng thời tính bền vững và hiệu quả vận hành vượt trội. Bằng việc loại bỏ rác thải giấy đế, thiết bị góp phần hỗ trợ các sáng kiến ESG, tron",
     "image": "wp-content/uploads/posbank/products/All-product-L8-d8f612.jpg"
   },
   {
     "title": "EC 425 – POSBANK Việt Nam | Phân phối chính thức bởi Multimex",
     "url": "san-pham/ec-425/",
     "type": "product",
-    "desc": "EC 425 là ngăn đựng tiền thu ngân (Cash Drawer) kim loại chịu tải cao của POSBANK, sở hữu mặt trước bằng thép không gỉ, hệ thống con lăn bi vận hành êm ái và độ bền lên đến 1 triệu lần đóng mở, mang lại giải pháp quản lý",
+    "desc": "EC 425 là ngăn đựng tiền thu ngân (Ngăn kéo đựng tiền) kim loại chịu tải cao của POSBANK, sở hữu mặt trước bằng thép không gỉ, hệ thống con lăn bi vận hành êm ái và độ bền lên đến 1 triệu lần đóng mở, mang lại giải pháp ",
     "image": "wp-content/uploads/posbank/products/etc-all-list-m8577-a114fc.jpg"
   },
   {

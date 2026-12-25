@@ -99,6 +99,11 @@
     }, { passive: true });
     onScrollFrame();
 
+    // 3b. Scroll cleanly to top when switching Product tabs (Tính năng / Thông số kỹ thuật / Trung tâm tải về)
+    $('.pos-header .pos-tabs-menu a[data-id]').on('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
     // Smooth click scroll on Vietnamese bottom bar (#nav-menu)
     $('#nav-menu a[href^="#"]').on('click', function (e) {
       var targetId = $(this).attr('href').slice(1);
@@ -221,22 +226,76 @@
       });
     });
 
-    // 8. Download Center Filter
-    var filterDl = function () {
-      var q = $.trim($('#pb-dl-search').val() || '').toLowerCase();
-      var c = $('#pb-dl-cat').val() || 'all';
-      $('[data-dl-row]').each(function () {
-        var txt = ($(this).text() || '').toLowerCase();
-        var rc = $(this).attr('data-dl-cat') || '';
-        $(this).toggle((!q || txt.indexOf(q) !== -1) && (c === 'all' || rc.indexOf(c) !== -1));
+    // 8. Download Center Cascading Dropdown Filter (matching posbank.com — select only, no text input)
+    var $dlForm = $('#pb-dl-form');
+    if ($dlForm.length) {
+      var catProducts = {};
+      try {
+        catProducts = JSON.parse($dlForm.attr('data-cat-products') || '{}');
+      } catch (err) {
+        catProducts = {};
+      }
+
+      var $dlType = $('#pb-dl-type');
+      var $dlCat = $('#pb-dl-cat');
+      var $dlProd = $('#pb-dl-product');
+      var $dlRows = $('[data-dl-row]');
+      var $promptRow = $('#pb-dl-prompt-row');
+      var $emptyRow = $('#pb-dl-empty-row');
+
+      function populateProducts(catSlug) {
+        $dlProd.empty().append('<option value="">Tên sản phẩm</option>');
+        if (catSlug && catProducts[catSlug]) {
+          $.each(catProducts[catSlug], function (slug, title) {
+            $dlProd.append($('<option>', { value: slug, text: title }));
+          });
+        }
+      }
+
+      function applyDownloadFilter() {
+        var typeVal = $dlType.val() || '';
+        var catVal = $dlCat.val() || '';
+        var prodVal = $dlProd.val() || '';
+
+        if (!typeVal && !catVal && !prodVal) {
+          $dlRows.addClass('pb-hidden');
+          $emptyRow.addClass('pb-hidden');
+          $promptRow.removeClass('pb-hidden');
+          return;
+        }
+
+        $promptRow.addClass('pb-hidden');
+        var visibleCount = 0;
+
+        $dlRows.each(function () {
+          var $row = $(this);
+          var matchType = !typeVal || $row.attr('data-dl-type') === typeVal;
+          var matchCat = !catVal || $row.attr('data-dl-cat') === catVal;
+          var matchModel = !prodVal || $row.attr('data-dl-model') === prodVal;
+
+          if (matchType && matchCat && matchModel) {
+            visibleCount++;
+            $row.removeClass('pb-hidden');
+            $row.find('[data-dl-num]').text(visibleCount);
+          } else {
+            $row.addClass('pb-hidden');
+          }
+        });
+
+        $emptyRow.toggleClass('pb-hidden', visibleCount > 0);
+      }
+
+      $dlCat.on('change', function () {
+        populateProducts($(this).val());
+        applyDownloadFilter();
       });
-    };
-    $('#pb-dl-search').on('input', filterDl);
-    $('#pb-dl-cat').on('change', filterDl);
-    $('#pb-dl-form').on('submit', function (e) {
-      e.preventDefault();
-      filterDl();
-    });
+      $dlType.on('change', applyDownloadFilter);
+      $dlProd.on('change', applyDownloadFilter);
+      $dlForm.on('submit', function (e) {
+        e.preventDefault();
+        applyDownloadFilter();
+      });
+    }
 
     // 9. CAPTCHA Refresh & Contact Inquiry AJAX Form
     function applyCaptcha($form, cap) {

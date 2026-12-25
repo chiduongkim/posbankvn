@@ -22,7 +22,7 @@ if (empty($specs)) {
                 <?php foreach (($grp['rows'] ?? []) as $row): ?>
                     <li>
                         <div class="key"><?php echo esc_html(pb_translate_spec_key($row['key'] ?? '')); ?></div>
-                        <div class="value"><?php echo nl2br(esc_html($row['value'] ?? '')); ?></div>
+                        <div class="value"><?php echo nl2br(esc_html(function_exists('pb_translate_spec_value') ? pb_translate_spec_value($row['value'] ?? '') : ($row['value'] ?? ''))); ?></div>
                     </li>
                 <?php endforeach; ?>
             </ul>

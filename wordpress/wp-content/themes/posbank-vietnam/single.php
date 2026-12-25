@@ -19,7 +19,7 @@ while (have_posts()):
     ?>
     <div class="container" id="contents">
         <section class="sub-header">
-            <h2 class="sub-tit"><?php echo $is_case ? 'CASE STUDY' : 'Tin tức &amp; Hoạt động'; ?></h2>
+            <h2 class="sub-tit"><?php echo $is_case ? 'Dự án tiêu biểu' : 'Tin tức &amp; Hoạt động'; ?></h2>
             <div class="sub-desc">
                 <?php echo $is_case
                     ? 'Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.'

@@ -64,12 +64,12 @@ add_action('init', function () {
 
     register_post_type('pb_case', [
         'labels'        => [
-            'name'          => '4. Case Study',
-            'singular_name' => 'Case Study',
-            'add_new'       => 'Thêm Case Study',
-            'add_new_item'  => 'Thêm Case Study mới',
-            'edit_item'     => 'Chỉnh sửa Case Study',
-            'menu_name'     => '4. Case Study',
+            'name'          => 'Dự án tiêu biểu',
+            'singular_name' => 'Dự án tiêu biểu',
+            'add_new'       => 'Thêm Dự án tiêu biểu',
+            'add_new_item'  => 'Thêm Dự án tiêu biểu mới',
+            'edit_item'     => 'Chỉnh sửa Dự án tiêu biểu',
+            'menu_name'     => '4. Dự án tiêu biểu',
         ],
         'public'        => true,
         'has_archive'   => 'du-an',

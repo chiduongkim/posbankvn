@@ -13,17 +13,17 @@ $pre_model = isset($_GET['model']) ? sanitize_text_field(wp_unslash($_GET['model
 $captcha   = function_exists('pb_generate_captcha') ? pb_generate_captcha() : ['token' => '', 'question' => ''];
 
 $wish_left  = [
-    'POS'             => 'POS',
-    'POS Monitor'     => 'POS Monitor',
-    'POS Printer'     => 'POS Printer',
-    'POS Peripherals' => 'Thiết bị ngoại vi',
+    'POS'                => 'POS',
+    'Màn hình POS'       => 'Màn hình POS',
+    'Máy in hóa đơn POS' => 'Máy in hóa đơn POS',
+    'Thiết bị ngoại vi'  => 'Thiết bị ngoại vi',
 ];
 $wish_right = [
-    'Kiosk'    => 'Kiosk',
-    'Panel PC' => 'Panel PC',
-    'Box PC'   => 'Box PC',
-    'IoT'      => 'IoT',
-    'OEM·ODM'  => 'OEM·ODM',
+    'Kiosk tự phục vụ'                => 'Kiosk tự phục vụ',
+    'Máy tính công nghiệp dạng Panel' => 'Máy tính công nghiệp dạng Panel',
+    'Máy tính hộp (Box PC)'           => 'Máy tính hộp (Box PC)',
+    'IoT'                             => 'IoT',
+    'OEM·ODM'                         => 'OEM·ODM',
 ];
 ?>
 <section class="sub-page-wrap">
@@ -62,41 +62,28 @@ $wish_right = [
                 </td>
             </tr>
             <tr>
-                <th>E-mail <mark>*</mark></th>
+                <th>Email <mark>*</mark></th>
                 <td colspan="2">
                     <div class="form-item">
-                        <input class="inp" name="email" placeholder="E-mail" type="email" required>
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <th>Khu vực</th>
-                <td colspan="2">
-                    <div class="form-item">
-                        <select class="inp" name="region">
-                            <option value="Toàn quốc">Toàn quốc</option>
-                            <option value="Miền Bắc – Hà Nội">Miền Bắc – Văn phòng Hà Nội</option>
-                            <option value="Miền Trung – Đà Nẵng">Miền Trung – Chi nhánh Đà Nẵng</option>
-                            <option value="Miền Nam – TP. Hồ Chí Minh">Miền Nam – Chi nhánh TP. Hồ Chí Minh</option>
-                        </select>
+                        <input class="inp" name="email" placeholder="Địa chỉ email" type="email" required>
                     </div>
                 </td>
             </tr>
 
             <?php if ($is_tech): ?>
                 <tr>
-                    <th>Model sản phẩm <mark>*</mark></th>
+                    <th>Mã sản phẩm <mark>*</mark></th>
                     <td colspan="2">
                         <div class="form-item">
-                            <input class="inp" name="product_model" placeholder="Model sản phẩm" type="text" value="<?php echo esc_attr($pre_model); ?>" required>
+                            <input class="inp" name="product_model" placeholder="Mã sản phẩm" type="text" value="<?php echo esc_attr($pre_model); ?>" required>
                         </div>
                     </td>
                 </tr>
                 <tr>
-                    <th>Số Serial <mark>*</mark></th>
+                    <th>Số sê-ri <mark>*</mark></th>
                     <td colspan="2">
                         <div class="form-item">
-                            <input class="inp" name="serial_no" placeholder="Số Serial thiết bị" type="text" required>
+                            <input class="inp" name="serial_no" placeholder="Số sê-ri thiết bị" type="text" required>
                         </div>
                     </td>
                 </tr>
@@ -122,7 +109,7 @@ $wish_right = [
                 </tr>
                 <?php if ($pre_model): ?>
                     <tr>
-                        <th>Model chọn trước</th>
+                        <th>Sản phẩm đã chọn</th>
                         <td colspan="2">
                             <div class="form-item">
                                 <input class="inp" name="product_model" type="text" value="<?php echo esc_attr($pre_model); ?>">

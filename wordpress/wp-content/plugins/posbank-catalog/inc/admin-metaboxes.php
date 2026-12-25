@@ -82,8 +82,9 @@ function pb_render_product_metabox(WP_Post $post): void {
     $featured_png  = get_post_meta($post->ID, '_pb_featured_png', true);
     $home_featured = get_post_meta($post->ID, '_pb_is_home_featured', true);
     $intro_title   = get_post_meta($post->ID, '_pb_intro_title', true);
-    $intro_desc    = get_post_meta($post->ID, '_pb_intro_desc', true);
-    $datasheet_url = get_post_meta($post->ID, '_pb_datasheet_url', true);
+    $intro_desc     = get_post_meta($post->ID, '_pb_intro_desc', true);
+    $processor_info = get_post_meta($post->ID, '_pb_processor_info', true);
+    $datasheet_url  = get_post_meta($post->ID, '_pb_datasheet_url', true);
     $icons_title   = get_post_meta($post->ID, '_pb_icons_title', true);
 
     $icons        = json_decode(get_post_meta($post->ID, '_pb_icons_json', true) ?: '[]', true) ?: [];
@@ -136,6 +137,11 @@ function pb_render_product_metabox(WP_Post $post): void {
             <div class="pb-field">
                 <label>Mô tả giới thiệu tổng quan (Tiếng Việt)</label>
                 <textarea name="pb_intro_desc" rows="4"><?php echo esc_textarea($intro_desc); ?></textarea>
+            </div>
+
+            <div class="pb-field">
+                <label>Thông tin Bộ vi xử lý (Hiển thị tại mục BỘ VI XỬ LÝ cuối trang sản phẩm)</label>
+                <textarea name="pb_processor_info" rows="3" placeholder="VD: Intel® Core™ i3-1315U bộ nhớ đệm 10M, tối đa 4.50 GHz"><?php echo esc_textarea($processor_info); ?></textarea>
             </div>
 
             <div class="pb-grid-2">
@@ -334,6 +340,9 @@ add_action('save_post_pb_product', function ($post_id) {
 
     if (isset($_POST['pb_intro_desc'])) {
         update_post_meta($post_id, '_pb_intro_desc', sanitize_textarea_field(wp_unslash($_POST['pb_intro_desc'])));
+    }
+    if (isset($_POST['pb_processor_info'])) {
+        update_post_meta($post_id, '_pb_processor_info', sanitize_textarea_field(wp_unslash($_POST['pb_processor_info'])));
     }
     update_post_meta($post_id, '_pb_is_home_featured', !empty($_POST['pb_is_home_featured']) ? '1' : '0');
 

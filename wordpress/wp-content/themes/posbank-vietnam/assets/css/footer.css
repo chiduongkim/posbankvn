@@ -17,7 +17,7 @@ footer.pb-refined-footer {
 
 .pb-ft-sitemap {
   display: grid;
-  grid-template-columns: 1.8fr repeat(4, 1fr);
+  grid-template-columns: 2.2fr repeat(4, 1fr);
   gap: 36px;
   padding-bottom: 44px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);

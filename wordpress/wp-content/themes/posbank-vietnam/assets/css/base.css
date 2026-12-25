@@ -47,10 +47,48 @@ textarea,
 .cs-header-01 .cs-tit,
 .cs-header-02 .cs-tit,
 .cont-header h2,
+.cont-tit,
 .fea-intro .cont .tit,
-.all-list-wrap .tit {
+.all-list-wrap .tit,
+.pos-tabarea .tit,
+.pos-tabarea .stit,
+.pos-tabarea .sdesc,
+.pos-tabarea .cate,
+.pos-tabarea .etc,
+.pos-tabarea .fea-key .key-item .cont,
+.pos-tabarea .fea-key .key-item .cont .stit,
+.pos-tabarea .fea-key .key-item .cont .cate,
+.pos-tabarea .fea-key .key-item .cont .sdesc,
+.spec-rela .spec-tit,
+.spec-rela dl dt,
+.biz-made ul li .cont .stit,
+.biz-stream .tit,
+.biz-smart h3,
+.biz-market h3,
+.biz-market .tit,
+.biz-passion h3,
+.biz-rsch-wrap .tit {
   overflow: visible !important;
-  line-height: 1.28 !important;
+  line-height: 1.38 !important;
+}
+
+.pos-tabarea .fea-key .key-item .cont .stit {
+  padding-top: 6px;
+}
+
+.spec-rela .spec-tit {
+  height: auto !important;
+  min-height: 88px;
+  padding: 20px 12px;
+  box-sizing: border-box;
+}
+
+.spec-rela dl dt {
+  height: auto !important;
+  min-height: 68px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  box-sizing: border-box;
 }
 
 .pro-icon .pro-icon-wrap .pro-icon-label {

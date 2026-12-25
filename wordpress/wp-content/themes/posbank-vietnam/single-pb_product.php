@@ -60,7 +60,7 @@ while (have_posts()):
         <section id="features" class="pos-tabarea on">
             <div class="<?php echo esc_attr($product['intro_classes']); ?> pb-intro-hero">
                 <?php if ($product['datasheet']): ?>
-                    <button class="datasheet" type="button" data-open-url="<?php echo esc_url($product['datasheet']); ?>">Datasheet</button>
+                    <button class="datasheet" type="button" data-open-url="<?php echo esc_url($product['datasheet']); ?>">Tài liệu kỹ thuật</button>
                 <?php endif; ?>
                 <div class="cont">
                     <div class="tit no-translate" translate="no"><?php echo esc_html($product['intro_title']); ?></div>
@@ -116,15 +116,30 @@ while (have_posts()):
                 ]); ?>
             <?php endif; ?>
 
-            <?php if (!empty($product['specs']) || !empty($product['downloads'])): ?>
+            <?php if (!empty($product['processor_info']) || !empty($product['specs']) || !empty($product['downloads'])): ?>
                 <div class="hw-spec-btn-box">
+                    <?php if (!empty($product['processor_info'])): ?>
+                        <button class="hw-spec-btn1" type="button">BỘ VI XỬ LÝ<i class="el-icon-arrow-down"></i></button>
+                    <?php endif; ?>
                     <?php if (!empty($product['specs'])): ?>
                         <button class="hw-spec-btn2" type="button">THÔNG SỐ KỸ THUẬT<i class="el-icon-arrow-down"></i></button>
                     <?php endif; ?>
                     <?php if (!empty($product['downloads'])): ?>
-                        <button class="hw-spec-btn3" type="button">DATASHEET<i class="el-icon-arrow-down"></i></button>
+                        <button class="hw-spec-btn3" type="button">TÀI LIỆU KỸ THUẬT<i class="el-icon-arrow-down"></i></button>
                     <?php endif; ?>
                 </div>
+
+                <?php if (!empty($product['processor_info'])): ?>
+                    <div class="spec-rela hw-processor">
+                        <div class="spec-tit proc-tit no-translate" translate="no"><?php echo esc_html($product['model_name']); ?></div>
+                        <div class="proc-body">
+                            <div class="proc-body-name no-translate" translate="no"><?php echo esc_html($product['model_name']); ?></div>
+                            <div class="proc-body-cpu">
+                                <div class="pb-proc-text"><?php echo nl2br(esc_html($product['processor_info'])); ?></div>
+                            </div>
+                        </div>
+                    </div>
+                <?php endif; ?>
 
                 <?php if (!empty($product['specs'])): ?>
                     <div class="spec-rela hw-spec-rela">

@@ -11,7 +11,7 @@ get_header();
 ?>
 <div class="container" id="contents">
     <section class="sub-header">
-        <h2 class="sub-tit" translate="no">CASE STUDY</h2>
+        <h2 class="sub-tit">Dự án tiêu biểu</h2>
         <div class="sub-desc">Chúng tôi mang đến những sản phẩm và dịch vụ tốt nhất cho khách hàng bằng chuyên môn sâu rộng về giải pháp POS và Kiosk.</div>
     </section>
 

@@ -116,23 +116,79 @@ function pb_get_product_view_data(int $pid): array {
     $peer_models = get_posts($peer_args);
     $half        = max(1, (int) ceil(count($peer_models) / 2));
 
+    $specs          = json_decode(get_post_meta($pid, '_pb_specs_json', true) ?: '[]', true) ?: [];
+    $processor_info = trim((string) get_post_meta($pid, '_pb_processor_info', true));
+
+    if ($processor_info === '' && !empty($specs)) {
+        foreach ($specs as $grp) {
+            foreach (($grp['rows'] ?? []) as $row) {
+                $k = trim((string) ($row['key'] ?? ''));
+                if (stripos($k, 'Processor') !== false || stripos($k, 'CPU') !== false) {
+                    $val = trim((string) ($row['value'] ?? ''));
+                    if ($val !== '') {
+                        $processor_info = pb_localize_processor_text($val);
+                        break 2;
+                    }
+                }
+            }
+        }
+    }
+
     return [
-        'id'            => $pid,
-        'slug'          => $slug,
-        'model_name'    => $model_name,
-        'series_label'  => $series_label,
-        'intro_title'   => get_post_meta($pid, '_pb_intro_title', true) ?: $model_name,
-        'intro_classes' => get_post_meta($pid, '_pb_intro_classes', true) ?: ('fea-intro type01 ' . $slug),
-        'intro_desc'    => get_post_meta($pid, '_pb_intro_desc', true),
-        'datasheet'     => $datasheet,
-        'icons_title'   => get_post_meta($pid, '_pb_icons_title', true),
-        'icons'         => json_decode(get_post_meta($pid, '_pb_icons_json', true) ?: '[]', true) ?: [],
-        'blocks'        => json_decode(get_post_meta($pid, '_pb_blocks_json', true) ?: '[]', true) ?: [],
-        'key_features'  => json_decode(get_post_meta($pid, '_pb_key_features_json', true) ?: '[]', true) ?: [],
-        'specs'         => json_decode(get_post_meta($pid, '_pb_specs_json', true) ?: '[]', true) ?: [],
-        'downloads'     => $downloads,
-        'peer_columns'  => array_chunk($peer_models, $half),
+        'id'             => $pid,
+        'slug'           => $slug,
+        'model_name'     => $model_name,
+        'series_label'   => $series_label,
+        'intro_title'    => get_post_meta($pid, '_pb_intro_title', true) ?: $model_name,
+        'intro_classes'  => get_post_meta($pid, '_pb_intro_classes', true) ?: ('fea-intro type01 ' . $slug),
+        'intro_desc'     => get_post_meta($pid, '_pb_intro_desc', true),
+        'datasheet'      => $datasheet,
+        'processor_info' => $processor_info,
+        'icons_title'    => get_post_meta($pid, '_pb_icons_title', true),
+        'icons'          => json_decode(get_post_meta($pid, '_pb_icons_json', true) ?: '[]', true) ?: [],
+        'blocks'         => json_decode(get_post_meta($pid, '_pb_blocks_json', true) ?: '[]', true) ?: [],
+        'key_features'   => json_decode(get_post_meta($pid, '_pb_key_features_json', true) ?: '[]', true) ?: [],
+        'specs'          => $specs,
+        'downloads'      => $downloads,
+        'peer_columns'   => array_chunk($peer_models, $half),
     ];
+}
+
+/**
+ * Localize generic English spec words inside processor descriptions while keeping CPU model names.
+ */
+function pb_localize_processor_text(string $text): string {
+    $replacements = [
+        '/\bProcessor\s+(?=[A-Z0-9])/i'                  => '',
+        '/\s+Processor\b/i'                              => '',
+        '/(?<![\d.])([0-9]+(?:\.[0-9]+)?M)\s+Cache,\s*up\s+to\b/i' => 'bộ nhớ đệm $1, tối đa',
+        '/\bCache,\s*up\s+to\b/i'                        => 'bộ nhớ đệm, tối đa',
+        '/\bup\s+to\b/i'                                 => 'tối đa',
+        '/\bOcta-core\b/i'                               => '8 nhân',
+        '/\bHexa-core\b/i'                               => '6 nhân',
+        '/\bQuad-core\b/i'                               => '4 nhân',
+        '/\bDual-core\b/i'                               => '2 nhân',
+    ];
+
+    foreach ($replacements as $pattern => $replace) {
+        $text = (string) preg_replace($pattern, $replace, $text);
+    }
+
+    return trim(preg_replace('/[ \t]{2,}/', ' ', $text));
+}
+
+/**
+ * Detect downloadable file type slug and Vietnamese label.
+ */
+function pb_detect_download_type(string $title): array {
+    if (stripos($title, 'manual') !== false || stripos($title, 'hướng dẫn') !== false) {
+        return ['slug' => 'manual', 'label' => 'Hướng dẫn sử dụng'];
+    }
+    if (stripos($title, 'driver') !== false || stripos($title, 'trình điều khiển') !== false) {
+        return ['slug' => 'driver', 'label' => 'Trình điều khiển'];
+    }
+
+    return ['slug' => 'datasheet', 'label' => 'Tài liệu kỹ thuật'];
 }
 
 /**
@@ -147,28 +203,42 @@ function pb_get_all_downloads(): array {
         'order'          => 'ASC',
     ]);
 
+    $cat_labels = [];
+    foreach (pb_get_categories_config() as $cfg) {
+        $cat_labels[$cfg['slug']] = $cfg['name'];
+    }
+
     $rows = [];
     foreach ($all_prods as $pr) {
         $p_cats   = wp_get_post_terms($pr->ID, 'pb_category');
         $cat_slug = (!is_wp_error($p_cats) && !empty($p_cats)) ? $p_cats[0]->slug : 'other';
+        $cat_name = $cat_labels[$cat_slug] ?? ((!is_wp_error($p_cats) && !empty($p_cats)) ? $p_cats[0]->name : 'Khác');
         $dls      = json_decode(get_post_meta($pr->ID, '_pb_downloads_json', true) ?: '[]', true) ?: [];
         $ds       = get_post_meta($pr->ID, '_pb_datasheet_url', true);
 
         if (empty($dls) && $ds) {
             $dls[] = [
-                'title' => $pr->post_title . ' Datasheet',
+                'title' => $pr->post_title . ' — Tài liệu kỹ thuật',
                 'date'  => '',
                 'url'   => $ds,
             ];
         }
 
         foreach ($dls as $d) {
+            $raw_title = (string) ($d['title'] ?? '');
+            $doc_type  = pb_detect_download_type($raw_title);
+            $vn_title  = (string) preg_replace('/\b(Data\s*Sheet|Datasheet)\b/i', 'Tài liệu kỹ thuật', $raw_title);
+
             $rows[] = [
-                'model'    => $pr->post_title,
-                'cat_slug' => $cat_slug,
-                'title'    => $d['title'],
-                'date'     => $d['date'] ?? '',
-                'url'      => $d['url'],
+                'type_slug'  => $doc_type['slug'],
+                'type_label' => $doc_type['label'],
+                'model'      => $pr->post_title,
+                'model_slug' => $pr->post_name,
+                'cat_slug'   => $cat_slug,
+                'cat_name'   => $cat_name,
+                'title'      => $vn_title,
+                'date'       => $d['date'] ?? '',
+                'url'        => $d['url'],
             ];
         }
     }

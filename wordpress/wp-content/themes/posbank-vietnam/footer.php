@@ -33,7 +33,7 @@ $is_home = is_front_page();
             <div class="pb-ft-col">
                 <div class="pb-ft-heading">Giải pháp</div>
                 <ul>
-                    <li><a href="<?php echo esc_url(home_url('/giai-phap-iot/')); ?>" translate="no">Embedded IoT</a></li>
+                    <li><a href="<?php echo esc_url(home_url('/giai-phap-iot/')); ?>">IoT nhúng</a></li>
                     <li><a href="<?php echo esc_url(home_url('/oem-odm/')); ?>" translate="no">OEM·ODM</a></li>
                     <li><a href="<?php echo esc_url(home_url('/giai-phap-mdm/')); ?>" translate="no">MDM</a></li>
                 </ul>
@@ -62,7 +62,7 @@ $is_home = is_front_page();
                 <div class="pb-ft-heading">Tin tức &amp; Liên hệ</div>
                 <ul>
                     <li><a href="<?php echo esc_url(home_url('/tin-tuc/')); ?>">Tin tức &amp; Hoạt động</a></li>
-                    <li><a href="<?php echo esc_url(home_url('/du-an/')); ?>" translate="no">Case Study</a></li>
+                    <li><a href="<?php echo esc_url(home_url('/du-an/')); ?>">Dự án tiêu biểu</a></li>
                     <li><a href="<?php echo esc_url(home_url('/lien-he/')); ?>">Liên hệ báo giá</a></li>
                     <li><a href="<?php echo esc_url(home_url('/lien-he-ky-thuat/')); ?>">Liên hệ kỹ thuật</a></li>
                 </ul>
@@ -113,7 +113,7 @@ $is_home = is_front_page();
                     <li><a href="https://www.instagram.com/posbank_plan/" target="_blank" rel="noopener" aria-label="Instagram"><img src="<?php echo esc_url(pb_asset('https://cdn.posbank.com/assets/image/ico/ico-ft-sns-list08.png')); ?>" alt="Instagram"></a></li>
                 </ul>
                 <div class="pb-ft-copy">
-                    Copyright © 2026 POSBANK CO.,LTD. All Rights Reserved.<br>
+                    Bản quyền © 2026 POSBANK CO.,LTD. Bảo lưu mọi quyền.<br>
                     Đơn vị phân phối tại Việt Nam: Multimex Việt Nam.
                 </div>
             </div>
